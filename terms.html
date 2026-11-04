@@ -6,6 +6,16 @@
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    var savedConsent = null;
+    try { savedConsent = localStorage.getItem('mwt_cookie_consent'); } catch (e) {}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: savedConsent === 'granted' ? 'granted' : 'denied'
+    });
+    gtag('set', 'allow_google_signals', false);
+    gtag('set', 'allow_ad_personalization_signals', false);
     gtag('js', new Date());
 
     gtag('config', 'G-QG8J2DYLYN');
@@ -236,6 +246,37 @@
     .site-footer a { color: var(--text-2); text-decoration: none; font-weight: 700; }
     .site-footer a:hover { color: var(--gold); text-decoration: underline; }
     .site-footer .legal { width: 100%; margin-top: 4px; }
+
+    /* Cookie Consent Banner */
+    .cookie-banner {
+      position: fixed; bottom: 16px; left: 16px; right: 16px; z-index: 90;
+      max-width: 680px; margin-inline: auto; padding: 16px 20px; border-radius: 18px;
+      background: rgba(23, 32, 50, .96); border: 1px solid var(--line-2);
+      -webkit-backdrop-filter: saturate(140%) blur(14px); backdrop-filter: saturate(140%) blur(14px);
+      box-shadow: 0 20px 48px -12px rgba(0, 0, 0, .85);
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      font-size: .9rem; line-height: 1.45; color: var(--text-2);
+    }
+    .cookie-banner[hidden] { display: none !important; }
+    .cookie-banner p { margin: 0; }
+    .cookie-banner a { color: var(--gold-light); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+    .cookie-banner a:hover { color: var(--gold); }
+    .cookie-actions { display: flex; align-items: center; gap: 10px; flex: none; }
+    .cookie-btn {
+      cursor: pointer; min-height: 38px; padding: 0 16px; border-radius: 999px;
+      font: 800 .86rem/1 var(--font-body);
+      transition: background .2s, border-color .2s, color .2s, transform .15s;
+    }
+    .cookie-decline { background: var(--surface-2); color: var(--text-2); border: 1px solid var(--line-2); }
+    .cookie-decline:hover { color: var(--text); border-color: var(--text-3); }
+    .cookie-accept { background: var(--gold); color: var(--on-gold); border: 1px solid transparent; }
+    .cookie-accept:hover { background: var(--gold-light); transform: translateY(-1px); }
+
+    @media (max-width: 600px) {
+      .cookie-banner { flex-direction: column; align-items: stretch; gap: 12px; padding: 15px 16px; bottom: 12px; left: 12px; right: 12px; }
+      .cookie-actions { justify-content: flex-end; }
+      .cookie-btn { flex: 1; justify-content: center; }
+    }
 
     @media (max-width: 900px) {
       .nav a:not(.btn) { display: none; }
@@ -521,10 +562,253 @@
         <a href="./#faq">FAQ</a>
         <a href="privacy.html">Privacy Policy</a>
         <a href="terms.html" style="color:var(--gold)">Terms of Service</a>
+        <a href="#cookie-settings" data-cookie-settings>Cookie Preferences</a>
         <a href="mailto:info@attainAILabs.com">Contact</a>
       </nav>
       <p class="legal">&copy; 2026 Attain AI Labs LLC, Bellevue, Washington, USA. App Store is a service mark of Apple Inc. Google Play is a trademark of Google LLC.</p>
     </div>
   </footer>
+
+  <aside class="cookie-banner" id="cookie-banner" role="region" aria-label="Cookie consent" hidden>
+    <p>We use aggregate analytics cookies solely to understand website traffic and improve our site—never for ads or tracking kids. See our <a href="privacy.html#network-website">Privacy Policy</a>.</p>
+    <div class="cookie-actions">
+      <button type="button" class="cookie-btn cookie-decline" id="cookie-decline">Decline</button>
+      <button type="button" class="cookie-btn cookie-accept" id="cookie-accept">Accept</button>
+    </div>
+  </aside>
+
+  <script>
+    (function () {
+      'use strict';
+
+      function sendEvent(name, params) {
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', name, params || {});
+        }
+      }
+
+      var cookieBanner = document.getElementById('cookie-banner');
+      var acceptBtn = document.getElementById('cookie-accept');
+      var declineBtn = document.getElementById('cookie-decline');
+
+      function clearGaCookies() {
+        var cookies = document.cookie ? document.cookie.split(';') : [];
+        var hostParts = window.location.hostname.split('.');
+        var rootDomain = hostParts.length >= 2 ? '.' + hostParts.slice(-2).join('.') : '';
+        cookies.forEach(function (c) {
+          var eq = c.indexOf('=');
+          var name = (eq > -1 ? c.slice(0, eq) : c).trim();
+          if (name === '_ga' || name.indexOf('_ga_') === 0 || name === '_gid' || name === '_gat') {
+            document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; SameSite=Lax';
+            if (rootDomain) {
+              document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=' + rootDomain + '; SameSite=Lax';
+            }
+          }
+        });
+      }
+
+      function applyConsentChoice(choice) {
+        try { localStorage.setItem('mwt_cookie_consent', choice); } catch (e) { }
+        if (typeof window.gtag === 'function') {
+          window.gtag('consent', 'update', {
+            analytics_storage: choice === 'granted' ? 'granted' : 'denied'
+          });
+        }
+        if (choice === 'denied') {
+          clearGaCookies();
+        } else {
+          sendEvent('cookie_consent_granted', { page_path: window.location.pathname });
+        }
+        if (cookieBanner) {
+          cookieBanner.setAttribute('hidden', '');
+        }
+      }
+
+      if (cookieBanner) {
+        var currentConsent = null;
+        try { currentConsent = localStorage.getItem('mwt_cookie_consent'); } catch (e) { }
+        if (currentConsent !== 'granted' && currentConsent !== 'denied') {
+          cookieBanner.removeAttribute('hidden');
+        }
+        if (acceptBtn) {
+          acceptBtn.addEventListener('click', function () { applyConsentChoice('granted'); });
+        }
+        if (declineBtn) {
+          declineBtn.addEventListener('click', function () { applyConsentChoice('denied'); });
+        }
+      }
+
+      var urlParams = new URLSearchParams(window.location.search);
+      var refHost = 'direct';
+      if (document.referrer) {
+        try {
+          var parsedRef = new URL(document.referrer);
+          refHost = parsedRef.hostname === window.location.hostname ? 'internal' : parsedRef.hostname.replace(/^www\./, '');
+        } catch (e) {
+          refHost = 'external';
+        }
+      }
+
+      var utmSource = urlParams.get('utm_source') || urlParams.get('ref') || '';
+      var utmMedium = urlParams.get('utm_medium') || '';
+      var utmCampaign = urlParams.get('utm_campaign') || '';
+
+      try {
+        if (!sessionStorage.getItem('mwt_source')) {
+          sessionStorage.setItem('mwt_source', utmSource || (refHost !== 'internal' ? refHost : 'direct'));
+          sessionStorage.setItem('mwt_medium', utmMedium || (refHost !== 'direct' && refHost !== 'internal' ? 'referral' : 'none'));
+          sessionStorage.setItem('mwt_campaign', utmCampaign || 'organic_web');
+          sessionStorage.setItem('mwt_landing', window.location.pathname);
+        }
+      } catch (e) { }
+
+      var sessionSource = (function () {
+        try { return sessionStorage.getItem('mwt_source') || utmSource || refHost; } catch (e) { return utmSource || refHost; }
+      })();
+
+      var engagedMs = 0;
+      var lastActiveTs = document.hidden ? null : Date.now();
+      var lastViewedSection = 'terms_intro';
+
+      function getEngagedSec() {
+        var now = Date.now();
+        if (lastActiveTs !== null) {
+          engagedMs += (now - lastActiveTs);
+          lastActiveTs = now;
+        }
+        return Math.round(engagedMs / 1000);
+      }
+
+      var maxScrollPct = 0;
+      var firedScroll = {};
+      var scrollTicking = false;
+
+      window.addEventListener('scroll', function () {
+        if (!scrollTicking) {
+          scrollTicking = true;
+          window.requestAnimationFrame(function () {
+            scrollTicking = false;
+            var docEl = document.documentElement;
+            var scrollTop = window.scrollY || docEl.scrollTop || 0;
+            var scrollable = Math.max(1, docEl.scrollHeight - window.innerHeight);
+            var pct = Math.min(100, Math.max(0, Math.round((scrollTop / scrollable) * 100)));
+            if (pct > maxScrollPct) maxScrollPct = pct;
+            [25, 50, 75, 100].forEach(function (m) {
+              if (pct >= m && !firedScroll[m]) {
+                firedScroll[m] = true;
+                sendEvent('scroll_milestone', {
+                  percent_scrolled: m,
+                  last_section: lastViewedSection,
+                  engaged_time_sec: getEngagedSec()
+                });
+              }
+            });
+          });
+        }
+      }, { passive: true });
+
+      var sections = document.querySelectorAll('.terms-body section[id]');
+      var viewedSections = {};
+      var secTimers = {};
+      if ('IntersectionObserver' in window && sections.length) {
+        var obs = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            var secId = 'terms_' + entry.target.id;
+            if (entry.isIntersecting && entry.intersectionRatio >= 0.35) {
+              if (!viewedSections[secId] && !secTimers[secId]) {
+                secTimers[secId] = setTimeout(function () {
+                  viewedSections[secId] = true;
+                  lastViewedSection = secId;
+                  sendEvent('section_view', {
+                    section_name: secId,
+                    engaged_time_sec: getEngagedSec()
+                  });
+                }, 1500);
+              } else if (viewedSections[secId]) {
+                lastViewedSection = secId;
+              }
+            } else if (secTimers[secId]) {
+              clearTimeout(secTimers[secId]);
+              delete secTimers[secId];
+            }
+          });
+        }, { threshold: [0.35] });
+        sections.forEach(function (el) { obs.observe(el); });
+      }
+
+      var exitDestination = 'tab_close_or_back';
+      var exitEventSent = false;
+
+      document.addEventListener('click', function (e) {
+        var link = e.target.closest ? e.target.closest('a') : null;
+        if (!link) return;
+        if (link.hasAttribute('data-cookie-settings')) {
+          e.preventDefault();
+          if (cookieBanner) {
+            cookieBanner.removeAttribute('hidden');
+            if (acceptBtn) acceptBtn.focus();
+          }
+          return;
+        }
+        var href = link.getAttribute('href') || '';
+        var navZone = link.closest('header') ? 'header' : (link.closest('footer') ? 'footer' : (link.closest('.toc') ? 'toc' : 'body'));
+        var linkText = (link.textContent || link.getAttribute('aria-label') || '').replace(/\s+/g, ' ').trim().slice(0, 60);
+
+        if (href.indexOf('mailto:') === 0) {
+          exitDestination = 'mailto_contact';
+          sendEvent('contact_click', { nav_location: navZone, engaged_time_sec: getEngagedSec(), transport_type: 'beacon' });
+        } else if (/^https?:\/\//i.test(href) && link.hostname !== window.location.hostname) {
+          exitDestination = 'external_' + link.hostname.replace(/^www\./, '');
+          sendEvent('outbound_exit', {
+            destination_url: href,
+            destination_host: link.hostname,
+            link_text: linkText,
+            nav_location: navZone,
+            engaged_time_sec: getEngagedSec(),
+            transport_type: 'beacon'
+          });
+        } else {
+          if (href.charAt(0) !== '#') {
+            exitDestination = href.indexOf('#download') !== -1 ? 'internal_home_download' : 'internal_' + href.replace(/[^a-z0-9_#-]/gi, '');
+          }
+          sendEvent('nav_click', {
+            link_target: href,
+            link_text: linkText,
+            nav_location: navZone,
+            engaged_time_sec: getEngagedSec(),
+            transport_type: 'beacon'
+          });
+        }
+      }, true);
+
+      function sendExitSummary() {
+        if (exitEventSent) return;
+        exitEventSent = true;
+        sendEvent('page_exit', {
+          engaged_time_sec: getEngagedSec(),
+          max_scroll_percent: maxScrollPct,
+          sections_viewed_count: Object.keys(viewedSections).length || 1,
+          last_section: lastViewedSection,
+          exit_destination: exitDestination,
+          traffic_source: sessionSource,
+          transport_type: 'beacon'
+        });
+      }
+
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) {
+          getEngagedSec();
+          lastActiveTs = null;
+          sendExitSummary();
+        } else {
+          lastActiveTs = Date.now();
+          exitEventSent = false;
+          exitDestination = 'tab_close_or_back';
+        }
+      });
+
+      window.addEventListener('pagehide', sendExitSummary);
+    })();
+  </script>
 </body>
 </html>
