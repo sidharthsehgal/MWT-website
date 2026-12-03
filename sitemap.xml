@@ -2,17 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mywundertale.com/</loc>
-    <lastmod>2026-10-13</lastmod>
-    <image:image><image:loc>https://mywundertale.com/assets/screens/player-720.webp</image:loc></image:image>
-    <image:image><image:loc>https://mywundertale.com/assets/screens/library-720.webp</image:loc></image:image>
-    <image:image><image:loc>https://mywundertale.com/assets/mywundertale-share-preview.png</image:loc></image:image>
+    <lastmod>2026-12-02</lastmod>
+    <image:image><image:loc>https://mywundertale.com/assets/screens/player-start-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://mywundertale.com/assets/screens/library-free-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://mywundertale.com/assets/screens/name-check-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://mywundertale.com/assets/screens/daily-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://mywundertale.com/assets/share-preview.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://mywundertale.com/privacy.html</loc>
-    <lastmod>2026-10-13</lastmod>
+    <loc>https://mywundertale.com/privacy</loc>
+    <lastmod>2026-11-20</lastmod>
   </url>
   <url>
-    <loc>https://mywundertale.com/terms.html</loc>
-    <lastmod>2026-10-13</lastmod>
+    <loc>https://mywundertale.com/terms</loc>
+    <lastmod>2026-11-20</lastmod>
   </url>
 </urlset>

@@ -1,31 +1,11 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QG8J2DYLYN"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    var savedConsent = null;
-    try { savedConsent = localStorage.getItem('mwt_cookie_consent'); } catch (e) {}
-    gtag('consent', 'default', {
-      ad_storage: 'denied',
-      ad_user_data: 'denied',
-      ad_personalization: 'denied',
-      analytics_storage: savedConsent === 'granted' ? 'granted' : 'denied'
-    });
-    gtag('set', 'allow_google_signals', false);
-    gtag('set', 'allow_ad_personalization_signals', false);
-    gtag('js', new Date());
-
-    gtag('config', 'G-QG8J2DYLYN');
-  </script>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Privacy Policy | MyWunderTale</title>
-  <meta name="description" content="MyWunderTale is built privacy-first: children's profiles stay on your device, zero advertising or analytics SDKs in the mobile app, and strict privacy protection.">
-  <link rel="canonical" href="https://mywundertale.com/privacy.html">
+  <meta name="description" content="MyWunderTale Privacy Policy: kids' profiles stay on your device, zero ads or tracking in the app, and website analytics run only with your consent.">
+  <link rel="canonical" href="https://mywundertale.com/privacy">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#101726">
   <meta name="color-scheme" content="dark">
@@ -44,8 +24,8 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="MyWunderTale Privacy Policy">
   <meta property="og:description" content="MyWunderTale is built privacy-first: children's profiles stay on device, no ad or analytics SDKs, and no tracking cookies.">
-  <meta property="og:url" content="https://mywundertale.com/privacy.html">
-  <meta property="og:image" content="https://mywundertale.com/assets/mywundertale-share-preview.png">
+  <meta property="og:url" content="https://mywundertale.com/privacy">
+  <meta property="og:image" content="https://mywundertale.com/assets/share-preview.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
 
@@ -58,13 +38,14 @@
         "@id": "https://attainailabs.com/#org",
         "name": "Attain AI Labs LLC",
         "url": "https://attainailabs.com/",
-        "email": "info@attainAILabs.com",
+        "email": "info@attainailabs.com",
         "address": { "@type": "PostalAddress", "addressLocality": "Bellevue", "addressRegion": "WA", "addressCountry": "US" }
       },
       {
         "@type": "WebPage",
-        "@id": "https://mywundertale.com/privacy.html#webpage",
-        "url": "https://mywundertale.com/privacy.html",
+        "@id": "https://mywundertale.com/privacy#webpage",
+        "dateModified": "2026-11-06",
+        "url": "https://mywundertale.com/privacy",
         "name": "MyWunderTale Privacy Policy",
         "description": "Privacy policy for the MyWunderTale mobile application and website, explaining our on-device data storage, zero-tracking model, and child privacy standards.",
         "inLanguage": "en",
@@ -73,7 +54,7 @@
           "@type": "BreadcrumbList",
           "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mywundertale.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://mywundertale.com/privacy.html" }
+            { "@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://mywundertale.com/privacy" }
           ]
         }
       }
@@ -207,17 +188,6 @@
     .policy-meta { display: flex; flex-wrap: wrap; gap: 8px 24px; color: var(--text-3); font-size: .95rem; font-weight: 700; }
     .policy-meta span { display: inline-flex; align-items: center; gap: 6px; }
 
-    /* Highlight box */
-    .highlight-card {
-      margin-top: 32px; padding: 26px 28px; border-radius: 20px;
-      background: var(--surface); border: 1px solid var(--line-2);
-      box-shadow: 0 16px 36px -16px rgba(0, 0, 0, .5);
-    }
-    .highlight-card h2 { font-size: 1.25rem; font-family: var(--font-body); font-weight: 800; color: var(--gold); margin-bottom: 14px; letter-spacing: 0; }
-    .highlight-card ul { margin: 0; padding-left: 1.2rem; }
-    .highlight-card li { margin-bottom: 8px; color: var(--text-2); }
-    .highlight-card li:last-child { margin-bottom: 0; }
-
     /* ---------- Policy Content ---------- */
     .policy-body { padding: clamp(40px, 6vw, 72px) 0 clamp(64px, 9vw, 108px); }
     .policy-body section { margin-bottom: 48px; }
@@ -286,13 +256,11 @@
       .brand img { width: 148px; }
       .nav .btn { min-height: 40px; padding: 0 16px; font-size: .88rem; }
       .policy-hero h1 { font-size: clamp(2rem, 8vw, 2.5rem); }
-      .highlight-card { padding: 20px; }
-      .toc { padding: 18px 20px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
+      @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after { animation: none !important; transition: none !important; }
     }
+    .cookie-banner { max-width: 640px; padding: 14px 18px; font-size: .85rem; }
   </style>
 </head>
 <body>
@@ -301,14 +269,13 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="./" aria-label="MyWunderTale home">
-        <img src="assets/brand/logo-lockup-480.webp" alt="MyWunderTale" width="480" height="87">
+        <img src="assets/brand/logo-lockup-480.webp" alt="MyWunderTale" width="480" height="94">
       </a>
       <nav class="nav" aria-label="Primary">
+        <a href="./#listen">Listen</a>
         <a href="./#how">How it works</a>
-        <a href="./#features">Features</a>
+        <a href="./#pricing">Pricing</a>
         <a href="./#faq">FAQ</a>
-        <a href="privacy.html" style="color:var(--gold)">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
         <a class="btn" href="./#download">Get the app</a>
       </nav>
     </div>
@@ -322,17 +289,7 @@
           <h1>MyWunderTale Privacy Policy</h1>
           <div class="policy-meta">
             <span><strong>Published by:</strong> Attain AI Labs LLC (Bellevue, Washington, USA)</span>
-            <span><strong>Last Updated:</strong> October 13, 2026</span>
-          </div>
-
-          <div class="highlight-card" aria-label="Privacy Summary">
-            <h2>Summary at a Glance</h2>
-            <ul>
-              <li><strong>100% On-Device Processing:</strong> Your child's name, age, and profile details stay on your phone. Stories are read by on-device voices.</li>
-              <li><strong>Zero App Analytics &amp; No Ads:</strong> The mobile app contains no advertising SDKs, no analytics SDKs, and does not track children.</li>
-              <li><strong>Website Traffic Analytics:</strong> We use standard Google Analytics solely on our website to understand aggregate web traffic and improve site usability. It is never used for advertising, retargeting, or cross-app tracking.</li>
-              <li><strong>Parental Gate Protected:</strong> Any optional feedback or email communication requires passing a grown-up gate.</li>
-            </ul>
+            <span><strong>Last Updated:</strong> <!-- legal:updated:start -->November 6, 2026<!-- legal:updated:end --></span>
           </div>
         </div>
       </div>
@@ -343,148 +300,174 @@
         <article class="article-wrap">
 
           <nav class="toc" aria-label="Table of contents">
-            <h2>Contents</h2>
+            <h2>Contents</h2><!-- legal:toc:start -->
             <ol>
               <li><a href="#overview">Overview</a></li>
-              <li><a href="#on-device">What stays on your device</a></li>
-              <li><a href="#reminders">Storytime reminders and notifications</a></li>
-              <li><a href="#permissions">Battery and performance permissions</a></li>
-              <li><a href="#default-names">Default story names and no inference</a></li>
-              <li><a href="#network-app">Network activity in the mobile app</a></li>
-              <li><a href="#network-website">Website visits &amp; online activity</a></li>
-              <li><a href="#not-collected">What we do not collect</a></li>
-              <li><a href="#children">Children's privacy (COPPA compliance)</a></li>
-              <li><a href="#feedback">Feedback and support communications</a></li>
-              <li><a href="#sharing">Data sharing</a></li>
+              <li><a href="#what-stays-on-your-device">What stays on your device</a></li>
+              <li><a href="#storytime-reminders-and-notifications">Storytime reminders and notifications</a></li>
+              <li><a href="#battery-and-performance-permissions">Battery and performance permissions</a></li>
+              <li><a href="#default-story-names-and-no-inference">Default story names and no inference</a></li>
+              <li><a href="#network-activity">Network activity</a></li>
+              <li><a href="#website">Website visits and online activity</a></li>
+              <li><a href="#what-we-do-not-collect">What we do not collect</a></li>
+              <li><a href="#children-s-privacy">Children's privacy</a></li>
+              <li><a href="#feedback">Feedback</a></li>
+              <li><a href="#data-sharing">Data sharing</a></li>
+              <li><a href="#security">Security</a></li>
+              <li><a href="#do-not-track">Do Not Track</a></li>
               <li><a href="#retention">Retention</a></li>
-              <li><a href="#choices">Your choices</a></li>
-              <li><a href="#changes">Changes to this policy</a></li>
+              <li><a href="#your-choices">Your choices</a></li>
+              <li><a href="#international-users-and-legal-bases">International users and legal bases</a></li>
+              <li><a href="#changes-to-this-policy">Changes to this policy</a></li>
               <li><a href="#contact">Contact</a></li>
             </ol>
-          </nav>
+            <!-- legal:toc:end --></nav>
 
+          <!-- legal:body:start -->
           <section id="overview" aria-labelledby="h-overview">
             <h2 id="h-overview">1. Overview</h2>
-            <p>MyWunderTale is provided by <strong>Attain AI Labs LLC</strong>, Bellevue, Washington, USA. The mobile app is designed privacy-first: your child's name, age, and profile details stay on your device. We do not use analytics or advertising SDKs in the app, and we do not automatically upload crash reports. On our website (<a href="https://mywundertale.com/">mywundertale.com</a>), we use Google Analytics solely to understand aggregate web traffic. We receive information only when an adult voluntarily submits general feedback, error feedback, or an email. This policy explains exactly what the app and website do and do not do with data.</p>
+            <p>MyWunderTale is provided by Attain AI Labs LLC, Bellevue, Washington, USA. The app is designed privacy-first: your child's name, age, and profile details stay on your device. We do not use analytics or advertising SDKs, and we do not automatically upload crash reports. We receive information only when an adult voluntarily submits general feedback, error feedback, or an email, when a user enters a promo code on the Premium screen on Android, and, if you subscribe to Premium, the limited purchase records that Apple or Google share with app developers. This policy explains exactly what the app does and does not do with data.</p>
           </section>
 
-          <section id="on-device" aria-labelledby="h-on-device">
-            <h2 id="h-on-device">2. What stays on your device</h2>
+          <section id="what-stays-on-your-device" aria-labelledby="h-what-stays-on-your-device">
+            <h2 id="h-what-stays-on-your-device">2. What stays on your device</h2>
             <p>MyWunderTale stores the following information locally on your device only. None of it is sent to us or any third party:</p>
             <ul>
-              <li><strong>Child profiles</strong> (names, ages, genders, phonetic pronunciations)</li>
-              <li><strong>Grown-up profiles</strong> (how a parent or caregiver is addressed in stories, and pronunciation choices)</li>
-              <li><strong>Story preferences</strong> and selected themes</li>
-              <li><strong>Play history</strong>, favorites, and hidden stories</li>
-              <li><strong>Custom pronunciation</strong> entries</li>
-              <li><strong>Storytime reminder</strong> schedule</li>
-              <li><strong>App settings</strong> and preferences</li>
+              <li>Child profiles (names, ages, gender and pronoun choices, phonetic pronunciations)</li>
+              <li>Grown-up profiles (how a parent or caregiver is addressed in stories, and pronunciation choices)</li>
+              <li>Story preferences and selected themes</li>
+              <li>Play history, favorites, and hidden stories</li>
+              <li>Custom pronunciation entries</li>
+              <li>Storytime reminder schedule</li>
+              <li>App settings and preferences</li>
+              <li>The Premium subscription status last confirmed by the App Store or Google Play (plan, when it was confirmed, and the renewal date where the store provides it), so Premium keeps working offline</li>
             </ul>
-            <p>This data exists only to personalize stories for your family. We never upload, share, or back it up. On Android, the app opts out of Google's cloud backup and device-to-device transfer, so moving to a new phone means setting up the family again. On iOS, app settings may be included in your own iCloud or computer backup under Apple's terms; the voice files are excluded from backup to save space. If you delete the app, this data is removed from the device.</p>
+            <p>This data exists only to personalize stories for your family. The app does not upload it to us or operate a cloud-backup service. On Android, the app opts out of Google's cloud backup and device-to-device transfer, so moving to a new phone means setting up the family again. On iOS, locally stored app data - including family profiles, preferences, play history, and the saved Premium summary - may be included in an iCloud or computer backup that you control under Apple's terms; voice-model and local diagnostic files are excluded from backup. Deleting the app removes its local data from that device, but does not itself delete a copy already held in your personal iOS backup. You can manage those backups through Apple.</p>
           </section>
 
-          <section id="reminders" aria-labelledby="h-reminders">
-            <h2 id="h-reminders">3. Storytime reminders and notifications</h2>
-            <p>If you choose to set a storytime reminder, the app asks your device for permission to show notifications. The reminder schedule is stored on your device and the reminder is shown by your device's own notification system. No reminder information is sent to us or anyone else. Reminders are optional and can be turned off in Settings or in your device's notification settings.</p>
-            <p>While a story is playing, the app also shows a playback notification with play, pause, and skip controls, as required by the operating system for background audio.</p>
+          <section id="storytime-reminders-and-notifications" aria-labelledby="h-storytime-reminders-and-notifications">
+            <h2 id="h-storytime-reminders-and-notifications">3. Storytime reminders and notifications</h2>
+            <p>If you choose to set a storytime reminder, the app asks your device for permission to show notifications. The reminder schedule is stored on your device and the reminder is shown by your device's own notification system. No reminder information is sent to us or anyone else. Reminders are optional and can be turned off in Settings or in your device's notification settings. While a story is playing, the app also shows a playback notification with play, pause, and skip controls, as required by the operating system for background audio.</p>
           </section>
 
-          <section id="permissions" aria-labelledby="h-permissions">
-            <h2 id="h-permissions">4. Battery and performance permissions</h2>
+          <section id="battery-and-performance-permissions" aria-labelledby="h-battery-and-performance-permissions">
+            <h2 id="h-battery-and-performance-permissions">4. Battery and performance permissions</h2>
             <p>Narration is generated on your device while a story plays. On Android, the app may ask you to exclude it from battery optimization so that narration is not interrupted when the screen is off. This permission does not give the app access to any personal information, and you can decline it.</p>
           </section>
 
-          <section id="default-names" aria-labelledby="h-default-names">
-            <h2 id="h-default-names">5. Default story names and no inference</h2>
+          <section id="default-story-names-and-no-inference" aria-labelledby="h-default-story-names-and-no-inference">
+            <h2 id="h-default-story-names-and-no-inference">5. Default story names and no inference</h2>
             <p>If you do not enter a child profile, some stories may use default placeholder names supplied in the app's built-in story templates. These names are not selected from your device, account, contacts, photos, microphone, location, online sources, or any other personal data source. Any match between a default story name and a real person's name is coincidental.</p>
           </section>
 
-          <section id="network-app" aria-labelledby="h-network-app">
-            <h2 id="h-network-app">6. Network activity in the mobile app</h2>
+          <section id="network-activity" aria-labelledby="h-network-activity">
+            <h2 id="h-network-activity">6. Network activity</h2>
             <p>MyWunderTale is designed to work fully offline after one-time voice setup. The only network activity is:</p>
             <ul>
-              <li><strong>Voice setup fallback:</strong> The narration model is normally included with the app. If the included voice files are unavailable or cannot be prepared, the app may download the model from our GitHub release page. Your device's IP address is visible to GitHub as part of a standard download request. No personal information is included.</li>
-              <li><strong>General feedback submissions:</strong> When an adult voluntarily submits the general feedback form, the app may send the device platform, app version and build number, an internal story reference when relevant, selected ratings, optional comments, and the time the submission is received. An internal story reference identifies bundled app content; it is not a child or account identifier.</li>
-              <li><strong>Error feedback submissions:</strong> When an error message appears, it can be dismissed without sending anything. If an adult chooses <em>Submit feedback</em> and passes the parental gate, a separate form explains the optional diagnostic information before submission. The adult can include or exclude that information using a checkbox. When included, it may contain the time of the error, device platform and operating-system major version, app version and build number, the general area of the app involved, a short summary of recent high-level app actions, an internal story reference when relevant, and anonymous error category and reference values. Raw stack traces, source-code names, file paths, personalized story text, audio, pronunciation entries, and profile information are not included. The form may also contain an optional comment entered by the adult.</li>
-              <li><strong>Feedback storage:</strong> General and error feedback is transmitted using encryption in transit to a Google Apps Script web service and stored in a Google Sheet controlled by Attain AI Labs LLC. We do not intentionally record an IP address in the feedback sheet. As with any internet request, Google may process network information such as an IP address under Google's own privacy terms.</li>
+              <li><strong>Voice setup fallback:</strong> The narration model is normally included with the app. If the included voice files are unavailable or cannot be prepared, the app may download the model from our GitHub release page. As with any download, GitHub and its delivery providers receive standard request information, such as your device's IP address and the app's user-agent. No child profile, story, or other family data is included in the request.</li>
+              <li><strong>General feedback submissions:</strong> When an adult voluntarily submits the general feedback form, the app may send the device platform, app version and build number, an internal story reference when relevant, selected ratings, optional comments, which form in the app the feedback was sent from, and the time the submission is received. An internal story reference identifies bundled app content; it is not a child or account identifier.</li>
+              <li><strong>Error feedback submissions:</strong> When an error message appears, it can be dismissed without sending anything. If an adult chooses Submit feedback and passes the parental gate, a separate form explains the optional diagnostic information before submission. The adult can include or exclude that information using a checkbox. When included, it may contain the time of the error, device platform and operating-system major version, app version and build number, the general area of the app involved, a short summary of recent high-level app actions, an internal story reference when relevant, and anonymous error category and reference values. Raw stack traces, source-code names, file paths, personalized story text, audio, pronunciation entries, and profile information are not included. The form may also contain an optional comment entered by the adult.</li>
+              <li><strong>Feedback storage:</strong> General and error feedback is transmitted using encryption in transit to a Google Apps Script web service and stored in a Google Sheet controlled by Attain AI Labs LLC. The Sheet is held in a dedicated Google account that is not used for personal purposes, and only that account has access to it. We do not intentionally record an IP address in the feedback sheet. As with any internet request, Google may process network information such as an IP address under Google's own privacy terms.</li>
+              <li><strong>Premium subscriptions:</strong> If you subscribe to Premium, the purchase is made through Apple's App Store or Google Play using the store account signed in on the device, and Apple or Google collects and processes your payment and account information under its own terms and privacy policy. When the Premium screen opens, the app asks the store for current prices and whether a free trial is available to that account. The app also asks the store whether that account has an active subscription when the app starts or resumes, after a purchase or plan change, and when you use Restore purchases; on iOS, Restore purchases may ask you to sign in to your Apple Account. To answer, the store gives the app details of your store purchases of MyWunderTale, such as which plan was bought, purchase and renewal dates, whether it was refunded, and a store-signed transaction record. The app checks these on your device and saves only the summary described above; apart from the promo-code record described in the next item, nothing about your purchases is sent to us by the app. We never receive your payment card details. Apple and Google give developers sales, tax, and transaction reports, which may include order identifiers, purchase and refund dates, the plan, price, and country or region, and Google Play may make limited buyer details available to developers to handle orders and refund requests. We use these only for accounting, tax, fraud prevention, handling refunds, and answering your support requests.</li>
+              <li><strong>Promo codes:</strong> Promo codes are optional. On iOS, a code is entered in Apple's own redemption screen and redeemed by Apple under its terms; the app does not send the code to us, and Apple reports to us how many times each of our codes was redeemed. On Android, when a user enters a promo code on the Premium screen, the app sends the code to our promo-code service to check whether it can be used; we do not keep a record of codes that are only checked. If a subscription is then bought with the code, the app sends the code, the promotional offer and plan it was used for, and the device platform, and the service records the time it is received, so that we can count how often each code is used. No name, account, device identifier, or child information is sent. The promo-code service is a Google Apps Script web service and Google Sheet held in the same way as the feedback described above. If we gave a code to you individually, for example a single-use code, we may be able to tell that the code we gave you was used.</li>
               <li><strong>Sharing the app link:</strong> If you use the share option in Settings, MyWunderTale opens your device's native share sheet with a public MyWunderTale webpage link and a short message. The app does not include child names, profiles, play history, preferences, story content, or any personal information in that shared message. The app you choose to share through may process the message according to that app's own terms and privacy policy.</li>
+              <li><strong>App store rating requests:</strong> Occasionally, the app may ask the App Store or Google Play to show its standard rating prompt. The store decides whether the prompt appears, and any rating or review you leave is handled by Apple or Google under their own terms and privacy policies. The conditions the app uses to decide when to ask are stored only on your device. The app sends nothing to the store with the request and does not send play history, story content, or profile information to us or to the store.</li>
+              <li><strong>Links that leave the app:</strong> Some options open outside MyWunderTale. The Terms and Privacy Policy links on the Premium screen open our website in your browser, Manage subscription opens the App Store or Google Play, and the email option in Help opens your email app. Those apps and websites handle the request under their own terms and privacy policies. The app does not add child names, profiles, or other personal information to these links.</li>
             </ul>
             <p>Technical error records may be kept temporarily on the device to support app recovery and troubleshooting. They are not automatically uploaded. Only the sanitized information shown in the error feedback form is transmitted when an adult actively submits it with diagnostic sharing enabled.</p>
           </section>
 
-          <section id="network-website" aria-labelledby="h-network-website">
-            <h2 id="h-network-website">7. Website visits &amp; online activity</h2>
-            <p>When you visit our website at <a href="https://mywundertale.com/">mywundertale.com</a>, the following terms apply to your web session:</p>
+          <section id="website" aria-labelledby="h-website">
+            <h2 id="h-website">7. Website visits and online activity</h2>
+            <p>This section covers our website, <a href="https://mywundertale.com/">mywundertale.com</a>. The website does not ask for your name, your child's name, or any account details, and nothing you do on the website is linked to the app on your device.</p>
             <ul>
-              <li><strong>Google Analytics on the website:</strong> We use Google Analytics on our website to help us understand how visitors discover and interact with our web pages (such as page views, session duration, general device and browser information, referring URLs, and approximate country or city level location). Google Analytics uses first-party cookies (such as <code>_ga</code> and <code>_ga_*</code>) to compile aggregate, non-personally identifiable metrics. We use this information solely to evaluate website performance and optimize user experience. We do not use Google Analytics for advertising, remarketing, interest-based profiling, or cross-device tracking, and website analytics data is never linked to children's profiles or app usage.</li>
-              <li><strong>Managing and opting out of analytics cookies:</strong> When you first visit our website, a consent banner lets you accept or decline analytics cookies. Analytics cookies (<code>_ga</code> and <code>_ga_*</code>) are only stored if you choose <em>Accept</em>, and you can update or withdraw your choice at any time using the <a href="#cookie-settings" data-cookie-settings>Cookie Preferences</a> link. You can also configure your browser to block or delete cookies, or install the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Opt-out Browser Add-on</a>.</li>
-              <li><strong>No advertising trackers or marketing pixels:</strong> Our website does not use advertising beacons, retargeting pixels, or social media tracking pixels (such as Meta Pixel or Google Ads conversion tracking).</li>
-              <li><strong>Standard web hosting logs:</strong> Like virtually all websites, our static web hosting and Content Delivery Network (CDN) providers may automatically process standard technical HTTP request headers (including your IP address, browser type, operating system, and the timestamp of the request) for security, server performance, and DDoS mitigation. We do not correlate server logs with individual personal profiles.</li>
-              <li><strong>External app store links:</strong> Our website contains links directing you to Apple's App Store and Google Play. Clicking these buttons navigates you to external platforms governed by Apple Inc.'s and Google LLC's respective terms of service and privacy policies.</li>
-              <li><strong>Web inquiries:</strong> If you initiate contact via the email link on our website, any information you transmit is treated in accordance with Section 10 below.</li>
+              <li><strong>Analytics only if you accept:</strong> We use Google Analytics to understand, in aggregate, how visitors find and use the website: pages and sections viewed, how far a page is scrolled, time spent, which buttons are used (for example a store button, a question in the FAQ, or the story sample), the referring website or campaign, general device and browser type, and approximate country or city. Google Analytics is not loaded at all until you choose <em>Accept</em> in the cookie banner. Google signals and ad personalization are turned off, and we do not use analytics data for advertising, remarketing, or profiling.</li>
+              <li><strong>Cookies and storage:</strong> If you accept analytics, Google Analytics sets the first-party cookies <code>_ga</code> and <code>_ga_&lt;id&gt;</code>, which expire after up to two years unless you clear them or withdraw consent. Your cookie choice is saved in your browser's local storage as <code>mwt_cookie_consent</code> so we don't ask again. For the length of a browser tab session, the website also keeps how you arrived (the referring site or campaign and the first page you opened) in session storage, so that store buttons can tell Apple and Google which part of the website a download came from; this is removed when you close the tab.</li>
+              <li><strong>Store links:</strong> The App Store and Google Play buttons add a short campaign tag to the link, such as the referring site and the part of the page you tapped. It contains no personal information. Apple and Google handle your visit to their stores under their own terms and privacy policies.</li>
+              <li><strong>Story sample:</strong> The audio sample is a fixed recording that your browser downloads from our website only when you press play. It is not personalized and nothing you do with it is sent to us, apart from the "played" and "finished" analytics events if you accepted analytics.</li>
+              <li><strong>Browser privacy signals:</strong> If your browser sends a Global Privacy Control or Do Not Track signal, the website treats it as declining analytics: Google Analytics is not loaded and the cookie banner is not shown. You can still turn analytics on yourself in Cookie preferences.</li>
+              <li><strong>Changing your choice:</strong> Use the <a href="#cookie-settings" data-cookie-settings>Cookie preferences</a> link at the bottom of every page at any time. If you decline after accepting, analytics stops for future visits and the website deletes its analytics cookies. You can also block or delete cookies in your browser settings.</li>
+              <li><strong>Hosting:</strong> Like any website, our hosting and content delivery providers process standard request information, such as IP address, browser type, the page requested, and the time, to deliver the website and protect it from abuse. We do not use these logs to identify visitors.</li>
+              <li><strong>No advertising trackers:</strong> The website has no advertising or social media pixels, retargeting tags, or embedded third-party widgets.</li>
+              <li><strong>Email:</strong> If you email us from a link on the website, we handle your message as described in the Feedback section.</li>
             </ul>
+            <p>Google processes analytics data as our service provider, which may involve processing in the United States and other countries. Pricing shown on the website is for information only; the price shown by the App Store or Google Play before you confirm a purchase is the one that applies.</p>
           </section>
 
-          <section id="not-collected" aria-labelledby="h-not-collected">
-            <h2 id="h-not-collected">8. What we do not collect</h2>
+          <section id="what-we-do-not-collect" aria-labelledby="h-what-we-do-not-collect">
+            <h2 id="h-what-we-do-not-collect">8. What we do not collect</h2>
             <p>We do not collect, store, or process:</p>
             <ul>
-              <li>Child names, ages, genders, or any profile information</li>
+              <li>Child names, ages, gender or pronoun choices, or any profile information</li>
               <li>Story text, audio content, or narration output</li>
               <li>Usage analytics or behavioral profiles</li>
               <li>Automatically uploaded crash reports or diagnostic data</li>
               <li>Device identifiers, advertising IDs, or persistent identifiers</li>
-              <li>Location data or GPS coordinates</li>
+              <li>Payment card or bank details</li>
+              <li>Location data</li>
               <li>Raw stack traces, source-code names, local file paths, or internal implementation details in submitted reports</li>
             </ul>
-            <p>We have <strong>no analytics SDK, automatic crash reporting SDK, or advertising SDK</strong> integrated in the mobile app. We do not use advertising trackers or marketing ad networks anywhere on the app or website.</p>
+            <p>We have no analytics SDK, automatic crash reporting SDK, or advertising SDK integrated in this app.</p>
           </section>
 
-          <section id="children" aria-labelledby="h-children">
-            <h2 id="h-children">9. Children's privacy (COPPA compliance)</h2>
-            <p>MyWunderTale is intended for use by children under the supervision of a parent or guardian. We strictly comply with the Children's Online Privacy Protection Act (COPPA) and international child privacy standards.</p>
-            <p>We do not knowingly collect personal information from children. All child profile information entered in the app remains exclusively on your device and is never transmitted to us or any external servers. Feedback forms require passing a parental gate and are intended for use only by an adult. Feedback submission is completely optional and is not required to use the app. If you believe a child has submitted personal information to us, contact us at the address below and we will promptly delete it.</p>
+          <section id="children-s-privacy" aria-labelledby="h-children-s-privacy">
+            <h2 id="h-children-s-privacy">9. Children's privacy</h2>
+            <p>MyWunderTale is intended for use by children under the supervision of a parent or guardian. We do not knowingly collect personal information from children. All child profile information entered in the app remains on the device and is never transmitted to us, unless an adult provides it explicitly in a feedback submission. Feedback forms, Premium purchases, and promo-code entry are placed behind a parental gate designed to limit them to an adult, except the pronunciation feedback form during setup and the feedback form and email link on the Help page opened from the terms and privacy screen, which are used by the adult setting up the app; this gate is not an identity check or a method of verifiable parental consent. Premium is bought through the App Store or Google Play account on the device, and the app does not send us any information about a child when a purchase is made or checked or a promo code is used. Feedback submission is optional and is not required to use the app. If you believe a child has submitted personal information to us, contact us at the address below and we will take reasonable steps to locate and delete it.</p>
           </section>
 
           <section id="feedback" aria-labelledby="h-feedback">
-            <h2 id="h-feedback">10. Feedback and support communications</h2>
-            <p>MyWunderTale provides three ways to share feedback:</p>
-            <ul>
-              <li><strong>General feedback form:</strong> Tapping the feedback button opens a form, accessible only after passing a parental gate, where an adult can rate the app, a story, narration, and name pronunciation and add an optional comment. The form submits the information described in the Network activity section above.</li>
-              <li><strong>Error feedback form:</strong> When an error message appears, an adult can dismiss it without sending anything or choose <em>Submit feedback</em>. After the parental gate, the form lists the categories of anonymous diagnostic information available to share. Diagnostic sharing is optional and enabled by default in the form; the adult can turn it off before submitting. If it is off, diagnostic fields are not transmitted. The time at which any feedback submission is received is recorded by the server.</li>
-              <li><strong>Email:</strong> If you contact us at <a href="mailto:info@attainAILabs.com">info@attainAILabs.com</a>, we may receive your email address and the content of your message. Please do not include your child's name or sensitive personal details in emails.</li>
-            </ul>
-            <p>Optional comments are sent exactly as entered. The app does not add profile details to them, but it cannot prevent an adult from typing personal information. Please do not include names or other sensitive personal details in any feedback comment.</p>
+            <h2 id="h-feedback">10. Feedback</h2>
+            <p>MyWunderTale provides four ways to share feedback:</p>
+            <p><strong>General feedback form:</strong> Tapping the feedback button in the player, in Settings, or on the Help page opens a form, accessible only after passing a parental gate (except on the Help page opened from the terms and privacy screen), where an adult can rate the app, a story, narration, and name pronunciation and add an optional comment. The form submits the information described in the Network activity section above.</p>
+            <p><strong>Pronunciation feedback form:</strong> If the app cannot pronounce a name or word correctly, an adult can tap "Can't get the right pronunciation?" on a pronunciation screen, during setup or in Settings, to tell us. Submitting it sends the general feedback information described in the Network activity section above, with the name-pronunciation rating set to negative and an optional comment. The app does not add any name or profile information automatically; a comment contains a name or word only if the adult types it.</p>
+            <p><strong>Error feedback form:</strong> When an error message appears, an adult can dismiss it without sending anything or choose Submit feedback. After the parental gate, the form lists the categories of anonymous diagnostic information available to share. Diagnostic sharing is optional and enabled by default in the form; the adult can turn it off before submitting. If it is off, diagnostic fields are not transmitted. The time at which any feedback submission is received is recorded by the server.</p>
+            <p><strong>Email:</strong> If you contact us at <a href="mailto:info@attainAILabs.com">info@attainAILabs.com</a>, we may receive your email address and the content of your message. Please do not include your child's name or sensitive personal details in emails.</p>
+            <p>Optional comments are sent exactly as entered. The app does not add profile details to them, but it cannot prevent an adult from typing personal information. Please do not include sensitive personal details in any feedback comment.</p>
           </section>
 
-          <section id="sharing" aria-labelledby="h-sharing">
-            <h2 id="h-sharing">11. Data sharing</h2>
-            <p>We <strong>do not sell personal information</strong> and do not use submitted information for advertising or cross-app tracking. Google processes and stores submitted feedback as a service provider on our behalf, and processes website analytics data as described in Section 7 under Google's data processing terms. Access to feedback sheets and analytics reports is restricted to authorized personnel at Attain AI Labs LLC.</p>
+          <section id="data-sharing" aria-labelledby="h-data-sharing">
+            <h2 id="h-data-sharing">11. Data sharing</h2>
+            <p>We do not sell personal information and do not use submitted information or purchase records for advertising or cross-app tracking. Google processes and stores submitted feedback and promo-code records as a service provider on our behalf. Apple and Google process Premium purchases and payments as the app stores, under their own terms and privacy policies. Access to the feedback and promo-code sheets is restricted to people authorized by Attain AI Labs LLC.</p>
+          </section>
+
+          <section id="security" aria-labelledby="h-security">
+            <h2 id="h-security">12. Security</h2>
+            <p>We use reasonable measures to protect information sent to us: feedback and promo-code requests travel over encrypted connections and access to them is restricted. Family data stays on your device and is protected by your device's own security, such as its passcode and app sandboxing. MyWunderTale does not add separate encryption, so keep your device locked. No method of storage or transmission is completely secure.</p>
+          </section>
+
+          <section id="do-not-track" aria-labelledby="h-do-not-track">
+            <h2 id="h-do-not-track">13. Do Not Track</h2>
+            <p>MyWunderTale does not track you across other apps or websites over time and does not allow third parties to do so, so Do Not Track signals don't change how the app works.</p>
           </section>
 
           <section id="retention" aria-labelledby="h-retention">
-            <h2 id="h-retention">12. Retention</h2>
-            <p>We retain submitted feedback and optional diagnostic information only for as long as reasonably necessary to investigate issues, improve MyWunderTale, maintain security, and meet legal obligations. Information that is no longer needed is deleted or de-identified.</p>
+            <h2 id="h-retention">14. Retention</h2>
+            <p>We retain submitted feedback and optional diagnostic information only for as long as reasonably necessary to investigate issues, improve MyWunderTale, maintain security, and meet legal obligations. We keep promo-code records while the promotion runs and afterwards for as long as needed for accounting, fraud prevention, and reviewing how our promotions performed. We keep store sales and transaction reports for as long as accounting and tax laws require. Information that is no longer needed is deleted or de-identified.</p>
           </section>
 
-          <section id="choices" aria-labelledby="h-choices">
-            <h2 id="h-choices">13. Your choices</h2>
-            <p>You can dismiss an error message without submitting information. Before submitting error feedback, you can exclude the optional diagnostic information. General feedback, error feedback, and comments are optional. You can edit or delete child and grown-up profiles at any time in Settings, and uninstalling the app removes locally stored app data. To ask about or request deletion of submitted feedback, contact us using the address below. Because we do not collect an account or persistent identifier, we may need the approximate submission time and other details to locate a particular submission.</p>
+          <section id="your-choices" aria-labelledby="h-your-choices">
+            <h2 id="h-your-choices">15. Your choices</h2>
+            <p>You can dismiss an error message without submitting information. Before submitting error feedback, you can exclude the optional diagnostic information. General feedback, error feedback, and comments are optional, and so is entering a promo code: you can subscribe without one. You can edit or delete child and grown-up profiles at any time in Settings, and uninstalling the app removes locally stored app data, including the saved Premium status, from that device. As explained above, uninstalling does not itself remove an existing copy from your personal iOS backup. You can cancel Premium at any time in your App Store or Google Play account settings; to ask Apple or Google about the purchase information they hold, contact them directly. To ask about or request deletion of submitted feedback, contact us using the address below. Because we do not collect an account or persistent identifier, we may need the approximate submission time and other details to locate a particular submission.</p>
           </section>
 
-          <section id="changes" aria-labelledby="h-changes">
-            <h2 id="h-changes">14. Changes to this policy</h2>
-            <p>We may update this policy as the app and website evolve. We will update the date at the top of this document when we do, and the mobile app will ask you to review and accept the updated policy before continuing. If you disagree with an updated policy, you may stop using the app and uninstall it.</p>
+          <section id="international-users-and-legal-bases" aria-labelledby="h-international-users-and-legal-bases">
+            <h2 id="h-international-users-and-legal-bases">16. International users and legal bases</h2>
+            <p>Attain AI Labs LLC is the controller of information that you send directly to us, such as feedback, optional diagnostics, support email, promo-code records, and information contained in store reports made available to developers. Depending on the context, we process this information to respond to your request or provide support, to perform our agreement with you, to comply with accounting, tax, consumer-protection, and other legal obligations, and for our legitimate interests in operating, securing, troubleshooting, improving, and promoting MyWunderTale, including running and measuring promotional offers. Where applicable law requires consent, we rely on consent and you may withdraw it at any time for future processing by contacting us.</p>
+            <p>Attain AI Labs LLC is based in the United States. Information submitted to us may therefore be processed in the United States and in other countries where Google, Apple, or our other service providers operate. Those countries may have different data-protection laws from the country where you live. Where required, we and our service providers use legally recognized safeguards for international transfers.</p>
+            <p>Depending on where you live and subject to applicable exceptions, you may have rights to request access to, correction of, deletion of, or a copy of personal information about you, and to restrict or object to certain processing. You may also have the right to withdraw consent and to complain to your local data-protection authority. We do not sell personal information or share it for cross-context behavioral advertising. To exercise a right, contact us below. Because MyWunderTale has no user accounts or persistent identifiers, we may need information such as the approximate submission date and contents to locate a feedback record, and we may be unable to identify a record as yours if there is not enough information to match it safely.</p>
+          </section>
+
+          <section id="changes-to-this-policy" aria-labelledby="h-changes-to-this-policy">
+            <h2 id="h-changes-to-this-policy">17. Changes to this policy</h2>
+            <p>We may update this policy as the app evolves. We will update the date at the top of this document when we do, and the app will ask you to review and accept the updated policy before continuing. If you disagree with an updated policy, stop using the app and uninstall it.</p>
           </section>
 
           <section id="contact" aria-labelledby="h-contact">
-            <h2 id="h-contact">15. Contact</h2>
-            <p>For privacy questions, data requests, or parental inquiries, contact Attain AI Labs LLC, the publisher of MyWunderTale:</p>
-            <p><strong>Attain AI Labs LLC</strong><br>
-            Bellevue, Washington, USA<br>
-            Email: <a href="mailto:info@attainAILabs.com">info@attainAILabs.com</a></p>
+            <h2 id="h-contact">18. Contact</h2>
+            <p>For privacy questions or requests, contact Attain AI Labs LLC, the company behind MyWunderTale, at <a href="mailto:info@attainAILabs.com">info@attainAILabs.com</a> or by mail at 1815 154th Ave SE, Bellevue, WA 98007, USA.</p>
           </section>
 
+          <!-- legal:body:end -->
         </article>
       </div>
     </div>
@@ -493,262 +476,29 @@
   <footer class="site-footer">
     <div class="wrap">
       <a href="./" aria-label="MyWunderTale home">
-        <img src="assets/brand/logo-lockup-480.webp" alt="MyWunderTale" width="480" height="87" loading="lazy" decoding="async">
+        <img src="assets/brand/logo-lockup-480.webp" alt="MyWunderTale" width="480" height="94" loading="lazy" decoding="async">
       </a>
       <nav aria-label="Footer">
         <a href="./">Home</a>
-        <a href="./#how">How it works</a>
-        <a href="./#features">Features</a>
+        <a href="./#pricing">Pricing</a>
         <a href="./#faq">FAQ</a>
-        <a href="privacy.html" style="color:var(--gold)">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
-        <a href="#cookie-settings" data-cookie-settings>Cookie Preferences</a>
-        <a href="mailto:info@attainAILabs.com">Contact</a>
+        <a href="privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="#cookie-settings" data-cookie-settings>Cookie preferences</a>
+        <a href="mailto:info@attainailabs.com">Contact</a>
       </nav>
       <p class="legal">&copy; 2026 Attain AI Labs LLC, Bellevue, Washington, USA. App Store is a service mark of Apple Inc. Google Play is a trademark of Google LLC.</p>
     </div>
   </footer>
 
   <aside class="cookie-banner" id="cookie-banner" role="region" aria-label="Cookie consent" hidden>
-    <p>We use aggregate analytics cookies solely to understand website traffic and improve our site—never for ads or tracking kids. See <a href="#network-website">Section 7</a> above.</p>
+    <p>May we use analytics cookies to see how people use this site? They're never used for ads or to track kids. <span data-signal-note hidden>Your browser's privacy signal is on, so analytics stay off unless you accept. </span><a href="privacy.html#website">Details</a></p>
     <div class="cookie-actions">
       <button type="button" class="cookie-btn cookie-decline" id="cookie-decline">Decline</button>
       <button type="button" class="cookie-btn cookie-accept" id="cookie-accept">Accept</button>
     </div>
   </aside>
 
-  <script>
-    (function () {
-      'use strict';
-
-      function sendEvent(name, params) {
-        if (typeof window.gtag === 'function') {
-          window.gtag('event', name, params || {});
-        }
-      }
-
-      var cookieBanner = document.getElementById('cookie-banner');
-      var acceptBtn = document.getElementById('cookie-accept');
-      var declineBtn = document.getElementById('cookie-decline');
-
-      function clearGaCookies() {
-        var cookies = document.cookie ? document.cookie.split(';') : [];
-        var hostParts = window.location.hostname.split('.');
-        var rootDomain = hostParts.length >= 2 ? '.' + hostParts.slice(-2).join('.') : '';
-        cookies.forEach(function (c) {
-          var eq = c.indexOf('=');
-          var name = (eq > -1 ? c.slice(0, eq) : c).trim();
-          if (name === '_ga' || name.indexOf('_ga_') === 0 || name === '_gid' || name === '_gat') {
-            document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; SameSite=Lax';
-            if (rootDomain) {
-              document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=' + rootDomain + '; SameSite=Lax';
-            }
-          }
-        });
-      }
-
-      function applyConsentChoice(choice) {
-        try { localStorage.setItem('mwt_cookie_consent', choice); } catch (e) { }
-        if (typeof window.gtag === 'function') {
-          window.gtag('consent', 'update', {
-            analytics_storage: choice === 'granted' ? 'granted' : 'denied'
-          });
-        }
-        if (choice === 'denied') {
-          clearGaCookies();
-        } else {
-          sendEvent('cookie_consent_granted', { page_path: window.location.pathname });
-        }
-        if (cookieBanner) {
-          cookieBanner.setAttribute('hidden', '');
-        }
-      }
-
-      if (cookieBanner) {
-        var currentConsent = null;
-        try { currentConsent = localStorage.getItem('mwt_cookie_consent'); } catch (e) { }
-        if (currentConsent !== 'granted' && currentConsent !== 'denied') {
-          cookieBanner.removeAttribute('hidden');
-        }
-        if (acceptBtn) {
-          acceptBtn.addEventListener('click', function () { applyConsentChoice('granted'); });
-        }
-        if (declineBtn) {
-          declineBtn.addEventListener('click', function () { applyConsentChoice('denied'); });
-        }
-      }
-
-      var urlParams = new URLSearchParams(window.location.search);
-      var refHost = 'direct';
-      if (document.referrer) {
-        try {
-          var parsedRef = new URL(document.referrer);
-          refHost = parsedRef.hostname === window.location.hostname ? 'internal' : parsedRef.hostname.replace(/^www\./, '');
-        } catch (e) {
-          refHost = 'external';
-        }
-      }
-
-      var utmSource = urlParams.get('utm_source') || urlParams.get('ref') || '';
-      var utmMedium = urlParams.get('utm_medium') || '';
-      var utmCampaign = urlParams.get('utm_campaign') || '';
-
-      try {
-        if (!sessionStorage.getItem('mwt_source')) {
-          sessionStorage.setItem('mwt_source', utmSource || (refHost !== 'internal' ? refHost : 'direct'));
-          sessionStorage.setItem('mwt_medium', utmMedium || (refHost !== 'direct' && refHost !== 'internal' ? 'referral' : 'none'));
-          sessionStorage.setItem('mwt_campaign', utmCampaign || 'organic_web');
-          sessionStorage.setItem('mwt_landing', window.location.pathname);
-        }
-      } catch (e) { }
-
-      var sessionSource = (function () {
-        try { return sessionStorage.getItem('mwt_source') || utmSource || refHost; } catch (e) { return utmSource || refHost; }
-      })();
-
-      var engagedMs = 0;
-      var lastActiveTs = document.hidden ? null : Date.now();
-      var lastViewedSection = 'policy_intro';
-
-      function getEngagedSec() {
-        var now = Date.now();
-        if (lastActiveTs !== null) {
-          engagedMs += (now - lastActiveTs);
-          lastActiveTs = now;
-        }
-        return Math.round(engagedMs / 1000);
-      }
-
-      var maxScrollPct = 0;
-      var firedScroll = {};
-      var scrollTicking = false;
-
-      window.addEventListener('scroll', function () {
-        if (!scrollTicking) {
-          scrollTicking = true;
-          window.requestAnimationFrame(function () {
-            scrollTicking = false;
-            var docEl = document.documentElement;
-            var scrollTop = window.scrollY || docEl.scrollTop || 0;
-            var scrollable = Math.max(1, docEl.scrollHeight - window.innerHeight);
-            var pct = Math.min(100, Math.max(0, Math.round((scrollTop / scrollable) * 100)));
-            if (pct > maxScrollPct) maxScrollPct = pct;
-            [25, 50, 75, 100].forEach(function (m) {
-              if (pct >= m && !firedScroll[m]) {
-                firedScroll[m] = true;
-                sendEvent('scroll_milestone', {
-                  percent_scrolled: m,
-                  last_section: lastViewedSection,
-                  engaged_time_sec: getEngagedSec()
-                });
-              }
-            });
-          });
-        }
-      }, { passive: true });
-
-      var sections = document.querySelectorAll('.policy-body section[id]');
-      var viewedSections = {};
-      var secTimers = {};
-      if ('IntersectionObserver' in window && sections.length) {
-        var obs = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            var secId = 'privacy_' + entry.target.id;
-            if (entry.isIntersecting && entry.intersectionRatio >= 0.35) {
-              if (!viewedSections[secId] && !secTimers[secId]) {
-                secTimers[secId] = setTimeout(function () {
-                  viewedSections[secId] = true;
-                  lastViewedSection = secId;
-                  sendEvent('section_view', {
-                    section_name: secId,
-                    engaged_time_sec: getEngagedSec()
-                  });
-                }, 1500);
-              } else if (viewedSections[secId]) {
-                lastViewedSection = secId;
-              }
-            } else if (secTimers[secId]) {
-              clearTimeout(secTimers[secId]);
-              delete secTimers[secId];
-            }
-          });
-        }, { threshold: [0.35] });
-        sections.forEach(function (el) { obs.observe(el); });
-      }
-
-      var exitDestination = 'tab_close_or_back';
-      var exitEventSent = false;
-
-      document.addEventListener('click', function (e) {
-        var link = e.target.closest ? e.target.closest('a') : null;
-        if (!link) return;
-        if (link.hasAttribute('data-cookie-settings')) {
-          e.preventDefault();
-          if (cookieBanner) {
-            cookieBanner.removeAttribute('hidden');
-            if (acceptBtn) acceptBtn.focus();
-          }
-          return;
-        }
-        var href = link.getAttribute('href') || '';
-        var navZone = link.closest('header') ? 'header' : (link.closest('footer') ? 'footer' : (link.closest('.toc') ? 'toc' : 'body'));
-        var linkText = (link.textContent || link.getAttribute('aria-label') || '').replace(/\s+/g, ' ').trim().slice(0, 60);
-
-        if (href.indexOf('mailto:') === 0) {
-          exitDestination = 'mailto_contact';
-          sendEvent('contact_click', { nav_location: navZone, engaged_time_sec: getEngagedSec(), transport_type: 'beacon' });
-        } else if (/^https?:\/\//i.test(href) && link.hostname !== window.location.hostname) {
-          exitDestination = 'external_' + link.hostname.replace(/^www\./, '');
-          sendEvent('outbound_exit', {
-            destination_url: href,
-            destination_host: link.hostname,
-            link_text: linkText,
-            nav_location: navZone,
-            engaged_time_sec: getEngagedSec(),
-            transport_type: 'beacon'
-          });
-        } else {
-          if (href.charAt(0) !== '#') {
-            exitDestination = href.indexOf('#download') !== -1 ? 'internal_home_download' : 'internal_' + href.replace(/[^a-z0-9_#-]/gi, '');
-          }
-          sendEvent('nav_click', {
-            link_target: href,
-            link_text: linkText,
-            nav_location: navZone,
-            engaged_time_sec: getEngagedSec(),
-            transport_type: 'beacon'
-          });
-        }
-      }, true);
-
-      function sendExitSummary() {
-        if (exitEventSent) return;
-        exitEventSent = true;
-        sendEvent('page_exit', {
-          engaged_time_sec: getEngagedSec(),
-          max_scroll_percent: maxScrollPct,
-          sections_viewed_count: Object.keys(viewedSections).length || 1,
-          last_section: lastViewedSection,
-          exit_destination: exitDestination,
-          traffic_source: sessionSource,
-          transport_type: 'beacon'
-        });
-      }
-
-      document.addEventListener('visibilitychange', function () {
-        if (document.hidden) {
-          getEngagedSec();
-          lastActiveTs = null;
-          sendExitSummary();
-        } else {
-          lastActiveTs = Date.now();
-          exitEventSent = false;
-          exitDestination = 'tab_close_or_back';
-        }
-      });
-
-      window.addEventListener('pagehide', sendExitSummary);
-    })();
-  </script>
+  <script src="assets/site.js?v=20261202a" defer></script>
 </body>
 </html>

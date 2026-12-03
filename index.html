@@ -2,33 +2,11 @@
 <html lang="en">
 
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QG8J2DYLYN"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    var savedConsent = null;
-    try { savedConsent = localStorage.getItem('mwt_cookie_consent'); } catch (e) { }
-    gtag('consent', 'default', {
-      ad_storage: 'denied',
-      ad_user_data: 'denied',
-      ad_personalization: 'denied',
-      analytics_storage: savedConsent === 'granted' ? 'granted' : 'denied'
-    });
-    gtag('set', 'allow_google_signals', false);
-    gtag('set', 'allow_ad_personalization_signals', false);
-    gtag('js', new Date());
-
-    gtag('config', 'G-QG8J2DYLYN');
-  </script>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>MyWunderTale: Free Personalized Kids Story App &amp; Bedtime Audio Stories</title>
+  <title>MyWunderTale: Personalized Bedtime Audio Stories for Kids</title>
   <meta name="description"
-    content="MyWunderTale : personalized audio stories where your kids are the main characters. Free. Works offline. No data collected.">
-  <meta name="keywords"
-    content="kids story app, personalized kids story app, kids audio stories, free kids stories, free kids story app, bedtime story app, offline kids stories, screen-free bedtime routine, sibling audio stories, children's audiobooks, ad-free kids app">
+    content="Personalized bedtime audio stories starring your kids. Free on iPhone, iPad &amp; Android—no ads, no sign-up, works offline, and names stay on device.">
   <link rel="canonical" href="https://mywundertale.com/">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#101726">
@@ -43,29 +21,27 @@
 
   <link rel="preload" href="assets/fonts/fraunces-bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/nunito-sans-medium.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" type="image/webp" href="assets/screens/player-720.webp"
-    imagesrcset="assets/screens/player-360.webp 360w, assets/screens/player-720.webp 720w"
-    imagesizes="(max-width: 600px) 240px, 300px" fetchpriority="high">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MyWunderTale">
   <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="MyWunderTale: Free Personalized Kids Story App &amp; Audio Stories">
+  <meta property="og:title" content="MyWunderTale: Bedtime audio stories starring your kids">
   <meta property="og:description"
-    content="MyWunderTale : personalized audio stories where your kids are the main characters. Free. Works offline. No data collected.">
+    content="Personalized audio stories where your kids are the heroes. No ads, no sign-up, works offline, and your child's details stay on your device.">
   <meta property="og:url" content="https://mywundertale.com/">
-  <meta property="og:image" content="https://mywundertale.com/assets/mywundertale-share-preview.png">
+  <meta property="og:image" content="https://mywundertale.com/assets/share-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt"
-    content="A cozy family—dad, mom, 5-year-old girl, and 3-year-old boy—reading an open glowing storybook at bedtime as audio waves swirl with a rocket, unicorn, castle, solar system, and boat.">
+    content="MyWunderTale: Personalized Kids Audio Stories — Bedtime, learning &amp; adventure stories where your kids are the heroes. No ads, no data collected, works offline. Shown alongside an iPhone playing The Robot Who Needed Instructions starring Mira and Rio.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="MyWunderTale: Free Personalized Kids Story App &amp; Audio Stories">
+  <meta name="twitter:title" content="MyWunderTale: Bedtime audio stories starring your kids">
   <meta name="twitter:description"
-    content="MyWunderTale : personalized audio stories where your kids are the main characters. Free. Works offline. No data collected.">
-  <meta name="twitter:image" content="https://mywundertale.com/assets/mywundertale-share-preview.png">
+    content="Personalized audio stories where your kids are the heroes. No ads, no sign-up, works offline, and your child's details stay on your device.">
+  <meta name="twitter:image" content="https://mywundertale.com/assets/share-preview.jpg">
   <meta name="twitter:image:alt"
-    content="A family reading a glowing storybook at bedtime as musical audio waves carry a rocket, unicorn, castle, solar system, and boat into the room.">
+    content="MyWunderTale: Personalized Kids Audio Stories — Bedtime, learning &amp; adventure stories where your kids are the heroes. No ads, no data collected, works offline. Shown alongside an iPhone playing The Robot Who Needed Instructions starring Mira and Rio.">
 
   <script type="application/ld+json">
   {
@@ -76,7 +52,7 @@
         "@id": "https://attainailabs.com/#org",
         "name": "Attain AI Labs LLC",
         "url": "https://attainailabs.com/",
-        "email": "info@attainAILabs.com",
+        "email": "info@attainailabs.com",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Bellevue",
@@ -89,7 +65,7 @@
         "@id": "https://mywundertale.com/#website",
         "url": "https://mywundertale.com/",
         "name": "MyWunderTale",
-        "description": "Personalized audio stories where your kids are the main characters. Free, offline, no data collected.",
+        "description": "Personalized bedtime audio stories where your kids are the heroes.",
         "publisher": { "@id": "https://attainailabs.com/#org" },
         "inLanguage": "en"
       },
@@ -97,144 +73,112 @@
         "@type": "WebPage",
         "@id": "https://mywundertale.com/#webpage",
         "url": "https://mywundertale.com/",
-        "name": "MyWunderTale: Free Personalized Kids Story App & Bedtime Audio Stories",
+        "name": "MyWunderTale: Personalized Bedtime Audio Stories for Kids",
         "inLanguage": "en",
+        "dateModified": "2026-12-02",
         "isPartOf": { "@id": "https://mywundertale.com/#website" },
         "about": { "@id": "https://mywundertale.com/#app" },
-        "primaryImageOfPage": "https://mywundertale.com/assets/mywundertale-share-preview.png"
+        "primaryImageOfPage": "https://mywundertale.com/assets/share-preview.jpg"
       },
       {
         "@type": "MobileApplication",
         "@id": "https://mywundertale.com/#app",
         "name": "MyWunderTale",
-        "alternateName": [
-          "MyWunderTale: Personalized Stories",
-          "MyWunderTale Kids Story App",
-          "MyWunderTale Bedtime Stories"
-        ],
-        "disambiguatingDescription": "A free, privacy-first mobile app that narrates personalized bedtime audio stories featuring children's names and sibling co-stars using on-device text-to-speech without screens, ads, or internet required.",
-        "description": "MyWunderTale is a personalized audio story app for children aged 3 to 12. It weaves your child's name (and optionally a grown-up's or sibling's) directly into original bedtime and adventure stories. High-quality natural narration runs entirely on-device, allowing 100% offline playback on flights and road trips with zero ads, zero tracking, and complete privacy.",
+        "alternateName": ["MyWunderTale: Personalized Stories", "MyWunderTale Bedtime Stories"],
+        "description": "MyWunderTale is a personalized audio story app for children aged about 3 to 10. It reads original, human-written bedtime and adventure stories aloud with your children's names (and optionally a grown-up such as Mom or Dad) woven in. Narration is generated on the device, so stories play offline, with no ads, no account, and no family data leaving the device. The app is free to download; an optional Premium subscription adds every past Story of the Day, more narrators, and a second grown-up.",
         "operatingSystem": "iOS, iPadOS, Android",
-        "softwareRequirements": "Requires iOS 15.0 or later on iPhone and iPad, or Android 8.0 or later.",
-        "applicationCategory": "EntertainmentApplication, KidsApplication",
-        "applicationSubCategory": "Children's Audio Stories & Bedtime Entertainment",
-        "contentRating": "Everyone",
+        "applicationCategory": "EntertainmentApplication",
+        "applicationSubCategory": "Children's audio stories",
         "inLanguage": "en",
         "isAccessibleForFree": true,
-        "keywords": [
-          "kids story app",
-          "personalized kids story app",
-          "kids audio stories",
-          "free kids stories",
-          "free kids story app",
-          "bedtime story app",
-          "offline kids stories",
-          "screen-free bedtime routine",
-          "personalized sibling stories",
-          "bedtime stories with child name",
-          "kids stories without ads",
-          "on-device audio narration",
-          "children's audiobooks",
-          "safe apps for kids"
-        ],
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "category": "Free"
-        },
         "audience": {
           "@type": "PeopleAudience",
-          "audienceType": "Children aged 3-12, parents, families, caregivers",
+          "audienceType": "Children aged 3-10 and their parents and caregivers",
           "suggestedMinAge": 3,
-          "suggestedMaxAge": 12
+          "suggestedMaxAge": 10
         },
-        "privacyPolicy": "https://mywundertale.com/privacy.html",
-        "termsOfService": "https://mywundertale.com/terms.html",
-        "sameAs": [
-          "https://apps.apple.com/us/app/mywundertale/id6794829972",
-          "https://play.google.com/store/apps/details?id=com.attainailabs.mywundertale"
-        ],
-        "about": [
+        "offers": [
           {
-            "@type": "Thing",
-            "name": "Bedtime story",
-            "sameAs": [
-              "https://en.wikipedia.org/wiki/Bedtime_story",
-              "https://www.wikidata.org/wiki/Q1194207"
-            ]
+            "@type": "Offer",
+            "name": "MyWunderTale",
+            "description": "Free to download: personalized stories for up to 2 children, a collection of free stories, 2 narrator voices, 1 grown-up in stories, offline play, and no ads.",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
           },
           {
-            "@type": "Thing",
-            "name": "Children's literature",
-            "sameAs": [
-              "https://en.wikipedia.org/wiki/Children%27s_literature",
-              "https://www.wikidata.org/wiki/Q131539"
-            ]
+            "@type": "Offer",
+            "name": "MyWunderTale Premium, monthly",
+            "description": "Optional auto-renewing subscription with a 7-day free trial for eligible new subscribers.",
+            "price": "3.99",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "3.99",
+              "priceCurrency": "USD",
+              "billingDuration": "P1M",
+              "unitCode": "MON"
+            }
           },
           {
-            "@type": "Thing",
-            "name": "Speech synthesis",
-            "sameAs": [
-              "https://en.wikipedia.org/wiki/Speech_synthesis",
-              "https://www.wikidata.org/wiki/Q938740"
-            ]
-          },
-          {
-            "@type": "Thing",
-            "name": "Screen time",
-            "sameAs": [
-              "https://en.wikipedia.org/wiki/Screen_time",
-              "https://www.wikidata.org/wiki/Q25111166"
-            ]
-          },
-          {
-            "@type": "Thing",
-            "name": "Family",
-            "sameAs": [
-              "https://en.wikipedia.org/wiki/Family",
-              "https://www.wikidata.org/wiki/Q8436"
-            ]
-          },
-          {
-            "@type": "Thing",
-            "name": "Mobile app",
-            "sameAs": [
-              "https://en.wikipedia.org/wiki/Mobile_app",
-              "https://www.wikidata.org/wiki/Q620615"
-            ]
+            "@type": "Offer",
+            "name": "MyWunderTale Premium, annual",
+            "description": "Optional auto-renewing subscription with a 7-day free trial for eligible new subscribers.",
+            "price": "39.99",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "39.99",
+              "priceCurrency": "USD",
+              "billingDuration": "P1Y",
+              "unitCode": "ANN"
+            }
           }
         ],
         "featureList": [
-          "Your child's name woven naturally into every story",
-          "Personalized stories for one child or two siblings together as co-stars",
-          "Stories can include Mom, Dad, or what your kids call you",
-          "Custom phonetic pronunciation preview for any child name",
-          "Natural on-device narration with 100% offline playback",
-          "Zero ads, zero accounts, no tracking or analytics in the app",
-          "Nine diverse themes: adventure, imagination, learning, feelings, morals, habits, bedtime, travel, fun",
-          "Screen-free bedtime audio: sleep timer, autoplay, adjustable reading speed, and read-along text",
-          "Lock-screen and background audio playback",
-          "Optional nightly bedtime reminder notification",
-          "Parental gate protecting grown-up settings"
+          "Your child's name woven into every story, for one child or two siblings together",
+          "A grown-up such as Mom or Dad can be part of the story",
+          "Hear and adjust how the narrator says each name",
+          "A new Story of the Day, every day",
+          "Narration generated on the device, so stories play offline",
+          "No ads, no account or sign-up, no analytics in the app",
+          "Nine themes: adventure, imagination, learning, feelings, morals, good habits, bedtime, travel, fun",
+          "Sleep timer, autoplay, reading speed, read-along text and soft background music",
+          "Optional storytime reminder and a parental gate on settings",
+          "Optional Premium: every past Story of the Day, 6 narrators, and up to 2 grown-ups"
         ],
         "screenshot": [
-          "https://mywundertale.com/assets/screens/player-720.webp",
-          "https://mywundertale.com/assets/screens/library-720.webp",
-          "https://mywundertale.com/assets/screens/names-720.webp"
+          "https://mywundertale.com/assets/screens/player-start-720.webp",
+          "https://mywundertale.com/assets/screens/library-free-720.webp",
+          "https://mywundertale.com/assets/screens/name-check-720.webp",
+          "https://mywundertale.com/assets/screens/player-sleep-timer-720.webp"
         ],
         "image": "https://mywundertale.com/assets/brand/icon-512.png",
-        "downloadUrl": [
+        "privacyPolicy": "https://mywundertale.com/privacy",
+        "termsOfService": "https://mywundertale.com/terms",
+        "installUrl": [
           "https://apps.apple.com/us/app/mywundertale/id6794829972",
           "https://play.google.com/store/apps/details?id=com.attainailabs.mywundertale"
         ],
-        "installUrl": [
+        "sameAs": [
           "https://apps.apple.com/us/app/mywundertale/id6794829972",
           "https://play.google.com/store/apps/details?id=com.attainailabs.mywundertale"
         ],
         "author": { "@id": "https://attainailabs.com/#org" },
         "publisher": { "@id": "https://attainailabs.com/#org" }
+      },
+      {
+        "@type": "AudioObject",
+        "@id": "https://mywundertale.com/#sample",
+        "name": "Story sample: Maya, Leo, and the Fridge Magnet Mystery",
+        "description": "The opening of a free MyWunderTale learning story about magnets, personalized for Maya and Leo with Mom, narrated on the device by the Grace voice at the player's Slower speed.",
+        "contentUrl": "https://mywundertale.com/assets/audio/sample-fridge-magnet.m4a",
+        "encodingFormat": "audio/mp4",
+        "duration": "PT55S",
+        "inLanguage": "en",
+        "transcript": "Maya and Leo found the mystery during snack time. A big red magnet stuck to the refrigerator door. A wooden spoon slid off without even a wobble. Crumbs from lunch were still scattered across the table. But when Leo carried a steel safety pin past the refrigerator, it tugged sideways and snapped onto the magnet with a click. Maya jumped back, delighted. \"It moved by itself! Do it again!\" Mom pulled the pin away and let it snap back onto the magnet, just to watch Maya grin. Maya asked the first question. \"Why does the pin stick and the wooden spoon doesn't?\""
       },
       {
         "@type": "FAQPage",
@@ -243,74 +187,62 @@
           {
             "@type": "Question",
             "name": "What is MyWunderTale?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "MyWunderTale is a free personalized kids story app for iPhone, iPad and Android that reads original audio stories aloud with your child's name woven into every story. It is free to download and contains no ads."
-            }
+            "acceptedAnswer": { "@type": "Answer", "text": "MyWunderTale is a personalized kids story app for iPhone, iPad and Android. It reads original audio stories aloud with your children's names woven in, so they become the heroes of their own bedtime stories. It's free to download, has no ads, and works offline." }
           },
           {
             "@type": "Question",
             "name": "How does MyWunderTale personalize stories?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You add your child's first name, age and pronouns, and optionally what they call you, like Mom or Dad. The app weaves those details into each story and its title, then reads it aloud. Siblings can share a story as co-stars."
-            }
+            "acceptedAnswer": { "@type": "Answer", "text": "You add your child's first name and pronouns, and optionally what they call you, like Mom or Dad. The app weaves those details into each story and reads it aloud. Two siblings can share a story as co-stars, and you can hear and adjust how the narrator says each name." }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does MyWunderTale cost?",
+            "acceptedAnswer": { "@type": "Answer", "text": "MyWunderTale is free to download and free to keep using, with no ads. The free version includes personalized stories for up to two children, a collection of free stories, two narrator voice options, one grown-up in stories, offline play and bedtime player controls. Premium is optional and costs $3.99 a month or $39.99 a year in the US (local prices vary), with a 7-day free trial for eligible new subscribers." }
+          },
+          {
+            "@type": "Question",
+            "name": "What do I get with Premium?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Premium users get a new story every day that they can keep and an expanded story library. It also unlocks six narrator voice options and lets you add a second grown-up to the stories." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I cancel Premium?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Premium is billed by Apple or Google, so you cancel it in your App Store or Google Play subscriptions, which you can also open from Settings > Premium in the app. Cancel at least 24 hours before the renewal date to avoid the next charge. Deleting the app does not cancel a subscription." }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if Premium ends?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The app goes back to the free version. You keep the free stories and the two free narrator voices. Premium features are locked and come back if you subscribe again." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use it on more than one device?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Install MyWunderTale on each device. Premium belongs to the Apple Account or Google account that bought it, so use Restore purchases in Settings on another device signed in to the same account. Children's profiles are stored on each device, so you add them on each device. A subscription doesn't carry over between the App Store and Google Play." }
           },
           {
             "@type": "Question",
             "name": "Are the stories AI-generated?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Every story in MyWunderTale is created, written, and reviewed by humans to ensure it is kid-friendly, wholesome, and appropriate for the whole family. Each tale is crafted with care and intention so parents can always trust what their children are listening to."
-            }
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Every story in MyWunderTale is written and reviewed by people to make sure it is kid-friendly and wholesome. The narration voice is generated on your device, but the stories themselves are not." }
           },
           {
             "@type": "Question",
             "name": "Does MyWunderTale work offline?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. The app does not require Internet connectivity, so stories play with no Wi-Fi or cellular data, which makes it good for flights, road trips and places with poor signal."
-            }
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. The narration voice runs on your device, so after a one-time voice setup stories play with no Wi-Fi or mobile data. That makes it good for flights, road trips and places with a weak signal." }
           },
           {
             "@type": "Question",
             "name": "Is my child's information private?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Names, ages and profile details stay on your device. The app does not transmit or share any data. Feedback data is only sent if a grown-up chooses to submit feedback."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How much does it cost?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "MyWunderTale is completely free. You can play any story in the library as many times as you like for unlimited storytelling."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does MyWunderTale have ads?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. MyWunderTale is completely ad-free with no pop-ups, banners, or commercial interruptions."
-            }
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Names and profile details stay on your device, and the app has no ads, analytics or tracking. We only receive what an adult chooses to send us manually, such as feedback or an email, and the limited subscription purchase records Apple and Google share with app developers." }
           },
           {
             "@type": "Question",
             "name": "What ages is MyWunderTale for?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The stories are written for children roughly 3 to 12 years old, and each story shows its suggested age range."
-            }
+            "acceptedAnswer": { "@type": "Answer", "text": "The stories are written for children about 3 to 10 years old, though older kids and grown-ups enjoy them too." }
           },
           {
             "@type": "Question",
             "name": "Can I make sure the narrator says my child's name correctly?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. You can pick how the narrator pronounces each name, preview it out loud, and the story then uses exactly that pronunciation. Please share feedback if the names are not read correctly."
-            }
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. During setup you hear how the narrator says each name and can pick a different pronunciation or spell it the way it sounds. Stories then use exactly that pronunciation. If you still can't get it right, tell us from the same screen and we will work on improving it." }
           }
         ]
       }
@@ -606,10 +538,6 @@
       letter-spacing: -.01em;
     }
 
-    .on-light .store {
-      border-color: transparent;
-    }
-
     /* ---------- Hero ---------- */
     .hero {
       position: relative;
@@ -664,26 +592,6 @@
       gap: clamp(32px, 5vw, 72px);
     }
 
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 7px 14px;
-      border-radius: 999px;
-      background: rgba(37, 48, 71, .7);
-      border: 1px solid var(--line-2);
-      color: var(--gold-light);
-      font-size: .78rem;
-      font-weight: 800;
-      letter-spacing: .1em;
-      text-transform: uppercase;
-    }
-
-    .eyebrow svg {
-      width: 16px;
-      height: 16px;
-    }
-
     .hero h1 {
       margin-top: 20px;
       font-size: clamp(2.5rem, 5.2vw, 4.1rem);
@@ -703,6 +611,33 @@
       max-width: 34em;
       font-size: clamp(1.06rem, 1.5vw, 1.24rem);
       color: var(--text-2);
+    }
+
+    .hero-trust {
+      margin-top: 18px;
+      display: grid;
+      gap: 10px;
+      max-width: 34em;
+      color: var(--text-2);
+      font-size: 1rem;
+    }
+
+    .hero-trust li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .hero-trust svg {
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      color: var(--teal);
+      flex: none;
+    }
+
+    .hero-trust strong {
+      color: var(--text);
     }
 
     .hero .stores {
@@ -739,18 +674,6 @@
       min-height: 600px;
     }
 
-    .glow-art {
-      position: absolute;
-      z-index: -1;
-      width: 118%;
-      max-width: 560px;
-      left: 50%;
-      top: 50%;
-      transform: translate(-50%, -46%);
-      opacity: .38;
-      filter: blur(.4px) saturate(1.1);
-    }
-
     .phone {
       position: relative;
       width: 300px;
@@ -783,121 +706,7 @@
       filter: saturate(.8);
     }
 
-    .float-card {
-      position: absolute;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 12px 16px;
-      border-radius: 18px;
-      background: rgba(23, 32, 50, .86);
-      border: 1px solid var(--line-2);
-      -webkit-backdrop-filter: blur(10px);
-      backdrop-filter: blur(10px);
-      box-shadow: 0 18px 40px -18px rgba(0, 0, 0, .8);
-      font-size: .9rem;
-      line-height: 1.3;
-      color: var(--text-2);
-      animation: bob 7s ease-in-out infinite;
-    }
-
-    .float-card strong {
-      display: block;
-      color: var(--text);
-      font-weight: 800;
-    }
-
-    .float-card .dot {
-      width: 38px;
-      height: 38px;
-      border-radius: 12px;
-      display: grid;
-      place-items: center;
-      flex: none;
-    }
-
-    .float-card .dot svg {
-      width: 20px;
-      height: 20px;
-    }
-
-    .fc-name {
-      left: -8%;
-      top: 60%;
-    }
-
-    .fc-name .dot {
-      background: rgba(232, 199, 122, .16);
-      color: var(--gold);
-    }
-
-    .fc-offline {
-      right: -6%;
-      top: 34%;
-      animation-delay: -3.5s;
-    }
-
-    .fc-offline .dot {
-      background: rgba(143, 207, 196, .16);
-      color: var(--teal);
-    }
-
-    @keyframes bob {
-
-      0%,
-      100% {
-        transform: translateY(0);
-      }
-
-      50% {
-        transform: translateY(-8px);
-      }
-    }
-
-    /* ---------- Value strip ---------- */
-    .values {
-      border-block: 1px solid var(--line);
-      background: var(--surface);
-    }
-
-    .values ul {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
-
-    .values li {
-      display: flex;
-      gap: 14px;
-      align-items: flex-start;
-      padding: 26px 22px;
-    }
-
-    .values li+li {
-      border-left: 1px solid var(--line);
-    }
-
-    .values svg {
-      width: 26px;
-      height: 26px;
-      color: var(--gold);
-      flex: none;
-      margin-top: 2px;
-    }
-
-    .values strong {
-      display: block;
-      font-weight: 800;
-      color: var(--text);
-      line-height: 1.3;
-    }
-
-    .values span {
-      display: block;
-      font-size: .92rem;
-      color: var(--text-3);
-      line-height: 1.45;
-      margin-top: 3px;
-    }
+    
 
     /* ---------- Sections ---------- */
     section {
@@ -933,35 +742,6 @@
       margin-top: 16px;
       color: var(--text-2);
       font-size: 1.12rem;
-    }
-
-    /* What is (AEO answer block) */
-    .answer {
-      padding: clamp(64px, 8vw, 104px) 0 0;
-    }
-
-    .answer .wrap {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
-      gap: clamp(28px, 5vw, 72px);
-      align-items: start;
-    }
-
-    .answer h2 {
-      font-size: clamp(1.9rem, 3.6vw, 2.8rem);
-    }
-
-    .answer p {
-      color: var(--text-2);
-      font-size: 1.12rem;
-    }
-
-    .answer p+p {
-      margin-top: 14px;
-    }
-
-    .answer strong {
-      color: var(--text);
     }
 
     /* How it works - parchment, echoing the store artwork */
@@ -1041,7 +821,8 @@
       font-size: 1rem;
     }
 
-    .steps-hint {
+    .steps-hint,
+    .steps-dots {
       display: none;
     }
 
@@ -1067,31 +848,6 @@
       font-size: 1.12rem;
     }
 
-    .checks {
-      margin-top: 26px;
-      display: grid;
-      gap: 14px;
-    }
-
-    .checks li {
-      display: flex;
-      gap: 12px;
-      align-items: flex-start;
-      color: var(--text-2);
-    }
-
-    .checks li strong {
-      color: var(--text);
-    }
-
-    .checks svg {
-      width: 22px;
-      height: 22px;
-      flex: none;
-      color: var(--teal);
-      margin-top: 3px;
-    }
-
     .split-media {
       position: relative;
       display: grid;
@@ -1114,22 +870,36 @@
       width: 260px;
     }
 
-    .split-media .art {
+    /* Story of the Day: the library banner beside the reminder phone */
+    .daily-media .phone {
+      transform: translateX(16%);
+    }
+
+    .daily-card {
       position: absolute;
       z-index: 1;
-      width: 170px;
-      pointer-events: none;
-      filter: drop-shadow(0 18px 30px rgba(0, 0, 0, .45));
-    }
-
-    .art-tr {
-      top: 2%;
-      right: 4%;
-    }
-
-    .art-bl {
-      bottom: 4%;
       left: 2%;
+      bottom: 10%;
+      width: 250px;
+      overflow: hidden;
+      border-radius: 22px;
+      border: 1px solid rgba(232, 199, 122, .45);
+      background: #191F32;
+      box-shadow: 0 30px 60px -24px rgba(0, 0, 0, .9);
+    }
+
+    .daily-card img {
+      width: 100%;
+      height: auto;
+    }
+
+    @media (max-width: 600px) {
+      .daily-card {
+        width: 190px;
+        left: 0;
+        bottom: 8%;
+        border-radius: 18px;
+      }
     }
 
     .duo {
@@ -1149,136 +919,6 @@
     /* Bedtime controls grid */
     .controls {
       background: linear-gradient(180deg, var(--bg) 0%, var(--bg-deep) 50%, var(--bg) 100%);
-    }
-
-    .grid-cards {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 18px;
-    }
-
-    .card {
-      padding: 26px 24px;
-      border-radius: var(--radius);
-      background: linear-gradient(180deg, var(--surface-2), var(--surface));
-      border: 1px solid var(--line);
-      transition: border-color .25s, transform .25s;
-    }
-
-    .card:hover {
-      border-color: var(--line-2);
-      transform: translateY(-3px);
-    }
-
-    .card .ico {
-      width: 46px;
-      height: 46px;
-      border-radius: 14px;
-      display: grid;
-      place-items: center;
-      background: rgba(232, 199, 122, .12);
-      color: var(--gold);
-    }
-
-    .card .ico svg {
-      width: 24px;
-      height: 24px;
-    }
-
-    .card h3 {
-      margin-top: 18px;
-      font: 800 1.08rem/1.3 var(--font-body);
-      letter-spacing: 0;
-    }
-
-    .card p {
-      margin-top: 8px;
-      color: var(--text-3);
-      font-size: .97rem;
-      line-height: 1.55;
-    }
-
-    /* Themes */
-    .themes {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-      max-width: 860px;
-      margin: 0 auto;
-    }
-
-    .themes li {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 12px 20px;
-      border-radius: 999px;
-      background: color-mix(in srgb, var(--c) 14%, var(--surface));
-      border: 1.5px solid color-mix(in srgb, var(--c) 55%, transparent);
-      font-weight: 800;
-      color: var(--text);
-    }
-
-    .themes li::before {
-      content: "";
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: var(--c);
-    }
-
-    /* Bedtime band */
-    .band {
-      padding: 0 0 clamp(72px, 9vw, 120px);
-    }
-
-    .band-inner {
-      position: relative;
-      overflow: hidden;
-      border-radius: var(--radius-lg);
-      min-height: 420px;
-      display: flex;
-      align-items: center;
-      background: #0E2230;
-      border: 1px solid var(--line);
-    }
-
-    .band-inner picture,
-    .band-inner>img {
-      position: absolute;
-      inset: 0;
-    }
-
-    .band-inner picture img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: 70% 50%;
-    }
-
-    .band-inner::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(90deg, rgba(10, 22, 34, .92) 0%, rgba(10, 22, 34, .72) 42%, rgba(10, 22, 34, 0) 75%);
-    }
-
-    .band-copy {
-      position: relative;
-      z-index: 1;
-      max-width: 520px;
-      padding: clamp(32px, 5vw, 64px);
-    }
-
-    .band-copy h2 {
-      font-size: clamp(1.9rem, 3.6vw, 2.8rem);
-    }
-
-    .band-copy p {
-      margin-top: 16px;
-      color: var(--text-2);
-      font-size: 1.1rem;
     }
 
     /* FAQ */
@@ -1519,41 +1159,13 @@
       }
     }
 
-    /* ---------- Responsive ---------- */
-    @media (max-width: 1060px) {
-      .grid-cards {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .values ul {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .values li:nth-child(3) {
-        border-left: 0;
-      }
-
-      .values li:nth-child(n+3) {
-        border-top: 1px solid var(--line);
-      }
-
-      .fc-name {
-        left: -2%;
-      }
-
-      .fc-offline {
-        right: -2%;
-      }
-    }
-
     @media (max-width: 900px) {
       .nav a:not(.btn) {
         display: none;
       }
 
       .hero-grid,
-      .split,
-      .answer .wrap {
+    .split {
         grid-template-columns: minmax(0, 1fr);
       }
 
@@ -1563,6 +1175,12 @@
 
       .hero .lead {
         margin-inline: auto;
+      }
+
+      .hero-trust {
+        width: fit-content;
+        margin-inline: auto;
+        text-align: left;
       }
 
       .hero .stores,
@@ -1587,14 +1205,6 @@
         min-height: 480px;
       }
 
-      .band-inner::after {
-        background: linear-gradient(180deg, rgba(10, 22, 34, .2) 0%, rgba(10, 22, 34, .9) 55%);
-      }
-
-      .band-inner {
-        align-items: flex-end;
-        min-height: 520px;
-      }
     }
 
     @media (max-width: 1023px) {
@@ -1642,9 +1252,41 @@
         width: min(100%, 230px);
       }
 
+      .steps-dots {
+        display: flex;
+        justify-content: center;
+        gap: 4px;
+      }
+
+      .steps-dots button {
+        width: 28px;
+        height: 28px;
+        padding: 0;
+        border: 0;
+        background: none;
+        cursor: pointer;
+        display: grid;
+        place-items: center;
+      }
+
+      .steps-dots button::before {
+        content: "";
+        width: 8px;
+        height: 8px;
+        border-radius: 999px;
+        background: var(--gold-deep);
+        opacity: .3;
+        transition: width .2s ease, opacity .2s ease;
+      }
+
+      .steps-dots button[aria-current]::before {
+        width: 22px;
+        opacity: 1;
+      }
+
       .steps-hint {
         display: block;
-        margin-top: 4px;
+        margin-top: 0;
         text-align: center;
         color: var(--ink-2);
         font-size: .9rem;
@@ -1718,49 +1360,6 @@
         right: -2%;
       }
 
-      .glow-art {
-        width: 120%;
-      }
-
-      .float-card {
-        padding: 9px 12px;
-        font-size: .78rem;
-        border-radius: 14px;
-      }
-
-      .float-card .dot {
-        width: 30px;
-        height: 30px;
-        border-radius: 10px;
-      }
-
-      .fc-name {
-        left: 0;
-        top: 58%;
-      }
-
-      .fc-offline {
-        right: 0;
-        top: 31%;
-      }
-
-      .values ul {
-        grid-template-columns: minmax(0, 1fr);
-      }
-
-      .values li {
-        padding: 18px 4px;
-      }
-
-      .values li+li {
-        border-left: 0;
-        border-top: 1px solid var(--line);
-      }
-
-      .grid-cards {
-        grid-template-columns: minmax(0, 1fr);
-      }
-
       .split-media {
         min-height: 0;
         padding: 36px 0;
@@ -1768,10 +1367,6 @@
 
       .split-media .phone {
         width: 230px;
-      }
-
-      .split-media .art {
-        width: 110px;
       }
 
       .duo .phone {
@@ -1812,11 +1407,1716 @@
     @media print {
 
       .site-header,
-      .stars,
-      .float-card,
-      .glow-art,
-      .cookie-banner {
+    .stars,
+    .cookie-banner {
         display: none;
+      }
+    }
+
+    /* ---------- Added 2026-11: listen, premium, pricing ---------- */
+    .nav a[aria-current="page"] {
+      color: var(--gold);
+    }
+
+    .split-title {
+      font-size: clamp(2rem, 4vw, 3.1rem);
+    }
+
+    .kicker svg {
+      width: 16px;
+      height: 16px;
+      margin-right: 6px;
+      vertical-align: -2px;
+    }
+
+    .more-link {
+      margin-top: 22px;
+    }
+
+    .more-link a {
+      color: var(--gold);
+      font-weight: 800;
+      text-underline-offset: 4px;
+    }
+
+    .hero-listen {
+      margin-top: 18px;
+    }
+
+    .hero-listen a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--gold-light);
+      font-weight: 800;
+      text-underline-offset: 4px;
+    }
+
+    .hero-listen svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .sp-icon-pause,
+    .is-playing .sp-icon-play {
+      display: none;
+    }
+
+    .is-playing .sp-icon-pause {
+      display: block;
+    }
+
+    .sp-end {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 28px 22px;
+      background: rgba(10, 15, 27, .94);
+      animation: sp-fade .5s ease both;
+    }
+
+    .sp-end[hidden] {
+      display: none;
+    }
+
+    @keyframes sp-fade {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    .sp-end-q {
+      font: 700 1.4rem/1.2 var(--font-display);
+      color: var(--text);
+      text-wrap: balance;
+    }
+
+    .sp-end-a {
+      color: var(--text-2);
+      font-size: .95rem;
+    }
+
+    .stores-sm {
+      flex-direction: column;
+      align-items: stretch;
+      width: 100%;
+      max-width: 220px;
+      margin-top: 6px;
+      gap: 10px;
+    }
+
+    .stores-sm .store {
+      min-width: 0;
+      height: 50px;
+      justify-content: center;
+    }
+
+    .stores-sm .store strong {
+      font-size: 1.05rem;
+    }
+
+    .sp-replay {
+      margin-top: 4px;
+      min-height: 44px;
+      padding: 0 18px;
+      border: 0;
+      background: none;
+      color: var(--gold-light);
+      font: 800 .95rem/1 var(--font-body);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      cursor: pointer;
+    }
+
+    .price {
+      margin-top: 14px;
+      color: var(--text-2);
+      font-weight: 700;
+    }
+
+    .price strong {
+      font: 700 2.6rem/1 var(--font-display);
+      color: var(--text);
+      margin-right: 4px;
+    }
+
+    .plan-note {
+      margin-top: 8px;
+      color: var(--text-2);
+    }
+
+    .plan-note strong {
+      color: var(--text);
+    }
+
+    .badge {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(143, 207, 196, .16);
+      color: var(--teal);
+      font-size: .8rem;
+      font-weight: 800;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--gold-light);
+      border: 1.5px solid var(--gold);
+      box-shadow: none;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(232, 199, 122, .12);
+      box-shadow: none;
+    }
+
+    .trial {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: auto;
+      color: var(--gold-light);
+      font-weight: 800;
+    }
+
+    .trial svg {
+      width: 18px;
+      height: 18px;
+      flex: none;
+    }
+
+    .plan-how {
+      margin-top: 10px;
+      color: var(--text-3);
+      font-size: .95rem;
+    }
+
+    .plan-how strong {
+      color: var(--text-2);
+    }
+
+    .fine-print {
+      max-width: 880px;
+      margin: 28px auto 0;
+      display: grid;
+      gap: 8px;
+      color: var(--text-3);
+      font-size: .92rem;
+      line-height: 1.55;
+    }
+
+    .fine-print li {
+      position: relative;
+      padding-left: 16px;
+    }
+
+    .fine-print li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: .65em;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--text-3);
+    }
+
+    .fine-print a {
+      color: var(--text-2);
+      text-underline-offset: 3px;
+    }
+
+    /* ---------- Added 2026-11 (round 2): mobile structure ---------- */
+    .how {
+      margin-top: clamp(48px, 6vw, 88px);
+    }
+
+    .tap {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+    }
+
+    /* Jump links under the header (phones and small tablets) */
+    .jump {
+      display: none;
+    }
+
+    /* Demo labels look like labels, not buttons */
+
+    [data-demo] {
+      cursor: default;
+    }
+
+    .player-col {
+      grid-area: player;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .player-col {
+        width: 100%;
+        min-width: 0;
+      }
+    }
+
+    .player-caption {
+      max-width: 300px;
+      text-align: center;
+      color: var(--text-3);
+      font-size: .9rem;
+      line-height: 1.45;
+    }
+
+    .store small {
+      font-size: .8rem;
+    }
+
+    .badge {
+      font-size: .82rem;
+    }
+
+    /* "A story for every mood": a staggered shelf of free story cards, shaped
+       like the app's library cards. 6 across, then 4, 3 and 2 (8 cards). */
+    .shelf {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 16px;
+      max-width: 1120px;
+      margin: clamp(28px, 4vw, 44px) auto 0;
+      padding: 0 0 28px;
+      list-style: none;
+    }
+
+    .book {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      border-radius: 18px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      box-shadow: 0 22px 44px -26px rgba(0, 0, 0, .85);
+    }
+
+    .book:nth-child(even) {
+      transform: translateY(28px);
+    }
+
+    .book img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      background: var(--surface-2);
+    }
+
+    .book-title {
+      padding: 10px 12px 0;
+      color: var(--text);
+      font-size: .92rem;
+      font-weight: 800;
+      line-height: 1.3;
+    }
+
+    .book {
+      position: relative;
+    }
+
+    .book-theme {
+      margin-top: auto;
+      padding: 4px 12px 12px;
+      color: var(--text-3);
+      font-size: .78rem;
+      font-weight: 700;
+    }
+
+    .book-theme span {
+      color: var(--c);
+    }
+
+    /* Premium mark, like the app's ribbon on Premium covers */
+    .book-premium {
+      display: inline-grid;
+      place-items: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: var(--on-gold);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, .45);
+    }
+
+    .book .book-premium {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      z-index: 1;
+    }
+
+    .book-premium svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    @media (max-width: 1060px) {
+      .shelf {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .book:nth-child(n+17) {
+        display: none;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .shelf {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+        padding-bottom: 0;
+      }
+
+      .book:nth-child(even) {
+        transform: none;
+      }
+
+      .book:nth-child(n+17) {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .shelf {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding-bottom: 22px;
+      }
+
+      .book:nth-child(even) {
+        transform: translateY(22px);
+      }
+
+      .book:nth-child(n+11) {
+        display: none;
+      }
+
+      .book-title {
+        padding: 9px 10px 0;
+        font-size: .86rem;
+      }
+
+      .book-theme {
+        padding: 3px 10px 10px;
+      }
+    }
+
+    /* Library points under the story shelf */
+    .library-points {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px 28px;
+      max-width: 1000px;
+      margin: clamp(36px, 5vw, 56px) auto 0;
+    }
+
+    .library-points li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      color: var(--text-2);
+      font-size: .98rem;
+      line-height: 1.5;
+    }
+
+    .library-points strong {
+      color: var(--text);
+    }
+
+    .library-points svg {
+      width: 22px;
+      height: 22px;
+      flex: none;
+      margin-top: 2px;
+      color: var(--gold);
+    }
+
+    .library {
+      padding-top: 0;
+    }
+
+    /* Sticky store bar (phones) */
+    .get-bar {
+      position: fixed;
+      left: 12px;
+      right: 12px;
+      bottom: calc(12px + env(safe-area-inset-bottom));
+      z-index: 80;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 10px 10px 12px;
+      border-radius: 18px;
+      background: rgba(23, 32, 50, .96);
+      border: 1px solid var(--line-2);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 18px 40px -12px rgba(0, 0, 0, .85);
+      transform: translateY(140%);
+      transition: transform .3s ease;
+    }
+
+    .get-bar.is-visible {
+      transform: none;
+    }
+
+    .get-bar[hidden] {
+      display: none;
+    }
+
+    .get-bar img {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      flex: none;
+    }
+
+    .get-bar p {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+      font-size: .9rem;
+      color: var(--text-2);
+      min-width: 0;
+    }
+
+    .get-bar strong {
+      color: var(--text);
+    }
+
+    .get-bar .btn {
+      margin-left: auto;
+      flex: none;
+    }
+
+    /* Desktop download panel */
+    .get-panel {
+      width: min(92vw, 520px);
+      padding: 32px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--line-2);
+      background: var(--surface);
+      color: var(--text);
+      text-align: center;
+    }
+
+    .get-panel::backdrop {
+      background: rgba(5, 7, 13, .7);
+    }
+
+    .get-panel h2 {
+      font-size: 1.8rem;
+    }
+
+    .get-panel>p {
+      margin-top: 8px;
+      color: var(--text-2);
+    }
+
+    .get-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border: 0;
+      border-radius: 50%;
+      background: transparent;
+      color: var(--text-2);
+      cursor: pointer;
+    }
+
+    .get-close:hover {
+      background: var(--surface-2);
+      color: var(--text);
+    }
+
+    .get-close svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .get-grid {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      margin-top: 24px;
+    }
+
+    .qr {
+      margin: 0;
+    }
+
+    .qr img {
+      width: 160px;
+      height: 160px;
+      padding: 10px;
+      border-radius: 16px;
+      background: #fff;
+    }
+
+    .qr figcaption {
+      margin-top: 8px;
+      color: var(--text-3);
+      font-size: .85rem;
+    }
+
+    @media (min-width: 901px) {
+      .get-bar {
+        display: none;
+      }
+    }
+
+    @media (max-width: 900px) {
+      html {
+        scroll-padding-top: 112px;
+      }
+
+      /* Centered when the links fit; if they ever overflow, the spacers
+         collapse and the row starts at the left edge instead of cropping both ends. */
+      .jump {
+        display: flex;
+        gap: 4px;
+        border-top: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+        overflow-x: auto;
+        scrollbar-width: none;
+      }
+
+      .jump::-webkit-scrollbar {
+        display: none;
+      }
+
+      .jump::before,
+      .jump::after {
+        content: "";
+        margin: auto;
+      }
+
+      .jump a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0 14px;
+        color: var(--text-2);
+        font-weight: 800;
+        font-size: .92rem;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+
+      /* Phones: the sample player is right under the headline, so skip "Listen"
+         and keep the other four links fully visible. */
+      @media (max-width: 600px) {
+        .jump .jump-wide {
+          display: none;
+        }
+      }
+
+      @media (max-width: 380px) {
+        .jump {
+          gap: 0;
+        }
+
+        .jump a {
+          padding: 0 10px;
+        }
+      }
+
+      .jump a:hover,
+      .jump a:focus-visible {
+        color: var(--gold);
+      }
+
+      /* Heading and text before the picture */
+      .split .split-copy {
+        order: -1;
+      }
+
+      .split.reverse .split-media {
+        order: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .site-header .wrap {
+        height: 56px;
+      }
+
+      .hero-meta {
+        font-size: .9rem;
+      }
+
+      .phone-back {
+        display: none;
+      }
+
+      .split+.split {
+        margin-top: 64px;
+      }
+
+      .split-media {
+        padding: 20px 0;
+      }
+
+      .split-media .phone {
+        width: 200px;
+      }
+
+      .duo .duo-extra {
+        display: none;
+      }
+
+      .duo .phone {
+        width: 220px;
+      }
+
+      .duo .phone:last-child {
+        margin-top: 0;
+      }
+
+      .library-points {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+      }
+
+      .get-panel {
+        padding: 28px 20px;
+      }
+
+      .get-grid {
+        flex-direction: column;
+      }
+
+      .site-footer {
+        padding-bottom: 104px;
+      }
+    }
+
+    /* Collapsible on phones (transcript, comparison table) */
+    details[data-open-wide]>summary {
+      list-style: none;
+      cursor: pointer;
+    }
+
+    details[data-open-wide]>summary::-webkit-details-marker {
+      display: none;
+    }
+
+    @media (min-width: 901px) {
+      details[data-open-wide]>summary {
+        pointer-events: none;
+      }
+    }
+
+    @media (max-width: 900px) {
+      details[data-open-wide]>summary {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 44px;
+      }
+
+      details[data-open-wide]>summary::after {
+        content: "";
+        width: 10px;
+        height: 10px;
+        margin-right: 6px;
+        border-right: 2.5px solid var(--gold);
+        border-bottom: 2.5px solid var(--gold);
+        transform: rotate(45deg) translateY(-3px);
+      }
+
+      details[data-open-wide][open]>summary::after {
+        transform: rotate(-135deg) translateY(-3px);
+      }
+
+    }
+
+    @media (max-width: 600px) {
+      .section {
+        padding: 56px 0;
+      }
+    }
+
+    /* ---------- Added 2026-11 (round 3): varied layouts, compact cookie card ---------- */
+    .section+.section:not(.listen) {
+      padding-top: clamp(24px, 4vw, 56px);
+    }
+
+    .steps {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: clamp(20px, 4vw, 56px);
+      max-width: 1000px;
+      margin-inline: auto;
+    }
+
+    .step .phone {
+      width: min(100%, 290px);
+    }
+
+    .name-note {
+      margin-top: 24px;
+      padding-left: 18px;
+      border-left: 3px solid var(--gold);
+      color: var(--text-2);
+      font-size: 1.05rem;
+    }
+
+    .promises {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      margin-top: clamp(80px, 10vw, 140px);
+      border-top: 1px solid var(--line);
+    }
+
+    .promise {
+      padding: clamp(32px, 4vw, 56px) clamp(24px, 4vw, 56px) 0 0;
+    }
+
+    .promise+.promise {
+      padding-right: 0;
+      padding-left: clamp(24px, 4vw, 56px);
+      border-left: 1px solid var(--line);
+    }
+
+    .promise-ico {
+      width: 30px;
+      height: 30px;
+      color: var(--gold);
+    }
+
+    .promise h3 {
+      margin-top: 18px;
+      font-size: clamp(1.7rem, 3vw, 2.4rem);
+    }
+
+    .promise p {
+      margin-top: 14px;
+      max-width: 34em;
+      color: var(--text-2);
+      font-size: 1.08rem;
+    }
+
+    .promise .more-link {
+      margin-top: 18px;
+    }
+
+    .specs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: clamp(32px, 6vw, 96px);
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .specs div {
+      display: grid;
+      grid-template-columns: 190px minmax(0, 1fr);
+      gap: 16px;
+      padding: 18px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .specs dt {
+      color: var(--text);
+      font-weight: 800;
+    }
+
+    .specs dd {
+      margin: 0;
+      color: var(--text-2);
+    }
+
+    .cookie-banner {
+      right: auto;
+      max-width: 380px;
+      margin: 0;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 12px;
+      padding: 14px 16px;
+      font-size: .85rem;
+    }
+
+    .cookie-banner .cookie-actions {
+      justify-content: flex-end;
+    }
+
+    @media (max-width: 760px) {
+      .promises {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .promise,
+      .promise+.promise {
+        padding: 32px 0 0;
+        border-left: 0;
+      }
+
+      .promise+.promise {
+        margin-top: 32px;
+        border-top: 1px solid var(--line);
+      }
+
+      .specs {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .specs div {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2px;
+        padding: 14px 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .cookie-banner {
+        right: 12px;
+        max-width: none;
+      }
+    }
+
+    @media (max-width: 599px) {
+      .step .phone {
+        width: min(100%, 240px);
+      }
+    }
+
+    /* ---------- Added 2026-11 (round 4): player in the hero, tiers, screenshots ---------- */
+    .hero {
+      overflow-x: clip;
+    }
+
+    .hero-visual {
+      min-height: 0;
+    }
+
+    .hero-visual .phone-back {
+      width: 260px;
+      right: -4%;
+      top: 6%;
+      opacity: .85;
+      filter: none;
+    }
+
+    .hero .player-col {
+      grid-area: auto;
+      position: relative;
+    }
+
+    @media (min-width: 901px) {
+      .hero-listen {
+        display: none;
+      }
+    }
+
+    /* Bedtime controls: the player beside the list */
+    .controls-grid {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      gap: clamp(36px, 6vw, 88px);
+      align-items: center;
+    }
+
+    .controls-media .phone {
+      width: 280px;
+    }
+
+    .controls-copy h2 {
+      font-size: clamp(2rem, 4vw, 3.1rem);
+    }
+
+    .controls-copy .sub {
+      margin-top: 16px;
+      color: var(--text-2);
+      font-size: 1.12rem;
+    }
+
+    .controls-copy .specs {
+      grid-template-columns: minmax(0, 1fr);
+      margin-top: 28px;
+      max-width: none;
+    }
+
+    .controls-copy .specs div {
+      grid-template-columns: 180px minmax(0, 1fr);
+      padding: 14px 0;
+    }
+
+    /* Pricing: what's free, then what Premium adds */
+    .tiers {
+      display: grid;
+      gap: 22px;
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+
+    .tier {
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--line-2);
+      background: linear-gradient(180deg, var(--surface-2), var(--surface));
+    }
+
+    .tier-free {
+      display: grid;
+      grid-template-columns: minmax(220px, .8fr) minmax(0, 2fr);
+      gap: 28px clamp(28px, 4vw, 56px);
+      padding: 30px clamp(22px, 3vw, 36px);
+    }
+
+    .tier h3 {
+      font-size: 1.6rem;
+    }
+
+    .tier-head .btn {
+      margin-top: 20px;
+    }
+
+    .tier-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px 28px;
+      align-content: center;
+    }
+
+    .tier-list li {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      color: var(--text-2);
+    }
+
+    .tier-list svg {
+      width: 20px;
+      height: 20px;
+      flex: none;
+      margin-top: 3px;
+      color: var(--teal);
+    }
+
+    .tier-premium {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+      gap: clamp(28px, 4vw, 56px);
+      align-items: center;
+      padding: clamp(28px, 4vw, 48px) clamp(22px, 4vw, 48px);
+      border-color: rgba(232, 199, 122, .6);
+      background:
+        radial-gradient(600px 320px at 85% 20%, rgba(232, 199, 122, .18), transparent 70%),
+        linear-gradient(180deg, #1F2A44, var(--surface));
+      box-shadow: 0 40px 80px -40px rgba(232, 199, 122, .35);
+    }
+
+    .tier-premium h3 {
+      font-size: clamp(2rem, 4vw, 2.8rem);
+    }
+
+    .tier-plus {
+      margin-top: 22px;
+      color: var(--text);
+      font-weight: 800;
+    }
+
+    .perks {
+      display: grid;
+      gap: 18px;
+      margin: 16px 0 26px;
+    }
+
+    .perks li {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .perk-ico {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      flex: none;
+      border-radius: 14px;
+      background: rgba(232, 199, 122, .16);
+      color: var(--gold);
+    }
+
+    .perk-ico svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .perks h4 {
+      margin: 0;
+      padding-top: 2px;
+      font: 800 1.12rem/1.3 var(--font-body);
+      color: var(--text);
+    }
+
+    .perks p {
+      margin: 2px 0 0;
+      color: var(--text-2);
+    }
+
+    .tier-premium .trial {
+      margin-top: 0;
+    }
+
+    .tier-premium .btn {
+      margin-top: 16px;
+    }
+
+    .tier-media {
+      display: grid;
+      place-items: center;
+    }
+
+    /* Premium card: the library on iPad, with the iPhone in front of it */
+    .devices {
+      position: relative;
+      width: min(100%, 440px);
+      margin-inline: auto;
+      padding-bottom: 8%;
+    }
+
+    .ipad {
+      width: 84%;
+      margin-left: auto;
+      aspect-ratio: 1640 / 2360;
+      padding: 12px;
+      border-radius: 34px;
+      background: linear-gradient(145deg, #2A3248, #0B0F19 40%, #1A2030);
+      box-shadow:
+        0 0 0 1px rgba(242, 236, 221, .12) inset,
+        0 40px 80px -30px rgba(0, 0, 0, .85),
+        0 0 90px -20px rgba(232, 199, 122, .3);
+    }
+
+    .ipad img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 22px;
+    }
+
+    .devices .phone {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      z-index: 1;
+      width: 36%;
+      padding: 6px;
+      border-radius: 28px;
+    }
+
+    .devices .phone img {
+      border-radius: 23px;
+    }
+
+    @media (max-width: 600px) {
+      .ipad {
+        padding: 8px;
+        border-radius: 24px;
+      }
+
+      .ipad img {
+        border-radius: 16px;
+      }
+
+      .devices .phone {
+        padding: 5px;
+        border-radius: 22px;
+      }
+
+      .devices .phone img {
+        border-radius: 18px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .hero-visual {
+        padding-top: 24px;
+      }
+
+      .controls-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .controls-media {
+        order: 2;
+        display: grid;
+        place-items: center;
+      }
+
+      .tier-free,
+      .tier-premium {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero-visual .phone-back {
+        display: block;
+        width: 204px;
+        right: -26px;
+        top: 36px;
+        opacity: .72;
+      }
+
+      .controls-media .phone {
+        width: 220px;
+      }
+
+      .controls-copy .specs div {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2px;
+      }
+
+      .tier-list {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+    }
+
+    /* Cookie card: centered at the bottom */
+    .cookie-banner {
+      right: 16px;
+      max-width: 640px;
+      margin-inline: auto;
+      flex-direction: row;
+      align-items: center;
+    }
+
+    @media (max-width: 600px) {
+      .cookie-banner {
+        flex-direction: column;
+        align-items: stretch;
+      }
+    }
+
+    /* ---------- Added 2026-11 (round 5): the sample player as the app's own player ----------
+       An iPhone 16 Pro screen (402 x 874 points) laid out with the app's
+       player measurements (lib/features/player/), then scaled to fit.
+       --w is the phone's outer width in CSS px, unitless so it can feed scale(). */
+    .iphone {
+      --w: 320;
+      position: relative;
+      width: calc(var(--w) * 1px);
+      padding: calc(var(--w) * .026px);
+      border-radius: calc(var(--w) * .165px);
+      background: linear-gradient(145deg, #2A3248, #0B0F19 40%, #1A2030);
+      box-shadow:
+        0 0 0 1px rgba(242, 236, 221, .12) inset,
+        0 40px 80px -30px rgba(0, 0, 0, .85),
+        0 0 90px -20px rgba(232, 199, 122, .35);
+    }
+
+    .iphone-viewport {
+      position: relative;
+      aspect-ratio: 402 / 874;
+      overflow: hidden;
+      border-radius: calc(var(--w) * .14px);
+      background: #101726;
+    }
+
+    .iphone-screen {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 402px;
+      height: 874px;
+      display: flex;
+      flex-direction: column;
+      padding-bottom: 34px;
+      transform-origin: 0 0;
+      transform: scale(calc(var(--w) * .948 / 402));
+      background: #101726;
+      color: #F2ECDD;
+      font-family: var(--font-body);
+      text-align: left;
+    }
+
+    .iphone-screen p {
+      margin: 0;
+    }
+
+    .iphone-screen button {
+      font: inherit;
+      color: inherit;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .ip-status {
+      position: relative;
+      flex: none;
+      height: 62px;
+    }
+
+    .ip-time {
+      position: absolute;
+      top: 19px;
+      left: 0;
+      width: 150px;
+      text-align: center;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -.2px;
+    }
+
+    .ip-island {
+      position: absolute;
+      top: 11px;
+      left: 50%;
+      width: 124px;
+      height: 36px;
+      margin-left: -62px;
+      border-radius: 20px;
+      background: #000;
+    }
+
+    .ip-icons {
+      position: absolute;
+      top: 23px;
+      right: 0;
+      width: 150px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .ip-icons svg {
+      height: 12px;
+      width: auto;
+      fill: currentColor;
+    }
+
+    .ip-icons svg:last-child {
+      height: 13px;
+    }
+
+    .ap-bar {
+      flex: none;
+      display: flex;
+      align-items: center;
+      height: 56px;
+      padding-right: 4px;
+    }
+
+    .ap-icon,
+    .ap-round,
+    .ap-opt {
+      padding: 0;
+      border: 0;
+      background: none;
+      cursor: pointer;
+    }
+
+    .ap-icon {
+      display: grid;
+      place-items: center;
+      width: 48px;
+      height: 48px;
+      color: #C6CFE0;
+    }
+
+    .ap-icon svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+
+    .ap-icon-lg {
+      width: 56px;
+      color: #F2ECDD;
+    }
+
+    .ap-icon-lg svg {
+      width: 30px;
+      height: 30px;
+    }
+
+    .ap-brand {
+      flex: 1;
+      color: #E8C77A;
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    .ap-head {
+      flex: none;
+      padding: 2px 28px 0;
+      text-align: center;
+    }
+
+    .ap-title {
+      color: #F2ECDD;
+      font: 700 24px/1.24 var(--font-display);
+    }
+
+    .ap-by {
+      margin-top: 2px !important;
+      color: #C6CFE0;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+
+    .ap-themes {
+      display: flex;
+      justify-content: center;
+      gap: 4px;
+      margin-top: 6px !important;
+      color: #8D9AB2;
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.35;
+    }
+
+    .ap-themes span {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 0 3px;
+    }
+
+    .ap-themes svg {
+      width: 13px;
+      height: 13px;
+      fill: currentColor;
+    }
+
+    .ap-middle {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      padding: 8px 28px;
+    }
+
+    .ap-lyric {
+      width: 100%;
+      padding: 16px 18px;
+      border-radius: 14px;
+      border: 1px solid rgba(232, 199, 122, .22);
+      background: rgba(37, 48, 71, .82);
+      color: #F2ECDD;
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.55;
+      text-align: center;
+      animation: sp-fade .22s ease both;
+    }
+
+    .ap-foot {
+      flex: none;
+      padding: 0 28px 16px;
+    }
+
+    .ap-progress {
+      display: flex;
+      align-items: center;
+      height: 20px;
+      margin-top: 8px;
+    }
+
+    .iphone .sp-bar {
+      width: 100%;
+      height: 3px;
+      overflow: hidden;
+      border-radius: 4px;
+      background: #35415A;
+    }
+
+    .iphone .sp-bar span {
+      display: block;
+      width: 0;
+      height: 100%;
+      background: linear-gradient(90deg, #E8C77A, #F5DFA6);
+      transition: width .25s linear;
+    }
+
+    .ap-left {
+      margin-top: 4px !important;
+      color: #C6CFE0;
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.35;
+      text-align: right;
+    }
+
+    .ap-transport {
+      display: flex;
+      align-items: center;
+      justify-content: space-evenly;
+      max-width: 420px;
+      margin: 8px auto 0;
+    }
+
+    .ap-round {
+      position: relative;
+      display: grid;
+      place-items: center;
+      width: 48px;
+      height: 48px;
+      color: #C6CFE0;
+    }
+
+    .ap-round::before {
+      content: "";
+      position: absolute;
+      inset: 4px;
+      border-radius: 50%;
+      border: 1px solid #35415A;
+      background: #1C263A;
+    }
+
+    .ap-round svg {
+      position: relative;
+      width: 22px;
+      height: 22px;
+      fill: currentColor;
+    }
+
+    .ap-round.is-on {
+      color: #E8C77A;
+    }
+
+    .ap-round.is-on::before {
+      border-color: #E8C77A;
+      background: rgba(232, 199, 122, .18);
+    }
+
+    .ap-play {
+      position: relative;
+      display: grid;
+      place-items: center;
+      width: 76px;
+      height: 76px;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      background: #E8C77A;
+      color: #2B210D;
+      box-shadow: 0 5px 18px 1px rgba(232, 199, 122, .24);
+      cursor: pointer;
+    }
+
+    .ap-play svg {
+      width: 42px;
+      height: 42px;
+      fill: currentColor;
+    }
+
+    /* Until the sample has been played, the Play button pulses. */
+    .iphone:not(.has-played) .ap-play {
+      animation: ap-breathe 2s ease-in-out infinite;
+    }
+
+    .iphone:not(.has-played) .ap-play::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      animation: ap-ring 2s ease-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes ap-breathe {
+
+      0%,
+      100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.07);
+      }
+    }
+
+    @keyframes ap-ring {
+      0% {
+        box-shadow: 0 0 0 0 rgba(232, 199, 122, .65);
+      }
+
+      100% {
+        box-shadow: 0 0 0 26px rgba(232, 199, 122, 0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .iphone:not(.has-played) .ap-play,
+      .iphone:not(.has-played) .ap-play::after {
+        animation: none;
+      }
+
+      .iphone:not(.has-played) .ap-play::after {
+        box-shadow: 0 0 0 8px rgba(232, 199, 122, .25);
+      }
+    }
+
+    .ap-options {
+      display: flex;
+      gap: 6px;
+      margin-top: 14px;
+    }
+
+    .ap-opt {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .ap-pill {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 48px;
+      border-radius: 999px;
+      border: 1px solid #35415A;
+      background: #1C263A;
+      color: #F2ECDD;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .ap-opt.is-on .ap-pill {
+      border: 1.5px solid #E8C77A;
+      background: rgba(232, 199, 122, .18);
+      color: #E8C77A;
+    }
+
+    .ap-switch {
+      position: relative;
+      width: 30px;
+      height: 18px;
+      border-radius: 9px;
+      background: #35415A;
+    }
+
+    .ap-switch::after {
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 3px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #C6CFE0;
+    }
+
+    .ap-cap {
+      color: #C6CFE0;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .2px;
+    }
+
+    .ip-home {
+      position: absolute;
+      bottom: 8px;
+      left: 50%;
+      width: 140px;
+      height: 5px;
+      margin-left: -70px;
+      border-radius: 3px;
+      background: #F2ECDD;
+      opacity: .85;
+    }
+
+    .iphone-screen :focus-visible {
+      outline: 3px solid #F5DFA6;
+      outline-offset: 2px;
+      border-radius: 999px;
+    }
+
+    /* Tip shown next to a demo-only control (positioned by site.js). */
+    .iphone .demo-tip {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      z-index: 3;
+      margin: 0;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--line-2);
+      background: var(--surface-3);
+      color: var(--text);
+      font-size: .85rem;
+      font-weight: 800;
+      white-space: nowrap;
+      transform: translate(-50%, calc(-100% - 8px));
+      box-shadow: 0 10px 24px -10px rgba(0, 0, 0, .8);
+      pointer-events: none;
+    }
+
+    .iphone .demo-tip[hidden] {
+      display: none;
+    }
+
+    /* End card over the screen, at normal page size */
+    .iphone .sp-end {
+      inset: calc(var(--w) * .026px);
+      border-radius: calc(var(--w) * .14px);
+      padding: 24px 18px;
+      background: rgba(16, 23, 38, .96);
+      text-align: center;
+    }
+
+    .iphone .sp-end img {
+      width: 100%;
+      max-width: 240px;
+      height: auto;
+      aspect-ratio: 2 / 1;
+      object-fit: cover;
+      border-radius: 14px;
+    }
+
+    .hero .player-col {
+      gap: 16px;
+    }
+
+    @media (max-width: 600px) {
+      .hero .iphone {
+        --w: 292;
+        transform: none;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .hero .iphone {
+        --w: 272;
+        transform: none;
       }
     }
   </style>
@@ -1936,22 +3236,66 @@
           <path d="M5.6 5.6l12.8 12.8" />
         </g>
       </symbol>
+      <symbol id="i-headphones" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 15v-3a8 8 0 0 1 16 0v3" />
+          <rect x="3.5" y="14" width="4.5" height="6.5" rx="1.8" />
+          <rect x="16" y="14" width="4.5" height="6.5" rx="1.8" />
+        </g>
+      </symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24">
+        <path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+          stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-play-solid" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z" />
+      </symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24">
+        <rect x="6" y="5" width="4.2" height="14" rx="1.2" fill="currentColor" />
+        <rect x="13.8" y="5" width="4.2" height="14" rx="1.2" fill="currentColor" />
+      </symbol>
+      <symbol id="i-music" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 18V5l11-2v13" />
+          <circle cx="6.5" cy="18" r="2.5" />
+          <circle cx="17.5" cy="16" r="2.5" />
+        </g>
+      </symbol>
+      <symbol id="i-award" viewBox="0 0 24 24">
+        <circle cx="12" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="2.2" />
+        <path d="M8.6 13.6 7.5 21l4.5-2.6 4.5 2.6-1.1-7.4" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linejoin="round" />
+      </symbol>
+      <symbol id="i-crown" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M3 8.5l4.5 3.5L12 5l4.5 7L21 8.5 19.5 18h-15z" />
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+      </symbol>
     </defs>
   </svg>
 
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="./" aria-label="MyWunderTale home">
-        <img src="assets/brand/logo-lockup-480.webp" alt="MyWunderTale" width="480" height="87">
+        <img src="assets/brand/logo-lockup-480.webp" alt="MyWunderTale" width="480" height="94">
       </a>
       <nav class="nav" aria-label="Primary">
+        <a href="#listen">Listen</a>
         <a href="#how">How it works</a>
         <a href="#features">Features</a>
-        <a href="#privacy">Privacy</a>
+        <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
-        <a class="btn" href="#download">Get the app</a>
+        <a class="btn" href="#download" data-get-app data-placement="header">Get the app</a>
       </nav>
     </div>
+    <nav class="jump" aria-label="Sections">
+      <a class="jump-wide" href="#listen">Listen</a>
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
   </header>
 
   <main id="main">
@@ -1960,13 +3304,20 @@
       <div class="stars" aria-hidden="true"></div>
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <h1 id="hero-title">Personalized stories where <em>your kids</em> are the heroes.</h1>
-          <p class="lead">MyWunderTale is a free personalized kids story app that reads original audio stories aloud
-            with your children's names woven into every adventure. No ads, no signups, no data collected and works
-            without Internet.</p>
+          <h1 id="hero-title">Bedtime stories where <em>your kids</em> are the heroes.</h1>
+          <p class="lead">Personalized audio stories that weave your children's names into every adventure.</p>
+          <ul class="hero-trust" aria-label="Why parents trust MyWunderTale">
+            <li><svg aria-hidden="true">
+                <use href="#i-shield" />
+              </svg><span><strong>Safe.</strong> Original, kid-friendly stories, carefully curated.</span></li>
+            <li><svg aria-hidden="true">
+                <use href="#i-lock" />
+              </svg><span><strong>Private.</strong> Names stay on your device. No account, no tracking in the
+                app.</span></li>
+          </ul>
 
           <div class="stores" id="download">
-            <a class="store" href="https://apps.apple.com/us/app/mywundertale/id6794829972" rel="noopener"
+            <a class="store" href="https://apps.apple.com/us/app/mywundertale/id6794829972" target="_blank" rel="noopener"
               data-store="app_store" data-placement="hero">
               <svg aria-hidden="true">
                 <use href="#i-apple" />
@@ -1974,7 +3325,7 @@
               <span><small>Download on the</small><strong>App Store</strong></span>
             </a>
             <a class="store" href="https://play.google.com/store/apps/details?id=com.attainailabs.mywundertale"
-              rel="noopener" data-store="google_play" data-placement="hero">
+              target="_blank" rel="noopener" data-store="google_play" data-placement="hero">
               <svg aria-hidden="true">
                 <use href="#i-play" />
               </svg>
@@ -1985,388 +3336,672 @@
           <ul class="hero-meta" aria-label="Highlights">
             <li><svg aria-hidden="true">
                 <use href="#i-check" />
-              </svg>Free &amp; no ads</li>
+              </svg>Free to download</li>
             <li><svg aria-hidden="true">
                 <use href="#i-check" />
-              </svg>Works without Internet</li>
+              </svg>No ads</li>
             <li><svg aria-hidden="true">
                 <use href="#i-check" />
-              </svg>Screen-free bedtime routine</li>
+              </svg>Works offline</li>
             <li><svg aria-hidden="true">
                 <use href="#i-check" />
-              </svg>No data collected</li>
-            <li><svg aria-hidden="true">
-                <use href="#i-check" />
-              </svg>Unlimited storytelling</li>
+              </svg>New story every day</li>
           </ul>
+          <p class="hero-listen"><a class="tap" href="#listen" data-play-sample><svg aria-hidden="true">
+                <use href="#i-headphones" />
+              </svg>Hear a sample</a></p>
         </div>
 
-        <div class="hero-visual">
-          <img class="glow-art" src="assets/art/storybook-640.webp" alt="" width="640" height="685" aria-hidden="true"
-            fetchpriority="low">
+        <div class="hero-visual" id="listen">
           <div class="phone phone-back" aria-hidden="true">
-            <img src="assets/screens/library-360.webp" alt="" width="360" height="783" decoding="async">
+            <img src="assets/screens/library-colorful-360.webp" alt="" width="360" height="783" decoding="async">
           </div>
-          <figure class="phone" style="margin:0">
-            <img src="assets/screens/player-720.webp"
-              srcset="assets/screens/player-360.webp 360w, assets/screens/player-720.webp 720w"
-              sizes="(max-width: 600px) 240px, 300px" width="720" height="1565" fetchpriority="high" decoding="async"
-              alt="The MyWunderTale story player playing &quot;Maya and Leo's Sydney Adventure&quot;, read by Grace. The current line reads: The ferry captain said G'day as Maya and Leo stepped onto the boat.">
-          </figure>
-          <div class="float-card fc-name" aria-hidden="true">
-            <span class="dot"><svg>
-                <use href="#i-sparkle" />
-              </svg></span>
-            <span><strong>Starring your kids</strong>They are the heroes of every story</span>
-          </div>
-          <div class="float-card fc-offline" aria-hidden="true">
-            <span class="dot"><svg>
-                <use href="#i-wifi-off" />
-              </svg></span>
-            <span><strong>No Internet needed</strong>Works offline</span>
-          </div>
-        </div>
-      </div>
-    </section>
+          <div class="player-col">
+            <div class="iphone" data-sample="assets/audio/sample-fridge-magnet" data-duration="55.10"
+              data-narration-end="50.30">
+              <div class="iphone-viewport">
+                <div class="iphone-screen">
+                  <div class="ip-status" aria-hidden="true">
+                    <span class="ip-time">8:37</span>
+                    <span class="ip-island"></span>
+                    <span class="ip-icons"><svg viewBox="0 0 18 12">
+                        <rect x="0" y="8" width="3" height="4" rx="1" />
+                        <rect x="5" y="5.5" width="3" height="6.5" rx="1" />
+                        <rect x="10" y="3" width="3" height="9" rx="1" />
+                        <rect x="15" y="0" width="3" height="12" rx="1" />
+                      </svg><svg viewBox="0 0 16 12">
+                        <path
+                          d="M8 2.6c2.2 0 4.2.8 5.7 2.2l1.2-1.3C13.1 1.8 10.7.8 8 .8S2.9 1.8 1.1 3.5l1.2 1.3C3.8 3.4 5.8 2.6 8 2.6Zm0 3.5c1.3 0 2.5.5 3.4 1.3l1.2-1.3A6.8 6.8 0 0 0 8 4.3a6.8 6.8 0 0 0-4.6 1.8l1.2 1.3C5.5 6.6 6.7 6.1 8 6.1Zm0 3.4c.4 0 .8.1 1.1.4L8 11.2 6.9 9.9c.3-.3.7-.4 1.1-.4Z" />
+                      </svg><svg viewBox="0 0 28 13">
+                        <rect x=".5" y=".5" width="24" height="12" rx="3.5" fill="none" stroke="currentColor"
+                          opacity=".45" />
+                        <rect x="2.5" y="2.5" width="20" height="8" rx="2" />
+                        <path d="M26 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2Z" opacity=".45" />
+                      </svg></span>
+                  </div>
 
-    <!-- ================= VALUE STRIP ================= -->
-    <section class="values" aria-label="Why families choose MyWunderTale" data-track-section="value_strip">
-      <div class="wrap">
-        <ul>
-          <li><svg aria-hidden="true">
-              <use href="#i-sparkle" />
-            </svg>
-            <div><strong>Personalized Stories</strong><span>Your kids are the main characters</span></div>
-          </li>
-          <li><svg aria-hidden="true">
-              <use href="#i-wifi-off" />
-            </svg>
-            <div><strong>Works Offline</strong><span>Perfect for bedtime, flights &amp; road trips</span></div>
-          </li>
-          <li><svg aria-hidden="true">
-              <use href="#i-lock" />
-            </svg>
-            <div><strong>Screen-Free Bedtime</strong><span>Calm audio stories with built-in sleep timer</span></div>
-          </li>
-          <li><svg aria-hidden="true">
-              <use href="#i-noads" />
-            </svg>
-            <div><strong>No ads</strong><span>Free to download, no sign-ups needed</span></div>
-          </li>
-        </ul>
-      </div>
-    </section>
+                  <div class="ap-bar">
+                    <button type="button" class="ap-icon ap-icon-lg" data-demo aria-label="Minimize player"><svg
+                        viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                          d="M8.12 9.29 12 13.17l3.88-3.88a.996.996 0 1 1 1.41 1.41l-4.59 4.59a.996.996 0 0 1-1.41 0L6.7 10.7a.996.996 0 0 1 0-1.41c.39-.38 1.03-.39 1.42 0Z" />
+                      </svg></button>
+                    <span class="ap-brand">MyWunderTale</span>
+                    <button type="button" class="ap-icon" data-demo aria-label="Favorite this story"><svg
+                        viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                          d="M19.66 3.99c-2.64-1.8-5.9-.96-7.66 1.1-1.76-2.06-5.02-2.91-7.66-1.1-1.4.96-2.28 2.58-2.34 4.29-.14 3.88 3.3 6.99 8.55 11.76l.1.09c.76.69 1.93.69 2.69-.01l.11-.1c5.25-4.76 8.68-7.87 8.55-11.75-.06-1.7-.94-3.32-2.34-4.28ZM12.1 18.55l-.1.1-.1-.1C7.14 14.24 4 11.39 4 8.5 4 6.5 5.5 5 7.5 5c1.54 0 3.04.99 3.57 2.36h1.87C13.46 5.99 14.96 5 16.5 5c2 0 3.5 1.5 3.5 3.5 0 2.89-3.14 5.74-7.9 10.05Z" />
+                      </svg></button>
+                    <button type="button" class="ap-icon" data-demo aria-label="Send feedback"><svg viewBox="0 0 24 24"
+                        aria-hidden="true">
+                        <path
+                          d="M12 6c0-.55-.45-1-1-1H5.82l.66-3.18.02-.23c0-.31-.13-.59-.33-.8L5.38 0 .44 4.94C.17 5.21 0 5.59 0 6v6.5c0 .83.67 1.5 1.5 1.5h6.75c.62 0 1.15-.38 1.38-.91l2.26-5.29c.07-.17.11-.36.11-.55V6Zm10.5 4h-6.75c-.62 0-1.15.38-1.38.91l-2.26 5.29c-.07.17-.11.36-.11.55V18c0 .55.45 1 1 1h5.18l-.66 3.18-.02.24c0 .31.13.59.33.8l.79.78 4.94-4.94c.27-.27.44-.65.44-1.06v-6.5c0-.83-.67-1.5-1.5-1.5Z" />
+                      </svg></button>
+                  </div>
 
-    <!-- ================= WHAT IS (answer block) ================= -->
-    <section class="answer" aria-labelledby="what-title" data-track-section="what_is">
-      <div class="wrap">
-        <h2 id="what-title">A free personalized kids story app for calm bedtime routines</h2>
-        <div>
-          <p><strong>MyWunderTale is a free personalized kids story app for iPhone, iPad and Android that reads original
-              audio stories aloud with your children as the stars.</strong> Add your kids' names once, pick favorite
-            themes, and every tale casts them as the hero - from space adventures to toothbrush parades before sleep.
-          </p>
-          <p>Designed as a screen-free audio experience, stories are narrated without any ads, and no Internet required.
-            Perfect for peaceful bedtimes, road trips, and flights.</p>
+                  <div class="ap-head">
+                    <p class="ap-title">Maya, Leo, and the Fridge Magnet Mystery</p>
+                    <p class="ap-by">Read by Grace</p>
+                    <p class="ap-themes"><span><svg viewBox="0 0 24 24" aria-hidden="true" style="color:#85C9A8">
+                          <path
+                            d="M19.8 18.4 14 10.67V6.5l1.35-1.69c.26-.33.03-.81-.39-.81H9.04c-.42 0-.65.48-.39.81L10 6.5v4.17L4.2 18.4c-.49.66-.02 1.6.8 1.6h14c.82 0 1.29-.94.8-1.6Z" />
+                        </svg>Learning</span><span><svg viewBox="0 0 24 24" aria-hidden="true" style="color:#E2B867">
+                          <path
+                            d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2ZM8.88 7.82 11 9.94 9.94 11 8.88 9.94 7.82 11 6.76 9.94l2.12-2.12ZM12 17.5c-2.33 0-4.31-1.46-5.11-3.5h10.22c-.8 2.04-2.78 3.5-5.11 3.5Zm4.18-6.5-1.06-1.06L14.06 11 13 9.94l2.12-2.12 2.12 2.12L16.18 11Z" />
+                        </svg>Fun</span></p>
+                  </div>
+
+                  <div class="ap-middle">
+                    <p class="ap-lyric sp-line" aria-hidden="true">Maya and Leo found the mystery during snack time.</p>
+                  </div>
+
+                  <div class="ap-foot">
+                    <div class="ap-progress" aria-hidden="true">
+                      <div class="sp-bar"><span></span></div>
+                    </div>
+                    <p class="ap-left" aria-hidden="true"><span class="sp-time-left">&lt; 1 min left</span></p>
+                    <div class="ap-transport">
+                      <button type="button" class="ap-round" data-demo aria-label="Stop story"><svg viewBox="0 0 24 24"
+                          aria-hidden="true">
+                          <path d="M8 6h8c1.1 0 2 .9 2 2v8c0 1.1-.9 2-2 2H8c-1.1 0-2-.9-2-2V8c0-1.1.9-2 2-2Z" />
+                        </svg></button>
+                      <button type="button" class="ap-round" data-demo aria-label="Start from beginning"><svg
+                          viewBox="0 0 24 24" aria-hidden="true">
+                          <path
+                            d="M12 5V2.21c0-.45-.54-.67-.85-.35l-3.8 3.79c-.2.2-.2.51 0 .71l3.79 3.79c.32.31.86.09.86-.36V7c3.73 0 6.68 3.42 5.86 7.29-.47 2.27-2.31 4.1-4.57 4.57-3.57.75-6.75-1.7-7.23-5.01a.999.999 0 0 0-.98-.85c-.6 0-1.08.53-1 1.13.62 4.39 4.8 7.64 9.53 6.72 3.12-.61 5.63-3.12 6.24-6.24C20.84 9.48 16.94 5 12 5Z" />
+                        </svg></button>
+                      <button type="button" class="ap-play sp-play" aria-pressed="false" aria-label="Play story sample">
+                        <svg class="sp-icon-play" viewBox="0 0 24 24" aria-hidden="true">
+                          <path
+                            d="M8 6.82v10.36c0 .79.87 1.27 1.54.84l8.14-5.18a1 1 0 0 0 0-1.69L9.54 5.98A.998.998 0 0 0 8 6.82Z" />
+                        </svg>
+                        <svg class="sp-icon-pause" viewBox="0 0 24 24" aria-hidden="true">
+                          <path
+                            d="M8 19c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2s-2 .9-2 2v10c0 1.1.9 2 2 2Zm6-12v10c0 1.1.9 2 2 2s2-.9 2-2V7c0-1.1-.9-2-2-2s-2 .9-2 2Z" />
+                        </svg>
+                      </button>
+                      <button type="button" class="ap-round" data-demo aria-label="Next story"><svg viewBox="0 0 24 24"
+                          aria-hidden="true">
+                          <path
+                            d="m7.58 16.89 5.77-4.07c.56-.4.56-1.24 0-1.63L7.58 7.11C6.91 6.65 6 7.12 6 7.93v8.14c0 .81.91 1.28 1.58.82ZM16 7v10c0 .55.45 1 1 1s1-.45 1-1V7c0-.55-.45-1-1-1s-1 .45-1 1Z" />
+                        </svg></button>
+                      <button type="button" class="ap-round is-on" data-demo aria-label="Hide story text"><svg
+                          viewBox="0 0 24 24" aria-hidden="true">
+                          <path
+                            d="M19 5v14H5V5h14m0-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2Zm-5 14H7v-2h7v2Zm3-4H7v-2h10v2Zm0-4H7V7h10v2Z" />
+                        </svg></button>
+                    </div>
+                    <div class="ap-options">
+                      <button type="button" class="ap-opt" data-demo aria-label="Narration speed, 0.75x"><span
+                          class="ap-pill">0.75x</span><span class="ap-cap">Speed</span></button>
+                      <button type="button" class="ap-opt" data-demo aria-label="Autoplay, off"><span
+                          class="ap-pill"><span class="ap-switch"></span>Off</span><span
+                          class="ap-cap">Autoplay</span></button>
+                      <button type="button" class="ap-opt" data-demo aria-label="Sleep timer, off"><span
+                          class="ap-pill">Off</span><span class="ap-cap">Sleep timer</span></button>
+                      <button type="button" class="ap-opt is-on" data-demo aria-label="Background music, on"><span
+                          class="ap-pill">On</span><span class="ap-cap">Music</span></button>
+                    </div>
+                  </div>
+                  <span class="ip-home" aria-hidden="true"></span>
+                </div>
+              </div>
+
+              <p class="demo-tip" role="status" hidden>Feature available in the app</p>
+
+              <div class="sp-end" hidden>
+                <img src="assets/covers/fridge-magnet-340.webp"
+                  srcset="assets/covers/fridge-magnet-340.webp 340w, assets/covers/fridge-magnet-680.webp 680w"
+                  sizes="240px" width="340" height="170" loading="lazy" decoding="async"
+                  alt="Story cover: a red and blue horseshoe magnet on a kitchen counter beside a wooden spoon, a sock and a cup.">
+                <p class="sp-end-q">Why does the pin stick, but not the spoon?</p>
+                <p class="sp-end-a">Hear Maya and Leo find out in the app, with your kids' names. It's a free story.</p>
+                <div class="stores stores-sm">
+                  <a class="store" href="https://apps.apple.com/us/app/mywundertale/id6794829972" target="_blank" rel="noopener"
+                    data-store="app_store" data-placement="sample_end">
+                    <svg aria-hidden="true">
+                      <use href="#i-apple" />
+                    </svg>
+                    <span><small>Download on the</small><strong>App Store</strong></span>
+                  </a>
+                  <a class="store" href="https://play.google.com/store/apps/details?id=com.attainailabs.mywundertale"
+                    target="_blank" rel="noopener" data-store="google_play" data-placement="sample_end">
+                    <svg aria-hidden="true">
+                      <use href="#i-play" />
+                    </svg>
+                    <span><small>GET IT ON</small><strong>Google Play</strong></span>
+                  </a>
+                </div>
+                <button type="button" class="sp-replay">Play again</button>
+              </div>
+              <p class="sp-status visually-hidden" role="status" aria-live="polite"></p>
+            </div>
+            <p class="player-caption">Press play to hear a sample, starring Maya and Leo. In the
+              app, it stars your kids.</p>
+            <div class="visually-hidden" id="sample-transcript">
+              <h2>Sample transcript</h2>
+              <p><span data-s="0" data-start="0.8">Maya and Leo found the mystery during snack time.</span></p>
+              <p><span data-s="1" data-start="5.47">A big red magnet stuck to the refrigerator door.</span> <span
+                  data-s="2" data-start="9.89">A wooden spoon slid off without even a wobble.</span> <span data-s="3"
+                  data-start="13.96">Crumbs from lunch were still scattered across the table.</span></p>
+              <p><span data-s="4" data-start="18.75">But when Leo carried a steel safety pin past the refrigerator, it
+                  tugged sideways and snapped onto the magnet with a click.</span></p>
+              <p><span data-s="5" data-start="28.87">Maya jumped back, delighted.</span> <span data-s="6"
+                  data-start="31.86">"It moved by itself! Do it again!"</span></p>
+              <p><span data-s="7" data-start="36.07">Mom pulled the pin away and let it snap back onto the magnet, just
+                  to watch Maya grin.</span></p>
+              <p><span data-s="8" data-start="43.45">Maya asked the first question.</span> <span data-s="9"
+                  data-start="46.53">"Why does the pin stick and the wooden spoon doesn't?"</span></p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ================= HOW IT WORKS ================= -->
-    <section class="section how" id="how" aria-labelledby="how-title" data-track-section="how_it_works" style="margin-top: clamp(64px, 8vw, 104px)">
+    <section class="section how" id="how" aria-labelledby="how-title" data-track-section="how_it_works">
       <div class="wrap">
         <div class="section-head">
-          <span class="kicker">How it works</span>
-          <h2 id="how-title">Easy, fast and safe</h2>
-          <p>Set it up once and enjoy stories every night.</p>
+          <h2 id="how-title">Set it up once. Then just press play.</h2>
         </div>
-        <ol class="steps" tabindex="0" role="region" aria-label="Four steps to start storytime">
+        <ol class="steps" tabindex="0" role="region" aria-label="Three steps to start storytime">
           <li class="step">
             <span class="step-num" aria-hidden="true"></span>
-            <h3>Add kids' names. Stored safely on device.</h3>
-            <p>Supports multiple kids. Add a grown-up so that you can be a part of the story too.</p>
-            <div class="phone"><img src="assets/screens/names-360.webp"
-                srcset="assets/screens/names-360.webp 360w, assets/screens/names-720.webp 720w" sizes="240px"
+            <h3>Add your kids</h3>
+            <p>Names and pronouns, plus a grown-up if you like. You'll hear how each name sounds before you
+              start.</p>
+            <div class="phone"><img src="assets/screens/setup-360.webp"
+                srcset="assets/screens/setup-360.webp 360w, assets/screens/setup-720.webp 720w" sizes="290px"
                 width="360" height="783" loading="lazy" decoding="async"
-                alt="The setup screen titled Add children names, listing Maya, 6, and Leo, 4. A note says this information never leaves this device.">
+                alt="The Personalize screen listing Maya, she/her, and Leo, he/him, as kids and Mom, she/her, as a grown-up, above story themes such as Adventure, Morals, Habits, Travel and Fun.">
             </div>
-
           </li>
           <li class="step">
             <span class="step-num" aria-hidden="true"></span>
-            <h3>Pick favorite themes</h3>
-            <p>Adventure, feelings, good habits, travel and more. Their story shelf fills up with the right picks.</p>
-            <div class="phone"><img src="assets/screens/themes-360.webp"
-                srcset="assets/screens/themes-360.webp 360w, assets/screens/themes-720.webp 720w" sizes="240px"
-                width="360" height="783" loading="lazy" decoding="async"
-                alt="The Choose favorite themes screen with Adventure, Morals, Habits and Travel selected."></div>
-
+            <h3>Pick a story</h3>
+            <p>Browse by themes, or play the new Story of the Day.</p>
+            <div class="phone"><img src="assets/screens/library-free-360.webp"
+                srcset="assets/screens/library-free-360.webp 360w, assets/screens/library-free-720.webp 720w"
+                sizes="290px" width="360" height="783" loading="lazy" decoding="async"
+                alt="The story library with Sydney Adventure and The Same Moon in a New Place under Continue, and The Toothbrush Parade and Alaska Adventure under Featured stories.">
+            </div>
           </li>
           <li class="step">
             <span class="step-num" aria-hidden="true"></span>
-            <h3>Choose a story or search for one</h3>
-            <p>Wide selection of stories for different interests and ages.</p>
-            <div class="phone"><img src="assets/screens/library-360.webp"
-                srcset="assets/screens/library-360.webp 360w, assets/screens/library-720.webp 720w" sizes="240px"
-                width="360" height="783" loading="lazy" decoding="async"
-                alt="The Story Shelf for Maya and Leo, showing featured stories including The Toothbrush Parade, Alaska Adventure, The Tummy Volcano and The Bedtime Question Box.">
+            <h3>Press play</h3>
+            <p>Settle down and enjoy the story with your kids.</p>
+            <div class="phone"><img src="assets/screens/player-start-360.webp"
+                srcset="assets/screens/player-start-360.webp 360w, assets/screens/player-start-720.webp 720w"
+                sizes="290px" width="360" height="783" loading="lazy" decoding="async"
+                alt="The player for Maya, Leo, and the Puddle That Disappeared, read by Grace. The read-along line says: After breakfast, Maya and Leo found a puddle beside the porch.">
             </div>
-
-          </li>
-          <li class="step">
-            <span class="step-num" aria-hidden="true"></span>
-            <h3>Enjoy the story together</h3>
-            <p>A friendly voice reads the story aloud, starring your kids.</p>
-            <div class="phone"><img src="assets/screens/player-360.webp"
-                srcset="assets/screens/player-360.webp 360w, assets/screens/player-720.webp 720w" sizes="240px"
-                width="360" height="783" loading="lazy" decoding="async"
-                alt="Read-along text in the player: The ferry captain said G'day as Maya and Leo stepped onto the boat.">
-            </div>
-
           </li>
         </ol>
+        <div class="steps-dots" aria-label="Steps">
+          <button type="button" aria-label="Step 1: Add your kids" aria-current="step"></button>
+          <button type="button" aria-label="Step 2: Pick a story"></button>
+          <button type="button" aria-label="Step 3: Press play"></button>
+        </div>
         <p class="steps-hint" aria-hidden="true">Swipe to see more &rarr;</p>
       </div>
     </section>
 
+
     <!-- ================= FEATURE SPLITS ================= -->
-    <section class="section" id="features" aria-labelledby="features-title">
+    <section class="section features" id="features" aria-labelledby="features-title">
       <div class="wrap">
         <h2 id="features-title" class="visually-hidden">Features</h2>
 
         <article class="split" data-track-section="feature_personalization">
           <div class="split-media">
-            <img class="art art-tr" src="assets/art/hero-shield-240.webp"
-              srcset="assets/art/hero-shield-240.webp 240w, assets/art/hero-shield-480.webp 480w" sizes="170px"
-              width="240" height="282" alt="" loading="lazy" decoding="async">
-            <div class="phone"><img src="assets/screens/player-360.webp"
-                srcset="assets/screens/player-360.webp 360w, assets/screens/player-720.webp 720w" sizes="260px"
-                width="360" height="783" loading="lazy" decoding="async"
-                alt="Read-along text in the player: The ferry captain said G'day as Maya and Leo stepped onto the boat.">
-            </div>
-          </div>
-          <div class="split-copy">
-            <span class="kicker">Personalized Kids Stories</span>
-            <h3 style="font-size: clamp(2rem, 4vw, 3.1rem)">They're not just listening. They're part of the story.</h3>
-            <p class="sub">Kids light up when they hear their own name. MyWunderTale weaves them into the plot,
-              dialogue, and title, transforming every bedtime audio story into a personal adventure.</p>
-            <ul class="checks">
-              <li><svg aria-hidden="true">
-                  <use href="#i-check" />
-                </svg><span><strong>Siblings share the spotlight.</strong> Personalized stories for one child or two
-                  siblings together as co-stars.</span></li>
-              <li><svg aria-hidden="true">
-                  <use href="#i-check" />
-                </svg><span><strong>Grown-ups can appear too.</strong> As Mom, Dad, or whatever special name your kids
-                  use.</span></li>
-              <li><svg aria-hidden="true">
-                  <use href="#i-check" />
-                </svg><span><strong>Custom name pronunciation.</strong> Choose and preview how the narrator pronounces
-                  names.</span></li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="split reverse" id="offline" data-track-section="feature_offline">
-          <div class="split-media">
-            <img class="art art-bl" src="assets/art/offline-travel-240.webp"
-              srcset="assets/art/offline-travel-240.webp 240w, assets/art/offline-travel-480.webp 480w" sizes="170px"
-              width="240" height="161" alt="" loading="lazy" decoding="async">
-            <div class="phone"><img src="assets/screens/offline-360.webp"
-                srcset="assets/screens/offline-360.webp 360w, assets/screens/offline-720.webp 720w" sizes="260px"
-                width="360" height="783" loading="lazy" decoding="async"
-                alt="An app screen labeled Works offline: No internet connectivity needed. Stories play uninterrupted anywhere, perfect for travel.">
-            </div>
-          </div>
-          <div class="split-copy">
-            <span class="kicker">Offline Kids Audio Stories</span>
-            <h3 style="font-size: clamp(2rem, 4vw, 3.1rem)">Storytime that travels, no signal or Wi-Fi required.</h3>
-            <p class="sub">App works without Internet connectivity. Every audio story is narrated directly
-              on your device, playing smoothly at 30,000 feet, on remote road trips, or in bedrooms with spotty Wi-Fi.
-            </p>
-            <ul class="checks">
-              <li><svg aria-hidden="true">
-                  <use href="#i-check" />
-                </svg><span><strong>No streaming, no buffering</strong> and no mobile data charges.</span></li>
-              <li><svg aria-hidden="true">
-                  <use href="#i-check" />
-                </svg><span><strong>Perfect for flights and road trips</strong> to keep kids happily engaged without
-                  screens.</span></li>
-              <li><svg aria-hidden="true">
-                  <use href="#i-check" />
-                </svg><span><strong>Lock-screen audio controls</strong> let you play, pause, or skip without waking the
-                  screen.</span></li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="split" id="privacy" data-track-section="feature_privacy">
-          <div class="split-media">
-            <img class="art art-tr" src="assets/art/privacy-shield-240.webp"
-              srcset="assets/art/privacy-shield-240.webp 240w, assets/art/privacy-shield-480.webp 480w" sizes="170px"
-              width="240" height="237" alt="" loading="lazy" decoding="async">
-            <div class="phone"><img src="assets/screens/privacy-360.webp"
-                srcset="assets/screens/privacy-360.webp 360w, assets/screens/privacy-720.webp 720w" sizes="260px"
-                width="360" height="783" loading="lazy" decoding="async"
-                alt="An app screen labeled Safe and private: Your details never leave your device."></div>
-          </div>
-          <div class="split-copy">
-            <span class="kicker">Safe and private</span>
-            <h3 style="font-size: clamp(2rem, 4vw, 3.1rem)">Your child's details stay on your phone.</h3>
-            <p class="sub">We built MyWunderTale privacy-first. Names, ages and profiles are stored safely on your
-              device and are never shared.</p>
-            <ul class="checks">
-              <li><svg aria-hidden="true">
-                  <use href="#i-check" />
-                </svg><span><strong>No account or sign-up.</strong> Open the app and start listening.</span></li>
-              <li><svg aria-hidden="true">
-                  <use href="#i-check" />
-                </svg><span><strong>No ads, no tracking, no data collection.</strong> Your data is never shared.</span>
-              </li>
-              <li><svg aria-hidden="true">
-                  <use href="#i-check" />
-                </svg><span><strong>Parental gate</strong> keeps grown-up settings out of little hands.</span></li>
-            </ul>
-            <p style="margin-top: 22px;"><a href="privacy.html"
-                style="color: var(--gold); font-weight: 800; text-underline-offset: 4px;">Read our full Privacy Policy
-                &rarr;</a></p>
-          </div>
-        </article>
-
-        <article class="split reverse" data-track-section="feature_library">
-          <div class="split-media">
             <div class="duo">
-              <div class="phone"><img src="assets/screens/favorites-360.webp"
-                  srcset="assets/screens/favorites-360.webp 360w, assets/screens/favorites-720.webp 720w" sizes="230px"
+              <div class="phone duo-extra"><img src="assets/screens/player-360.webp"
+                  srcset="assets/screens/player-360.webp 360w, assets/screens/player-720.webp 720w" sizes="230px"
                   width="360" height="783" loading="lazy" decoding="async"
-                  alt="The Favorites tab with saved stories: Seattle Adventure, The Toothbrush Parade, Five More Minutes at the Playground and The Fridge Magnet Mystery.">
+                  alt="The player at the end of The Night Train, read by Grace. The read-along line says: So that was the night Maya and Leo slept on a train, counting stations and finding stars, all the way to the mountains.">
               </div>
-              <div class="phone"><img src="assets/screens/search-360.webp"
-                  srcset="assets/screens/search-360.webp 360w, assets/screens/search-720.webp 720w" sizes="230px"
-                  width="360" height="783" loading="lazy" decoding="async"
-                  alt="Searching for moon shows Moon Delivery and The Same Moon in a New Place, with a mini player for Maya and Leo's Sydney Adventure.">
+              <div class="phone"><img src="assets/screens/name-check-360.webp"
+                  srcset="assets/screens/name-check-360.webp 360w, assets/screens/name-check-720.webp 720w"
+                  sizes="(max-width: 600px) 220px, 230px" width="360" height="800" loading="lazy" decoding="async"
+                  alt="The setup screen titled Here's how stories will say it, with a play button above the name Maya, the line Hello Maya, nice to meet you, and the buttons Sounds right and Say it differently.">
               </div>
             </div>
           </div>
           <div class="split-copy">
-            <span class="kicker">A growing library</span>
-            <h3 style="font-size: clamp(2rem, 4vw, 3.1rem)">The right story for every night.</h3>
-            <p class="sub">Your story shelf puts fresh, unplayed tales first, keeps half-finished ones ready to resume,
-              and your favorite stories within reach.</p>
-            <ul class="checks">
-              <li><svg aria-hidden="true">
-                  <use href="#i-check" />
-                </svg><span><strong>Favorites</strong> stories are easy to save and find.</span></li>
-              <li><svg aria-hidden="true">
-                  <use href="#i-check" />
-                </svg><span><strong>Search</strong> for any title or theme, like "moon" or "dinosaur".</span></li>
-              <li><svg aria-hidden="true">
-                  <use href="#i-check" />
-                </svg><span><strong>New stories added</strong> with app updates, so that you have something new to
-                  explore.</span></li>
-            </ul>
+            <h3 class="split-title">Kids sit up when they hear their own name.</h3>
+            <p class="sub">Their names are in the plot and the dialogue, not just the title. Brothers and sisters can
+              share the adventure, and Mom, Dad or whoever they adore can turn up in it too.</p>
+            <p class="name-note">You can pick how the narrator says your kid's name.</p>
           </div>
         </article>
+
+        <article class="split reverse" id="daily" data-track-section="feature_daily">
+          <div class="split-media daily-media">
+            <div class="phone"><img src="assets/screens/daily-360.webp"
+                srcset="assets/screens/daily-360.webp 360w, assets/screens/daily-720.webp 720w"
+                sizes="(max-width: 600px) 200px, 260px" width="360" height="783" loading="lazy" decoding="async"
+                alt="A storytime reminder reading New story: The New Neighbors, above the story library with featured stories such as Alaska Adventure and The Bedtime Question Box.">
+            </div>
+            <div class="daily-card"><img src="assets/screens/daily-banner-340.webp"
+                srcset="assets/screens/daily-banner-340.webp 340w, assets/screens/daily-banner-680.webp 680w"
+                sizes="(max-width: 600px) 190px, 250px" width="340" height="328" loading="lazy" decoding="async"
+                alt="The Story of the Day banner in the library: A brand-new story every day. Listen now, it's free today only. Today's story is The Penguin Post Office, and tomorrow's is Pim Learns the Road Signs.">
+            </div>
+          </div>
+          <div class="split-copy">
+            <span class="kicker">Story of the Day</span>
+            <h3 class="split-title">A new story, every day.</h3>
+            <p class="sub">Each day a new story arrives in the library, personalized like all the others. Turn on the
+              storytime reminder so that you don't miss out. And like everything else, it plays
+              offline.</p>
+          </div>
+        </article>
+
+        <div class="promises">
+          <article class="promise" id="offline" data-track-section="feature_offline">
+            <svg class="promise-ico" aria-hidden="true">
+              <use href="#i-wifi-off" />
+            </svg>
+            <h3>Plays anywhere, even with no signal.</h3>
+            <p>The narrator's voice runs on your phone, not in the cloud. After a one-time voice setup, stories play
+              on planes, on road trips and in the remote cabin, with no Wi-Fi or mobile data. Play, pause
+              and skip from the lock screen.</p>
+          </article>
+          <article class="promise" id="privacy" data-track-section="feature_privacy">
+            <svg class="promise-ico" aria-hidden="true">
+              <use href="#i-shield" />
+            </svg>
+            <h3>Their details stay on your phone.</h3>
+            <p>Names are stored only on your phone or tablet and never sent to us. There's no
+              account to create, no ads, analytics or tracking in the app, and a grown-up check keeps settings and
+              purchases away from small fingers.</p>
+            <p class="more-link"><a class="tap" href="privacy.html">Read our Privacy Policy &rarr;</a></p>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- ================= THEMES ================= -->
-    <section class="section" aria-labelledby="themes-title" data-track-section="themes"
-      style="padding-top:0; padding-bottom:clamp(40px, 5vw, 64px)">
+    <!-- ================= THEMES + LIBRARY ================= -->
+    <section class="section library" id="library" aria-labelledby="themes-title" data-track-section="themes">
       <div class="wrap">
         <div class="section-head">
-          <span class="kicker">9 Kids Story Themes</span>
-          <h2 id="themes-title">Free kids stories for every mood &amp; moment</h2>
-          <p>From calming sleep stories to moral lessons, emotions, and thrilling adventures for children aged 3 to 12.
-          </p>
+          <h2 id="themes-title">There's a story for every mood</h2>
+          <p>Sleepy ones for bedtime, silly ones for fun, and stories about feelings, good habits and faraway
+            places.</p>
         </div>
-        <ul class="themes">
-          <li style="--c:#D5A06F">Adventure</li>
-          <li style="--c:#8DB7C7">Imagination</li>
-          <li style="--c:#85C9A8">Learning</li>
-          <li style="--c:#D194A9">Feelings</li>
-          <li style="--c:#B7A0D6">Morals</li>
-          <li style="--c:#A9C76B">Good habits</li>
-          <li style="--c:#788DB8">Bedtime</li>
-          <li style="--c:#D1B06F">Travel</li>
-          <li style="--c:#E2B867">Fun</li>
+        <ul class="shelf" aria-label="Some of the stories in the library">
+          <li class="book"><img src="assets/covers/library/giggling_dinosaur_1-240.webp"
+              srcset="assets/covers/library/giggling_dinosaur_1-240.webp 240w, assets/covers/library/giggling_dinosaur_1-480.webp 480w"
+              sizes="(max-width: 480px) 45vw, (max-width: 700px) 30vw, (max-width: 1060px) 23vw, 180px" width="240"
+              height="180" loading="lazy" decoding="async" alt="Cover of The Dinosaur Who Couldn&rsquo;t Stop Giggling">
+            <span class="book-title">The Dinosaur Who Couldn&rsquo;t Stop Giggling</span><span class="book-theme"><span
+                style="--c:#8DB7C7">Imagination</span> · <span style="--c:#E2B867">Fun</span></span>
+          </li>
+          <li class="book is-premium"><span class="book-premium" title="Premium"><svg aria-hidden="true">
+                <use href="#i-award" />
+              </svg><span class="visually-hidden">Premium</span></span><img
+              src="assets/covers/library/daily_sorrel_missing_rainbow_2-240.webp"
+              srcset="assets/covers/library/daily_sorrel_missing_rainbow_2-240.webp 240w, assets/covers/library/daily_sorrel_missing_rainbow_2-480.webp 480w"
+              sizes="(max-width: 480px) 45vw, (max-width: 700px) 30vw, (max-width: 1060px) 23vw, 180px" width="240"
+              height="180" loading="lazy" decoding="async" alt="Cover of Sorrel and the Missing Rainbow">
+            <span class="book-title">Sorrel and the Missing Rainbow</span><span class="book-theme"><span
+                style="--c:#8DB7C7">Imagination</span> · <span style="--c:#85C9A8">Learning</span></span>
+          </li>
+          <li class="book is-premium"><span class="book-premium" title="Premium"><svg aria-hidden="true">
+                <use href="#i-award" />
+              </svg><span class="visually-hidden">Premium</span></span><img
+              src="assets/covers/library/daily_planet_bus_2-240.webp"
+              srcset="assets/covers/library/daily_planet_bus_2-240.webp 240w, assets/covers/library/daily_planet_bus_2-480.webp 480w"
+              sizes="(max-width: 480px) 45vw, (max-width: 700px) 30vw, (max-width: 1060px) 23vw, 180px" width="240"
+              height="180" loading="lazy" decoding="async" alt="Cover of The Planet Bus">
+            <span class="book-title">The Planet Bus</span><span class="book-theme"><span
+                style="--c:#85C9A8">Learning</span> · <span style="--c:#D5A06F">Adventure</span></span>
+          </li>
+          <li class="book is-premium"><span class="book-premium" title="Premium"><svg aria-hidden="true">
+                <use href="#i-award" />
+              </svg><span class="visually-hidden">Premium</span></span><img
+              src="assets/covers/library/daily_kit_pit_stop_2-240.webp"
+              srcset="assets/covers/library/daily_kit_pit_stop_2-240.webp 240w, assets/covers/library/daily_kit_pit_stop_2-480.webp 480w"
+              sizes="(max-width: 480px) 45vw, (max-width: 700px) 30vw, (max-width: 1060px) 23vw, 180px" width="240"
+              height="180" loading="lazy" decoding="async" alt="Cover of Kit the Race Car Needs a Pit Stop">
+            <span class="book-title">Kit the Race Car Needs a Pit Stop</span><span class="book-theme"><span
+                style="--c:#85C9A8">Learning</span> · <span style="--c:#E2B867">Fun</span></span>
+          </li>
+          <li class="book"><img src="assets/covers/library/mermaid_cove_1-240.webp"
+              srcset="assets/covers/library/mermaid_cove_1-240.webp 240w, assets/covers/library/mermaid_cove_1-480.webp 480w"
+              sizes="(max-width: 480px) 45vw, (max-width: 700px) 30vw, (max-width: 1060px) 23vw, 180px" width="240"
+              height="180" loading="lazy" decoding="async" alt="Cover of The Mermaid in the Cove">
+            <span class="book-title">The Mermaid in the Cove</span><span class="book-theme"><span
+                style="--c:#8DB7C7">Imagination</span> · <span style="--c:#D5A06F">Adventure</span></span>
+          </li>
+          <li class="book"><img src="assets/covers/library/fridge_magnet_mystery-240.webp"
+              srcset="assets/covers/library/fridge_magnet_mystery-240.webp 240w, assets/covers/library/fridge_magnet_mystery-480.webp 480w"
+              sizes="(max-width: 480px) 45vw, (max-width: 700px) 30vw, (max-width: 1060px) 23vw, 180px" width="240"
+              height="180" loading="lazy" decoding="async" alt="Cover of The Fridge Magnet Mystery">
+            <span class="book-title">The Fridge Magnet Mystery</span><span class="book-theme"><span
+                style="--c:#85C9A8">Learning</span> · <span style="--c:#E2B867">Fun</span></span>
+          </li>
+          <li class="book is-premium"><span class="book-premium" title="Premium"><svg aria-hidden="true">
+                <use href="#i-award" />
+              </svg><span class="visually-hidden">Premium</span></span><img
+              src="assets/covers/library/daily_dinosaur_egg_dig_2-240.webp"
+              srcset="assets/covers/library/daily_dinosaur_egg_dig_2-240.webp 240w, assets/covers/library/daily_dinosaur_egg_dig_2-480.webp 480w"
+              sizes="(max-width: 480px) 45vw, (max-width: 700px) 30vw, (max-width: 1060px) 23vw, 180px" width="240"
+              height="180" loading="lazy" decoding="async" alt="Cover of The Dinosaur Egg Dig">
+            <span class="book-title">The Dinosaur Egg Dig</span><span class="book-theme"><span
+                style="--c:#85C9A8">Learning</span> · <span style="--c:#D5A06F">Adventure</span></span>
+          </li>
+          <li class="book"><img src="assets/covers/library/space_crew_1-240.webp"
+              srcset="assets/covers/library/space_crew_1-240.webp 240w, assets/covers/library/space_crew_1-480.webp 480w"
+              sizes="(max-width: 480px) 45vw, (max-width: 700px) 30vw, (max-width: 1060px) 23vw, 180px" width="240"
+              height="180" loading="lazy" decoding="async" alt="Cover of The Moon Delivery">
+            <span class="book-title">The Moon Delivery</span><span class="book-theme"><span
+                style="--c:#D5A06F">Adventure</span> · <span style="--c:#B7A0D6">Morals</span></span>
+          </li>
+          <li class="book is-premium"><span class="book-premium" title="Premium"><svg aria-hidden="true">
+                <use href="#i-award" />
+              </svg><span class="visually-hidden">Premium</span></span><img
+              src="assets/covers/library/daily_penguin_post_office_2-240.webp"
+              srcset="assets/covers/library/daily_penguin_post_office_2-240.webp 240w, assets/covers/library/daily_penguin_post_office_2-480.webp 480w"
+              sizes="(max-width: 480px) 45vw, (max-width: 700px) 30vw, (max-width: 1060px) 23vw, 180px" width="240"
+              height="180" loading="lazy" decoding="async" alt="Cover of The Penguin Post Office">
+            <span class="book-title">The Penguin Post Office</span><span class="book-theme"><span
+                style="--c:#D1B06F">Travel</span> · <span style="--c:#85C9A8">Learning</span></span>
+          </li>
+          <li class="book"><img src="assets/covers/library/toothbrush_parade-240.webp"
+              srcset="assets/covers/library/toothbrush_parade-240.webp 240w, assets/covers/library/toothbrush_parade-480.webp 480w"
+              sizes="(max-width: 480px) 45vw, (max-width: 700px) 30vw, (max-width: 1060px) 23vw, 180px" width="240"
+              height="180" loading="lazy" decoding="async" alt="Cover of The Toothbrush Parade">
+            <span class="book-title">The Toothbrush Parade</span><span class="book-theme"><span
+                style="--c:#A9C76B">Habits</span> · <span style="--c:#B7A0D6">Morals</span></span>
+          </li>
+          <li class="book is-premium"><span class="book-premium" title="Premium"><svg aria-hidden="true">
+                <use href="#i-award" />
+              </svg><span class="visually-hidden">Premium</span></span><img
+              src="assets/covers/library/daily_marlo_digs_moon_2-240.webp"
+              srcset="assets/covers/library/daily_marlo_digs_moon_2-240.webp 240w, assets/covers/library/daily_marlo_digs_moon_2-480.webp 480w"
+              sizes="(max-width: 480px) 45vw, (max-width: 700px) 30vw, (max-width: 1060px) 23vw, 180px" width="240"
+              height="180" loading="lazy" decoding="async" alt="Cover of Marlo the Digger Digs to the Moon">
+            <span class="book-title">Marlo the Digger Digs to the Moon</span><span class="book-theme"><span
+                style="--c:#85C9A8">Learning</span> · <span style="--c:#8DB7C7">Imagination</span></span>
+          </li>
+          <li class="book"><img src="assets/covers/library/adventure_india_1-240.webp"
+              srcset="assets/covers/library/adventure_india_1-240.webp 240w, assets/covers/library/adventure_india_1-480.webp 480w"
+              sizes="(max-width: 480px) 45vw, (max-width: 700px) 30vw, (max-width: 1060px) 23vw, 180px" width="240"
+              height="180" loading="lazy" decoding="async" alt="Cover of India Adventure">
+            <span class="book-title">India Adventure</span><span class="book-theme"><span
+                style="--c:#D1B06F">Travel</span> · <span style="--c:#D5A06F">Adventure</span></span>
+          </li>
+          <li class="book is-premium"><span class="book-premium" title="Premium"><svg aria-hidden="true">
+                <use href="#i-award" />
+              </svg><span class="visually-hidden">Premium</span></span><img
+              src="assets/covers/library/daily_ocean_night_lights_2-240.webp"
+              srcset="assets/covers/library/daily_ocean_night_lights_2-240.webp 240w, assets/covers/library/daily_ocean_night_lights_2-480.webp 480w"
+              sizes="(max-width: 480px) 45vw, (max-width: 700px) 30vw, (max-width: 1060px) 23vw, 180px" width="240"
+              height="180" loading="lazy" decoding="async" alt="Cover of The Ocean&rsquo;s Night Lights">
+            <span class="book-title">The Ocean&rsquo;s Night Lights</span><span class="book-theme"><span
+                style="--c:#85C9A8">Learning</span> · <span style="--c:#D5A06F">Adventure</span></span>
+          </li>
+          <li class="book"><img src="assets/covers/library/blanket_fort_lighthouse-240.webp"
+              srcset="assets/covers/library/blanket_fort_lighthouse-240.webp 240w, assets/covers/library/blanket_fort_lighthouse-480.webp 480w"
+              sizes="(max-width: 480px) 45vw, (max-width: 700px) 30vw, (max-width: 1060px) 23vw, 180px" width="240"
+              height="180" loading="lazy" decoding="async" alt="Cover of The Blanket Fort Lighthouse">
+            <span class="book-title">The Blanket Fort Lighthouse</span><span class="book-theme"><span
+                style="--c:#A9C76B">Habits</span> · <span style="--c:#788DB8">Bedtime</span></span>
+          </li>
+          <li class="book is-premium"><span class="book-premium" title="Premium"><svg aria-hidden="true">
+                <use href="#i-award" />
+              </svg><span class="visually-hidden">Premium</span></span><img
+              src="assets/covers/library/daily_cloud_runway_2-240.webp"
+              srcset="assets/covers/library/daily_cloud_runway_2-240.webp 240w, assets/covers/library/daily_cloud_runway_2-480.webp 480w"
+              sizes="(max-width: 480px) 45vw, (max-width: 700px) 30vw, (max-width: 1060px) 23vw, 180px" width="240"
+              height="180" loading="lazy" decoding="async" alt="Cover of The Cloud Runway">
+            <span class="book-title">The Cloud Runway</span><span class="book-theme"><span
+                style="--c:#D5A06F">Adventure</span> · <span style="--c:#D1B06F">Travel</span></span>
+          </li>
+          <li class="book"><img src="assets/covers/library/empty_swing_1-240.webp"
+              srcset="assets/covers/library/empty_swing_1-240.webp 240w, assets/covers/library/empty_swing_1-480.webp 480w"
+              sizes="(max-width: 480px) 45vw, (max-width: 700px) 30vw, (max-width: 1060px) 23vw, 180px" width="240"
+              height="180" loading="lazy" decoding="async" alt="Cover of The Empty Swing">
+            <span class="book-title">The Empty Swing</span><span class="book-theme"><span
+                style="--c:#B7A0D6">Morals</span> · <span style="--c:#D194A9">Feelings</span></span>
+          </li>
+          <li class="book is-premium"><span class="book-premium" title="Premium"><svg aria-hidden="true">
+                <use href="#i-award" />
+              </svg><span class="visually-hidden">Premium</span></span><img
+              src="assets/covers/library/daily_bear_not_sleepy_2-240.webp"
+              srcset="assets/covers/library/daily_bear_not_sleepy_2-240.webp 240w, assets/covers/library/daily_bear_not_sleepy_2-480.webp 480w"
+              sizes="(max-width: 480px) 45vw, (max-width: 700px) 30vw, (max-width: 1060px) 23vw, 180px" width="240"
+              height="180" loading="lazy" decoding="async" alt="Cover of The Bear Who Wasn&rsquo;t Sleepy Yet">
+            <span class="book-title">The Bear Who Wasn&rsquo;t Sleepy Yet</span><span class="book-theme"><span
+                style="--c:#788DB8">Bedtime</span> · <span style="--c:#85C9A8">Learning</span></span>
+          </li>
+          <li class="book is-premium"><span class="book-premium" title="Premium"><svg aria-hidden="true">
+                <use href="#i-award" />
+              </svg><span class="visually-hidden">Premium</span></span><img
+              src="assets/covers/library/daily_hugo_hello_2-240.webp"
+              srcset="assets/covers/library/daily_hugo_hello_2-240.webp 240w, assets/covers/library/daily_hugo_hello_2-480.webp 480w"
+              sizes="(max-width: 480px) 45vw, (max-width: 700px) 30vw, (max-width: 1060px) 23vw, 180px" width="240"
+              height="180" loading="lazy" decoding="async" alt="Cover of Hugo Says Hello Too Loud">
+            <span class="book-title">Hugo Says Hello Too Loud</span><span class="book-theme"><span
+                style="--c:#D194A9">Feelings</span> · <span style="--c:#B7A0D6">Morals</span></span>
+          </li>
+        </ul>
+        <ul class="library-points">
+          <li><svg aria-hidden="true">
+              <use href="#i-sparkle" />
+            </svg><span><strong>Fresh stories first.</strong> Half-finished ones wait where you left off.</span></li>
+          <li><svg aria-hidden="true">
+              <use href="#i-heart" />
+            </svg><span><strong>Favorites</strong> are easy to save and find again.</span></li>
+          <li><svg aria-hidden="true">
+              <use href="#i-search" />
+            </svg><span><strong>Search</strong> any title or theme, like "moon" or "dinosaur".</span></li>
         </ul>
       </div>
     </section>
 
     <!-- ================= BEDTIME CONTROLS ================= -->
     <section class="section controls" aria-labelledby="controls-title" data-track-section="bedtime_controls">
-      <div class="wrap">
-        <div class="section-head">
-          <span class="kicker">Screen-Free Bedtime Routine</span>
-          <h2 id="controls-title">Thoughtful audio controls for restful nights</h2>
-          <p>Designed with tired parents in mind: audio-first playback, dim screens, sleep timers, and autoplay to wind
-            down without stimulation.</p>
+      <div class="wrap controls-grid">
+        <div class="controls-media">
+          <div class="phone"><img src="assets/screens/player-sleep-timer-360.webp"
+              srcset="assets/screens/player-sleep-timer-360.webp 360w, assets/screens/player-sleep-timer-720.webp 720w"
+              sizes="(max-width: 600px) 220px, 280px" width="360" height="783" loading="lazy" decoding="async"
+              alt="The player for A Ball and a Wall, read by Grace, with the line Maya and Leo had a bouncy red ball, and Mom sat nearby on the bench. Under the play button: Speed 0.9x, Autoplay on, Sleep timer 5 min and Music on.">
+          </div>
         </div>
-        <ul class="grid-cards">
-          <li class="card"><span class="ico"><svg aria-hidden="true">
-                <use href="#i-timer" />
-              </svg></span>
-            <h3>Sleep timer</h3>
-            <p>Stop after 15, 30 or 60 minutes, so the room goes quiet on its own.</p>
-          </li>
-          <li class="card"><span class="ico"><svg aria-hidden="true">
-                <use href="#i-repeat" />
-              </svg></span>
-            <h3>Autoplay</h3>
-            <p>Flow from one story into the next with gentle transitions.</p>
-          </li>
-          <li class="card"><span class="ico"><svg aria-hidden="true">
-                <use href="#i-speed" />
-              </svg></span>
-            <h3>Reading speed</h3>
-            <p>Slow it to 0.75x for little ones or nudge it up to 1.1x.</p>
-          </li>
-          <li class="card"><span class="ico"><svg aria-hidden="true">
-                <use href="#i-text" />
-              </svg></span>
-            <h3>Read-along text</h3>
-            <p>Follow each line on screen, great for early readers.</p>
-          </li>
-          <li class="card"><span class="ico"><svg aria-hidden="true">
-                <use href="#i-book" />
-              </svg></span>
-            <h3>Choice of narrators</h3>
-            <p>Pick the warm voice your family likes best.</p>
-          </li>
-          <!--<li class="card"><span class="ico"><svg aria-hidden="true"><use href="#i-moon"/></svg></span><h3>Soft ambient music</h3><p>A quiet background melody sits gently under the narration.</p></li>-->
-          <li class="card"><span class="ico"><svg aria-hidden="true">
-                <use href="#i-bell" />
-              </svg></span>
-            <h3>Storytime reminder</h3>
-            <p>An optional nightly nudge, timed to your family's routine.</p>
-          </li>
-          <li class="card"><span class="ico"><svg aria-hidden="true">
-                <use href="#i-shield" />
-              </svg></span>
-            <h3>Parental gate</h3>
-            <p>Settings stay behind a grown-up check, away from curious taps.</p>
-          </li>
-        </ul>
+        <div class="controls-copy">
+          <h2 id="controls-title">Perfect for bedtime</h2>
+          <p class="sub">The screen stays dark, the music stays soft, and the story can end on its own after you've
+            tiptoed
+            out.</p>
+          <dl class="specs">
+            <div>
+              <dt>Sleep timer</dt>
+              <dd>15, 30, 45 or 60 minutes, then a gentle fade.</dd>
+            </div>
+            <div>
+              <dt>Autoplay</dt>
+              <dd>One story flows into the next.</dd>
+            </div>
+            <div>
+              <dt>Background music</dt>
+              <dd>A quiet melody under each story.</dd>
+            </div>
+            <div>
+              <dt>Reading speed</dt>
+              <dd>From 0.75x for little ones up to 1.1x.</dd>
+            </div>
+            <div>
+              <dt>Read-along text</dt>
+              <dd>Each line on screen for early readers.</dd>
+            </div>
+            <div>
+              <dt>Narrators</dt>
+              <dd>Pick the voice your family likes best.</dd>
+            </div>
+            <div>
+              <dt>Storytime reminder</dt>
+              <dd>An optional nudge at bedtime.</dd>
+            </div>
+            <div>
+              <dt>Parental gate</dt>
+              <dd>Settings stay behind a grown-up check.</dd>
+            </div>
+          </dl>
+        </div>
       </div>
     </section>
 
-    <!-- ================= BEDTIME BAND ================= -->
-    <section class="band" aria-labelledby="band-title" data-track-section="bedtime_band">
+    <!-- ================= PRICING ================= -->
+    <section class="section pricing" id="pricing" aria-labelledby="pricing-title" data-track-section="pricing">
       <div class="wrap">
-        <div class="band-inner">
-          <picture>
-            <img src="assets/art/bedtime-scene-1200.webp"
-              srcset="assets/art/bedtime-scene-800.webp 800w, assets/art/bedtime-scene-1200.webp 1200w"
-              sizes="(max-width: 1180px) 100vw, 1180px" width="1200" height="630" loading="lazy" decoding="async"
-              alt="">
-          </picture>
-          <div class="band-copy">
-            <h2 id="band-title">A little magic, every single night.</h2>
-            <p>Whether you're snuggled in beside them or catching your breath down the hall, MyWunderTale turns the end
-              of the day into their favorite part of it.</p>
-          </div>
+        <div class="section-head">
+          <span class="kicker">Pricing</span>
+          <h2 id="pricing-title">Free to start. Premium if you want more.</h2>
+          <p>No ads in either version, and nothing hidden. Here's exactly what you get.</p>
         </div>
+
+        <div class="tiers">
+          <article class="tier tier-free" aria-labelledby="plan-free">
+            <div class="tier-head">
+              <h3 id="plan-free">Free</h3>
+              <p class="price"><strong>$0</strong></p>
+              <p class="plan-note">No ads, no sign-up.</p>
+              <a class="btn btn-ghost" href="#download" data-get-app data-placement="plan_free">Get the app</a>
+            </div>
+            <ul class="tier-list" aria-label="Included free">
+              <li><svg aria-hidden="true">
+                  <use href="#i-check" />
+                </svg>Personalized stories for up to 2 children</li>
+              <li><svg aria-hidden="true">
+                  <use href="#i-check" />
+                </svg>Stories across multiple themes</li>
+              <li><svg aria-hidden="true">
+                  <use href="#i-check" />
+                </svg>2 narrator voices</li>
+              <li><svg aria-hidden="true">
+                  <use href="#i-check" />
+                </svg>1 grown-up in stories</li>
+              <li><svg aria-hidden="true">
+                  <use href="#i-check" />
+                </svg>Works offline</li>
+              <li><svg aria-hidden="true">
+                  <use href="#i-check" />
+                </svg>Sleep timer, autoplay, speed, read-along and music</li>
+              <li><svg aria-hidden="true">
+                  <use href="#i-check" />
+                </svg>Storytime reminders</li>
+            </ul>
+          </article>
+
+          <article class="tier tier-premium" id="premium" aria-labelledby="plan-premium" data-track-section="premium">
+            <div class="tier-copy">
+              <span class="kicker"><svg aria-hidden="true">
+                  <use href="#i-crown" />
+                </svg>Upgrade</span>
+              <h3 id="plan-premium">Premium</h3>
+              <p class="price"><strong>$3.99</strong><span>/month</span></p>
+              <p class="plan-note">or <strong>$39.99/year</strong> <span class="badge">Save 16%</span></p>
+              <p class="tier-plus">Everything in Free, plus:</p>
+              <ul class="perks">
+                <li>
+                  <span class="perk-ico"><svg aria-hidden="true">
+                      <use href="#i-crown" />
+                    </svg></span>
+                  <div>
+                    <h4>Premium stories</h4>
+                    <p>Access to the entire library of stories.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="perk-ico"><svg aria-hidden="true">
+                      <use href="#i-book" />
+                    </svg></span>
+                  <div>
+                    <h4>A new story every day to keep forever</h4>
+                    <p>Past daily stories stay in your library to play any time, and a new one joins every day.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="perk-ico"><svg aria-hidden="true">
+                      <use href="#i-headphones" />
+                    </svg></span>
+                  <div>
+                    <h4>Six narrator voices</h4>
+                    <p>Pick any voice you like and change it whenever you want.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="perk-ico"><svg aria-hidden="true">
+                      <use href="#i-heart" />
+                    </svg></span>
+                  <div>
+                    <h4>Two grown-ups in the stories</h4>
+                    <p>Mom and Dad, or whoever your kids adore, can both join the adventure.</p>
+                  </div>
+                </li>
+              </ul>
+              <p class="trial"><svg aria-hidden="true">
+                  <use href="#i-sparkle" />
+                </svg>7-day free trial for eligible new subscribers</p>
+              <a class="btn" href="#download" data-get-app data-placement="plan_premium">Try it free for 7 days</a>
+              <p class="plan-how">Get the app, then start your trial in <strong>Settings &rsaquo; Premium</strong>.</p>
+            </div>
+            <div class="tier-media">
+              <div class="devices">
+                <div class="ipad"><img src="assets/screens/ipad-premium-library-480.webp"
+                    srcset="assets/screens/ipad-premium-library-480.webp 480w, assets/screens/ipad-premium-library-960.webp 960w"
+                    sizes="(max-width: 600px) 290px, 370px" width="480" height="691" loading="lazy" decoding="async"
+                    alt="The library on iPad on a Premium profile, with the Premium badge beside the MyWunderTale name and past Stories of the Day marked with the Premium ribbon, such as The Cloud Runway, The Planet Bus, Kids Rule for a Day, The Dinosaur Egg Dig and Marlo the Digger Digs to the Moon.">
+                </div>
+                <div class="phone"><img src="assets/screens/premium-library-360.webp"
+                    srcset="assets/screens/premium-library-360.webp 360w, assets/screens/premium-library-720.webp 720w"
+                    sizes="(max-width: 600px) 130px, 160px" width="360" height="783" loading="lazy" decoding="async"
+                    alt="The library on a Premium profile, with the Premium badge beside the MyWunderTale name and past Stories of the Day marked with the Premium ribbon, such as The Cookies That Had to Wait, Fern's Long Ladder and The Longest Table.">
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+
+        <ul class="fine-print">
+          <li>Prices are in US dollars. Your local price and any taxes are shown in the App Store or Google Play before
+            you confirm.</li>
+          <li>Premium is an optional, auto-renewing subscription billed by Apple or Google. It renews automatically
+            unless you cancel at least 24 hours before the end of the current period. If you start a free trial and
+            don't cancel before it ends, the subscription begins.</li>
+          <li>Cancel any time in your App Store or Google Play subscriptions, also reachable from Settings &rsaquo;
+            Premium in the app. Deleting the app doesn't cancel a subscription.</li>
+          <li>Premium belongs to the Apple Account or Google account that bought it: use Restore purchases on another
+            device signed in to the same account. A subscription doesn't carry over between the App Store and Google
+            Play.</li>
+          <li>See our <a href="terms.html#premium-subscription">Terms of Use</a>, <a href="privacy.html">Privacy
+              Policy</a> and Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+              rel="noopener">standard license agreement</a>.</li>
+        </ul>
       </div>
     </section>
 
@@ -2374,74 +4009,107 @@
     <section class="section" id="faq" aria-labelledby="faq-title" data-track-section="faq" style="padding-top:0">
       <div class="wrap">
         <div class="section-head">
-          <span class="kicker">Questions</span>
-          <h2 id="faq-title">Frequently asked questions</h2>
+          <h2 id="faq-title">Questions parents ask</h2>
         </div>
         <div class="faq">
           <details open>
             <summary>What is MyWunderTale?</summary>
             <div class="a">
-              <p>MyWunderTale is a free personalized kids story app for iPhone, iPad and Android that reads original
-                audio stories aloud with your child's name woven into every story. It is free to download and contains
-                no ads.</p>
+              <p>MyWunderTale is a personalized kids story app for iPhone, iPad and Android. It reads original audio
+                stories aloud with your children's names woven in, so they become the heroes of their own bedtime
+                stories. It's free to download, has no ads, and works offline.</p>
             </div>
           </details>
           <details>
             <summary>How does MyWunderTale personalize stories?</summary>
             <div class="a">
-              <p>You add your child's first name, age and pronouns, and optionally what they call you, like Mom or Dad.
-                The app weaves those details into each story and its title, then reads it aloud. Siblings can share a
-                story as co-stars.</p>
+              <p>You add your child's first name and pronouns, and optionally what they call you, like Mom or Dad.
+                The app weaves those details into each story and reads it aloud. Two siblings can
+                share a story as
+                co-stars, and you can hear and adjust how the narrator says each name.</p>
+            </div>
+          </details>
+          <details>
+            <summary>How much does MyWunderTale cost?</summary>
+            <div class="a">
+              <p>MyWunderTale is free to download and free to keep using, with no ads. The free version includes
+                personalized stories for up to two children, a collection of free stories, two narrator voice options, one
+                grown-up in stories, offline play and bedtime player controls. Premium is optional and costs $3.99 a
+                month
+                or $39.99 a year in the US (local prices vary), with a 7-day free trial for eligible new subscribers.
+                <a href="#pricing">Compare Free and Premium</a>.
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary>What do I get with Premium?</summary>
+            <div class="a">
+              <p>Premium users get a new story every day that they can keep and an expanded story library. It also
+                unlocks six narrator voice options and lets you add a second grown-up to the
+                stories.</p>
+            </div>
+          </details>
+          <details>
+            <summary>How do I cancel Premium?</summary>
+            <div class="a">
+              <p>Premium is billed by Apple or Google, so you cancel it in your App Store or Google Play subscriptions,
+                which you can also open from Settings &rsaquo; Premium in the app. Cancel at least 24 hours before the
+                renewal date to avoid the next charge. Deleting the app does not cancel a subscription.</p>
+            </div>
+          </details>
+          <details>
+            <summary>What happens if Premium ends?</summary>
+            <div class="a">
+              <p>The app goes back to the free version. You keep the free stories and the two
+                free narrator voices. Premium features are locked and come back if you subscribe
+                again.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Can I use it on more than one device?</summary>
+            <div class="a">
+              <p>Yes. Install MyWunderTale on each device. Premium belongs to the Apple Account or Google account that
+                bought it, so use Restore purchases in Settings on another device signed in to the same account.
+                Children's profiles are stored on each device, so you add them on each device. A subscription doesn't
+                carry over between the App Store and Google Play.</p>
             </div>
           </details>
           <details>
             <summary>Are the stories AI-generated?</summary>
             <div class="a">
-              <p>No. Every story in MyWunderTale is created, written, and reviewed by humans to ensure it is
-                kid-friendly, wholesome, and appropriate for the whole family. Each
-                tale is crafted with care and intention so parents can always trust what their children are listening
-                to.</p>
+              <p>No. Every story in MyWunderTale is written and reviewed by people to make sure it is kid-friendly and
+                wholesome. The narration voice is generated on your device, but the stories themselves are not.</p>
             </div>
           </details>
           <details>
             <summary>Does MyWunderTale work offline?</summary>
             <div class="a">
-              <p>Yes. The app does not require Internet connectivity, so stories play with no Wi-Fi or cellular data,
-                which makes it good for flights, road trips and places with poor signal.</p>
+              <p>Yes. The narration voice runs on your device, so after a one-time voice setup stories play with no
+                Wi-Fi or mobile data. That makes it good for flights, road trips and places with a weak signal.</p>
             </div>
           </details>
           <details>
             <summary>Is my child's information private?</summary>
             <div class="a">
-              <p>Yes. Names, ages and profile details stay on your device. The app does not transmit or share any data.
-                Feedback data is only sent if a grown-up chooses to submit feedback.</p>
-            </div>
-          </details>
-          <details>
-            <summary>How much does it cost?</summary>
-            <div class="a">
-              <p>MyWunderTale is completely free. You can play any story in the library as many times as you like for
-                unlimited storytelling.</p>
-            </div>
-          </details>
-          <details>
-            <summary>Does MyWunderTale have ads?</summary>
-            <div class="a">
-              <p>No. MyWunderTale is completely ad-free with no pop-ups, banners, or commercial interruptions.</p>
+              <p>Yes. Names and profile details stay on your device, and the app has no ads, analytics or
+                tracking. We only receive what an adult chooses to send us manually, such as feedback or an email, and
+                the
+                limited subscription purchase records Apple and Google share with app developers.</p>
             </div>
           </details>
           <details>
             <summary>What ages is MyWunderTale for?</summary>
             <div class="a">
-              <p>The stories are written for children roughly 3 to 12 years old, and each story shows its suggested age
-                range.</p>
+              <p>The stories are written for children about 3 to 10 years old, though older kids and grown-ups enjoy
+                them too.</p>
             </div>
           </details>
           <details>
             <summary>Can I make sure the narrator says my child's name correctly?</summary>
             <div class="a">
-              <p>Yes. You can pick how the narrator pronounces each name, preview it out loud, and the story then uses
-                exactly that pronunciation. Please share feedback if the names are not read correctly.</p>
+              <p>Yes. During setup you hear how the narrator says each name and can pick a different pronunciation or
+                spell it the way it sounds. Stories then use exactly that pronunciation. If you still can't get it
+                right, tell us from the same screen and we will work on improving it.</p>
             </div>
           </details>
         </div>
@@ -2456,9 +4124,9 @@
             srcset="assets/art/storybook-320.webp 320w, assets/art/storybook-640.webp 640w" sizes="200px" width="320"
             height="343" alt="" loading="lazy" decoding="async">
           <h2 id="cta-title">Tonight's story is waiting for them.</h2>
-          <p>Download MyWunderTale free and hear your child become the hero of their very own bedtime story.</p>
+          <p>It's free to download. Add your kids, press play, and watch their faces when they hear their names.</p>
           <div class="stores">
-            <a class="store" href="https://apps.apple.com/us/app/mywundertale/id6794829972" rel="noopener"
+            <a class="store" href="https://apps.apple.com/us/app/mywundertale/id6794829972" target="_blank" rel="noopener"
               data-store="app_store" data-placement="final_cta">
               <svg aria-hidden="true">
                 <use href="#i-apple" />
@@ -2466,7 +4134,7 @@
               <span><small>Download on the</small><strong>App Store</strong></span>
             </a>
             <a class="store" href="https://play.google.com/store/apps/details?id=com.attainailabs.mywundertale"
-              rel="noopener" data-store="google_play" data-placement="final_cta">
+              target="_blank" rel="noopener" data-store="google_play" data-placement="final_cta">
               <svg aria-hidden="true">
                 <use href="#i-play" />
               </svg>
@@ -2480,447 +4148,77 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <img src="assets/brand/logo-lockup-480.webp" alt="MyWunderTale" width="480" height="87" loading="lazy"
+      <img src="assets/brand/logo-lockup-480.webp" alt="MyWunderTale" width="480" height="94" loading="lazy"
         decoding="async">
       <nav aria-label="Footer">
+        <a href="#listen">Listen</a>
         <a href="#how">How it works</a>
         <a href="#features">Features</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
-        <a href="#cookie-settings" data-cookie-settings>Cookie Preferences</a>
+        <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
-        <a href="mailto:info@attainAILabs.com">Contact</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="#cookie-settings" data-cookie-settings>Cookie preferences</a>
+        <a href="mailto:info@attainailabs.com">Contact</a>
       </nav>
-      <p class="legal">&copy; 2026 Attain AI Labs LLC, Bellevue, Washington, USA. App Store is a service mark of Apple
-        Inc. Google Play is a trademark of Google LLC.</p>
+      <p class="legal">&copy; 2026 Attain AI Labs LLC, Bellevue, Washington, USA. App Store is a
+        service mark of Apple Inc. Google Play is a trademark of Google LLC.</p>
     </div>
   </footer>
 
+  <!-- Sticky store bar (phones, after the hero scrolls away) -->
+  <div class="get-bar" hidden>
+    <img src="assets/brand/icon-192.png" alt="" width="192" height="192" loading="lazy" decoding="async">
+    <p><strong>MyWunderTale</strong><span>Free to download</span></p>
+    <a class="btn" href="#download" data-get-app data-placement="sticky_bar">Get the app</a>
+  </div>
+
+  <!-- Desktop download panel -->
+  <dialog class="get-panel" aria-labelledby="get-title">
+    <button type="button" class="get-close" aria-label="Close">
+      <svg aria-hidden="true">
+        <use href="#i-close" />
+      </svg>
+    </button>
+    <h2 id="get-title">Get MyWunderTale</h2>
+    <p>Free to download for iPhone, iPad and Android.</p>
+    <div class="get-grid">
+      <figure class="qr">
+        <img src="assets/qr-get.svg" alt="QR code that opens MyWunderTale in your phone's app store" width="160"
+          height="160" loading="lazy">
+        <figcaption>Scan with your phone's camera</figcaption>
+      </figure>
+      <div class="stores stores-sm">
+        <a class="store" href="https://apps.apple.com/us/app/mywundertale/id6794829972" target="_blank" rel="noopener"
+          data-store="app_store" data-placement="get_panel">
+          <svg aria-hidden="true">
+            <use href="#i-apple" />
+          </svg>
+          <span><small>Download on the</small><strong>App Store</strong></span>
+        </a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.attainailabs.mywundertale"
+          target="_blank" rel="noopener" data-store="google_play" data-placement="get_panel">
+          <svg aria-hidden="true">
+            <use href="#i-play" />
+          </svg>
+          <span><small>GET IT ON</small><strong>Google Play</strong></span>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
   <aside class="cookie-banner" id="cookie-banner" role="region" aria-label="Cookie consent" hidden>
-    <p>We use aggregate analytics cookies solely to understand website traffic and improve our site—never for ads or tracking kids. See our <a href="privacy.html#network-website">Privacy Policy</a>.</p>
+    <p>May we use analytics cookies to see how people use this site? They're never used for ads or to track kids. <span
+        data-signal-note hidden>Your browser's privacy
+        signal is on, so analytics stay off unless you accept. </span><a href="privacy.html#website">Details</a>
+    </p>
     <div class="cookie-actions">
       <button type="button" class="cookie-btn cookie-decline" id="cookie-decline">Decline</button>
       <button type="button" class="cookie-btn cookie-accept" id="cookie-accept">Accept</button>
     </div>
   </aside>
 
-  <script>
-    (function () {
-      'use strict';
-
-      function sendEvent(name, params) {
-        if (typeof window.gtag === 'function') {
-          window.gtag('event', name, params || {});
-        }
-      }
-
-      // --- 0. Cookie Consent Banner Management ---
-      var cookieBanner = document.getElementById('cookie-banner');
-      var acceptBtn = document.getElementById('cookie-accept');
-      var declineBtn = document.getElementById('cookie-decline');
-
-      function clearGaCookies() {
-        var cookies = document.cookie ? document.cookie.split(';') : [];
-        var hostParts = window.location.hostname.split('.');
-        var rootDomain = hostParts.length >= 2 ? '.' + hostParts.slice(-2).join('.') : '';
-        cookies.forEach(function (c) {
-          var eq = c.indexOf('=');
-          var name = (eq > -1 ? c.slice(0, eq) : c).trim();
-          if (name === '_ga' || name.indexOf('_ga_') === 0 || name === '_gid' || name === '_gat') {
-            document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; SameSite=Lax';
-            if (rootDomain) {
-              document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=' + rootDomain + '; SameSite=Lax';
-            }
-          }
-        });
-      }
-
-      function applyConsentChoice(choice) {
-        try { localStorage.setItem('mwt_cookie_consent', choice); } catch (e) { }
-        if (typeof window.gtag === 'function') {
-          window.gtag('consent', 'update', {
-            analytics_storage: choice === 'granted' ? 'granted' : 'denied'
-          });
-        }
-        if (choice === 'denied') {
-          clearGaCookies();
-        } else {
-          sendEvent('cookie_consent_granted', { page_path: window.location.pathname });
-        }
-        if (cookieBanner) {
-          cookieBanner.setAttribute('hidden', '');
-        }
-      }
-
-      if (cookieBanner) {
-        var currentConsent = null;
-        try { currentConsent = localStorage.getItem('mwt_cookie_consent'); } catch (e) { }
-        if (currentConsent !== 'granted' && currentConsent !== 'denied') {
-          cookieBanner.removeAttribute('hidden');
-        }
-        if (acceptBtn) {
-          acceptBtn.addEventListener('click', function () { applyConsentChoice('granted'); });
-        }
-        if (declineBtn) {
-          declineBtn.addEventListener('click', function () { applyConsentChoice('denied'); });
-        }
-      }
-
-      // --- 1. Landing & Traffic Source Attribution ---
-      var urlParams = new URLSearchParams(window.location.search);
-      var refHost = 'direct';
-      if (document.referrer) {
-        try {
-          var parsedRef = new URL(document.referrer);
-          refHost = parsedRef.hostname === window.location.hostname ? 'internal' : parsedRef.hostname.replace(/^www\./, '');
-        } catch (e) {
-          refHost = 'external';
-        }
-      }
-
-      var utmSource = urlParams.get('utm_source') || urlParams.get('ref') || '';
-      var utmMedium = urlParams.get('utm_medium') || '';
-      var utmCampaign = urlParams.get('utm_campaign') || '';
-
-      try {
-        if (!sessionStorage.getItem('mwt_source')) {
-          sessionStorage.setItem('mwt_source', utmSource || (refHost !== 'internal' ? refHost : 'direct'));
-          sessionStorage.setItem('mwt_medium', utmMedium || (refHost !== 'direct' && refHost !== 'internal' ? 'referral' : 'none'));
-          sessionStorage.setItem('mwt_campaign', utmCampaign || 'organic_web');
-          sessionStorage.setItem('mwt_landing', window.location.pathname);
-        }
-      } catch (e) { }
-
-      function getSavedAttr(key, fallback) {
-        try {
-          return sessionStorage.getItem(key) || fallback;
-        } catch (e) {
-          return fallback;
-        }
-      }
-
-      var sessionSource = getSavedAttr('mwt_source', utmSource || refHost);
-      var sessionMedium = getSavedAttr('mwt_medium', utmMedium || 'none');
-      var sessionCampaign = getSavedAttr('mwt_campaign', utmCampaign || 'organic_web');
-
-      function sanitizeToken(str) {
-        return String(str || '').toLowerCase().replace(/[^a-z0-9_-]/g, '_').slice(0, 40) || 'web';
-      }
-
-      // Enrich App Store & Google Play links so store consoles attribute installs to the website & placement
-      var storeLinks = document.querySelectorAll('a[data-store]');
-      storeLinks.forEach(function (link) {
-        var store = link.getAttribute('data-store');
-        var placement = link.getAttribute('data-placement') || 'page';
-        try {
-          var u = new URL(link.href);
-          if (store === 'google_play') {
-            var playRef = 'utm_source=' + encodeURIComponent( sanitizeToken(sessionSource === 'direct' ? 'mywundertale_web' : sessionSource) ) +
-              '&utm_medium=' + encodeURIComponent( sanitizeToken(sessionMedium === 'none' ? 'website' : sessionMedium) ) +
-              '&utm_campaign=' + encodeURIComponent( sanitizeToken(sessionCampaign) ) +
-              '&utm_content=' + encodeURIComponent( sanitizeToken(placement) );
-            u.searchParams.set('referrer', playRef);
-          } else if (store === 'app_store') {
-            u.searchParams.set('ct', sanitizeToken(sessionSource + '_' + placement));
-            u.searchParams.set('mt', '8');
-          }
-          link.href = u.toString();
-        } catch (e) { }
-      });
-
-      // --- 2. Active Foreground Session Timer ---
-      var engagedMs = 0;
-      var lastActiveTs = document.hidden ? null : Date.now();
-      var currentSection = 'hero';
-      var lastViewedSection = 'hero';
-      var sectionDwellMs = { hero: 0 };
-      var lastSectionSwitchTs = Date.now();
-
-      function syncTimer() {
-        var now = Date.now();
-        if (lastActiveTs !== null) {
-          var delta = now - lastActiveTs;
-          engagedMs += delta;
-          if (currentSection) {
-            sectionDwellMs[currentSection] = (sectionDwellMs[currentSection] || 0) + delta;
-          }
-          lastActiveTs = now;
-        }
-      }
-
-      function getEngagedSec() {
-        syncTimer();
-        return Math.round(engagedMs / 1000);
-      }
-
-      function getTopSection() {
-        syncTimer();
-        var top = lastViewedSection;
-        var maxMs = -1;
-        Object.keys(sectionDwellMs).forEach(function (sec) {
-          if (sectionDwellMs[sec] > maxMs) {
-            maxMs = sectionDwellMs[sec];
-            top = sec;
-          }
-        });
-        return top;
-      }
-
-      // Fire active reading time milestones (15s, 30s, 60s, 120s) for accurate single-page session length
-      var timeMilestones = [15, 30, 60, 120];
-      var firedTimeMilestones = {};
-      setInterval(function () {
-        if (document.hidden) return;
-        var sec = getEngagedSec();
-        timeMilestones.forEach(function (m) {
-          if (sec >= m && !firedTimeMilestones[m]) {
-            firedTimeMilestones[m] = true;
-            sendEvent('engaged_time_milestone', {
-              engaged_time_sec: m,
-              current_section: currentSection,
-              max_scroll_percent: maxScrollPct
-            });
-          }
-        });
-      }, 3000);
-
-      // --- 3. Scroll Depth Tracking (25%, 50%, 75%, 100%) ---
-      var maxScrollPct = 0;
-      var scrollMilestones = [25, 50, 75, 100];
-      var firedScrollMilestones = {};
-      var scrollTicking = false;
-
-      function computeScrollPct() {
-        var docEl = document.documentElement;
-        var scrollTop = window.scrollY || docEl.scrollTop || 0;
-        var scrollable = Math.max(1, docEl.scrollHeight - window.innerHeight);
-        return Math.min(100, Math.max(0, Math.round((scrollTop / scrollable) * 100)));
-      }
-
-      function checkScroll() {
-        scrollTicking = false;
-        var pct = computeScrollPct();
-        if (pct > maxScrollPct) {
-          maxScrollPct = pct;
-        }
-        scrollMilestones.forEach(function (m) {
-          if (pct >= m && !firedScrollMilestones[m]) {
-            firedScrollMilestones[m] = true;
-            sendEvent('scroll_milestone', {
-              percent_scrolled: m,
-              last_section: lastViewedSection,
-              engaged_time_sec: getEngagedSec()
-            });
-          }
-        });
-      }
-
-      window.addEventListener('scroll', function () {
-        if (!scrollTicking) {
-          scrollTicking = true;
-          window.requestAnimationFrame(checkScroll);
-        }
-      }, { passive: true });
-
-      // --- 4. Section Visibility Tracking (IntersectionObserver + 1.5s Dwell) ---
-      var trackedSections = document.querySelectorAll('[data-track-section]');
-      var viewedSections = {};
-      var sectionTimers = {};
-
-      if ('IntersectionObserver' in window && trackedSections.length) {
-        var observer = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            var secName = entry.target.getAttribute('data-track-section');
-            var secIndex = Number(entry.target.getAttribute('data-section-index')) || 0;
-            if (entry.isIntersecting && entry.intersectionRatio >= 0.35) {
-              syncTimer();
-              currentSection = secName;
-              lastSectionSwitchTs = Date.now();
-              if (!viewedSections[secName] && !sectionTimers[secName]) {
-                sectionTimers[secName] = setTimeout(function () {
-                  viewedSections[secName] = true;
-                  lastViewedSection = secName;
-                  sendEvent('section_view', {
-                    section_name: secName,
-                    section_index: secIndex,
-                    engaged_time_sec: getEngagedSec(),
-                    traffic_source: sessionSource
-                  });
-                }, 1500);
-              } else if (viewedSections[secName]) {
-                lastViewedSection = secName;
-              }
-            } else {
-              if (sectionTimers[secName]) {
-                clearTimeout(sectionTimers[secName]);
-                delete sectionTimers[secName];
-              }
-            }
-          });
-        }, { threshold: [0.35] });
-
-        trackedSections.forEach(function (el, idx) {
-          el.setAttribute('data-section-index', String(idx + 1));
-          observer.observe(el);
-        });
-      }
-
-      // --- 5. Mobile "How It Works" Horizontal Carousel Swipe Tracking ---
-      var stepsList = document.querySelector('.steps');
-      if (stepsList) {
-        var stepsSwiped = {};
-        stepsList.addEventListener('scroll', function () {
-          var maxLeft = stepsList.scrollWidth - stepsList.clientWidth;
-          if (maxLeft <= 20) return;
-          var ratio = Math.round((stepsList.scrollLeft / maxLeft) * 100);
-          [35, 80].forEach(function (threshold) {
-            if (ratio >= threshold && !stepsSwiped[threshold]) {
-              stepsSwiped[threshold] = true;
-              sendEvent('how_steps_swipe', {
-                swipe_progress_pct: threshold,
-                engaged_time_sec: getEngagedSec()
-              });
-            }
-          });
-        }, { passive: true });
-      }
-
-      // --- 6. FAQ Accordion Interaction Tracking ---
-      setTimeout(function () {
-        var faqItems = document.querySelectorAll('.faq details');
-        faqItems.forEach(function (details, idx) {
-          details.addEventListener('toggle', function () {
-            if (details.open) {
-              var summary = details.querySelector('summary');
-              var question = summary ? summary.textContent.trim() : 'faq_' + (idx + 1);
-              sendEvent('faq_expand', {
-                question: question.slice(0, 100),
-                faq_index: idx + 1,
-                engaged_time_sec: getEngagedSec()
-              });
-            }
-          });
-        });
-      }, 0);
-
-      // --- 7. Clicks & Exit Destination Tracking (Store Badges, Nav, Mailto, Internal/External Exits) ---
-      var exitDestination = 'tab_close_or_back';
-      var exitEventSent = false;
-
-      document.addEventListener('click', function (e) {
-        var link = e.target.closest ? e.target.closest('a') : null;
-        if (!link) return;
-
-        if (link.hasAttribute('data-cookie-settings')) {
-          e.preventDefault();
-          if (cookieBanner) {
-            cookieBanner.removeAttribute('hidden');
-            if (acceptBtn) acceptBtn.focus();
-          }
-          return;
-        }
-
-        var href = link.getAttribute('href') || '';
-        var store = link.getAttribute('data-store');
-        var placement = link.getAttribute('data-placement');
-        var navZone = link.closest('header') ? 'header' : (link.closest('footer') ? 'footer' : 'body');
-        var linkText = (link.textContent || link.getAttribute('aria-label') || '').replace(/\s+/g, ' ').trim().slice(0, 60);
-
-        if (store) {
-          exitDestination = 'store_' + store + '_' + (placement || 'page');
-          sendEvent('store_click', {
-            store: store,
-            placement: placement || navZone,
-            traffic_source: sessionSource,
-            traffic_medium: sessionMedium,
-            traffic_campaign: sessionCampaign,
-            last_section: lastViewedSection,
-            top_section: getTopSection(),
-            max_scroll_percent: maxScrollPct,
-            engaged_time_sec: getEngagedSec(),
-            transport_type: 'beacon'
-          });
-          return;
-        }
-
-        if (href.indexOf('mailto:') === 0) {
-          exitDestination = 'mailto_contact';
-          sendEvent('contact_click', {
-            nav_location: navZone,
-            engaged_time_sec: getEngagedSec(),
-            transport_type: 'beacon'
-          });
-          return;
-        }
-
-        if (href.charAt(0) === '#') {
-          sendEvent('nav_click', {
-            link_target: href,
-            link_text: linkText,
-            nav_location: navZone,
-            engaged_time_sec: getEngagedSec()
-          });
-          return;
-        }
-
-        if (href.indexOf('privacy.html') !== -1 || href.indexOf('terms.html') !== -1) {
-          exitDestination = href.indexOf('privacy.html') !== -1 ? 'internal_privacy' : 'internal_terms';
-          sendEvent('nav_click', {
-            link_target: href,
-            link_text: linkText,
-            nav_location: navZone,
-            engaged_time_sec: getEngagedSec(),
-            transport_type: 'beacon'
-          });
-          return;
-        }
-
-        if (/^https?:\/\//i.test(href) && link.hostname !== window.location.hostname) {
-          exitDestination = 'external_' + link.hostname.replace(/^www\./, '');
-          sendEvent('outbound_exit', {
-            destination_url: href,
-            destination_host: link.hostname,
-            link_text: linkText,
-            nav_location: navZone,
-            engaged_time_sec: getEngagedSec(),
-            transport_type: 'beacon'
-          });
-        }
-      }, true);
-
-      // --- 8. Page Exit / Session Summary Beacon ---
-      function sendExitSummary() {
-        if (exitEventSent) return;
-        exitEventSent = true;
-        var sec = getEngagedSec();
-        var viewedCount = Object.keys(viewedSections).length || 1;
-        sendEvent('page_exit', {
-          engaged_time_sec: sec,
-          max_scroll_percent: maxScrollPct,
-          sections_viewed_count: viewedCount,
-          last_section: lastViewedSection,
-          top_section: getTopSection(),
-          exit_destination: exitDestination,
-          traffic_source: sessionSource,
-          transport_type: 'beacon'
-        });
-      }
-
-      document.addEventListener('visibilitychange', function () {
-        if (document.hidden) {
-          syncTimer();
-          lastActiveTs = null;
-          sendExitSummary();
-        } else {
-          lastActiveTs = Date.now();
-          exitEventSent = false;
-          exitDestination = 'tab_close_or_back';
-        }
-      });
-
-      window.addEventListener('pagehide', sendExitSummary);
-    })();
-  </script>
+  <script src="assets/site.js?v=20261202a" defer></script>
 </body>
 
 </html>

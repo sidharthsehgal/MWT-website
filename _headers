@@ -12,6 +12,15 @@
   Cache-Control: public, max-age=86400, s-maxage=2592000, stale-while-revalidate=604800
 
 # HTML pages — always fresh
+/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/privacy
+  Cache-Control: public, max-age=0, must-revalidate
+
+/terms
+  Cache-Control: public, max-age=0, must-revalidate
+
 /index.html
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -33,3 +42,7 @@
 /llms.txt
   Cache-Control: public, max-age=86400
 
+
+# Website-only legal sources (inserted into privacy/terms by the app repo's sync script)
+/_legal/*
+  X-Robots-Tag: noindex

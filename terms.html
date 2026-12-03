@@ -1,31 +1,11 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QG8J2DYLYN"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    var savedConsent = null;
-    try { savedConsent = localStorage.getItem('mwt_cookie_consent'); } catch (e) {}
-    gtag('consent', 'default', {
-      ad_storage: 'denied',
-      ad_user_data: 'denied',
-      ad_personalization: 'denied',
-      analytics_storage: savedConsent === 'granted' ? 'granted' : 'denied'
-    });
-    gtag('set', 'allow_google_signals', false);
-    gtag('set', 'allow_ad_personalization_signals', false);
-    gtag('js', new Date());
-
-    gtag('config', 'G-QG8J2DYLYN');
-  </script>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Terms of Service | MyWunderTale</title>
-  <meta name="description" content="Terms of Service for MyWunderTale and mywundertale.com. Understand user guidelines, parental responsibilities, on-device audio licensing, and safety guidance.">
-  <link rel="canonical" href="https://mywundertale.com/terms.html">
+  <title>Terms of Use | MyWunderTale</title>
+  <meta name="description" content="Terms of Use for the MyWunderTale app and mywundertale.com: Premium subscriptions, parent supervision, safe listening, and story content.">
+  <link rel="canonical" href="https://mywundertale.com/terms">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#101726">
   <meta name="color-scheme" content="dark">
@@ -42,10 +22,10 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MyWunderTale">
   <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="MyWunderTale Terms of Service">
-  <meta property="og:description" content="Terms of Service governing the use of the MyWunderTale mobile application and website.">
-  <meta property="og:url" content="https://mywundertale.com/terms.html">
-  <meta property="og:image" content="https://mywundertale.com/assets/mywundertale-share-preview.png">
+  <meta property="og:title" content="MyWunderTale Terms of Use">
+  <meta property="og:description" content="Terms of Use governing the use of the MyWunderTale mobile application and website.">
+  <meta property="og:url" content="https://mywundertale.com/terms">
+  <meta property="og:image" content="https://mywundertale.com/assets/share-preview.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
 
@@ -58,22 +38,23 @@
         "@id": "https://attainailabs.com/#org",
         "name": "Attain AI Labs LLC",
         "url": "https://attainailabs.com/",
-        "email": "info@attainAILabs.com",
+        "email": "info@attainailabs.com",
         "address": { "@type": "PostalAddress", "addressLocality": "Bellevue", "addressRegion": "WA", "addressCountry": "US" }
       },
       {
         "@type": "WebPage",
-        "@id": "https://mywundertale.com/terms.html#webpage",
-        "url": "https://mywundertale.com/terms.html",
-        "name": "MyWunderTale Terms of Service",
-        "description": "Terms of Service governing the use of the MyWunderTale mobile application and mywundertale.com website.",
+        "@id": "https://mywundertale.com/terms#webpage",
+        "dateModified": "2026-11-06",
+        "url": "https://mywundertale.com/terms",
+        "name": "MyWunderTale Terms of Use",
+        "description": "Terms of Use governing the use of the MyWunderTale mobile application and mywundertale.com website.",
         "inLanguage": "en",
         "isPartOf": { "@type": "WebSite", "name": "MyWunderTale", "url": "https://mywundertale.com/" },
         "breadcrumb": {
           "@type": "BreadcrumbList",
           "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mywundertale.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Terms of Service", "item": "https://mywundertale.com/terms.html" }
+            { "@type": "ListItem", "position": 2, "name": "Terms of Use", "item": "https://mywundertale.com/terms" }
           ]
         }
       }
@@ -207,17 +188,6 @@
     .terms-meta { display: flex; flex-wrap: wrap; gap: 8px 24px; color: var(--text-3); font-size: .95rem; font-weight: 700; }
     .terms-meta span { display: inline-flex; align-items: center; gap: 6px; }
 
-    /* Highlight box */
-    .highlight-card {
-      margin-top: 32px; padding: 26px 28px; border-radius: 20px;
-      background: var(--surface); border: 1px solid var(--line-2);
-      box-shadow: 0 16px 36px -16px rgba(0, 0, 0, .5);
-    }
-    .highlight-card h2 { font-size: 1.25rem; font-family: var(--font-body); font-weight: 800; color: var(--gold); margin-bottom: 14px; letter-spacing: 0; }
-    .highlight-card ul { margin: 0; padding-left: 1.2rem; }
-    .highlight-card li { margin-bottom: 8px; color: var(--text-2); }
-    .highlight-card li:last-child { margin-bottom: 0; }
-
     /* ---------- Content ---------- */
     .terms-body { padding: clamp(40px, 6vw, 72px) 0 clamp(64px, 9vw, 108px); }
     .terms-body section { margin-bottom: 48px; }
@@ -286,13 +256,11 @@
       .brand img { width: 148px; }
       .nav .btn { min-height: 40px; padding: 0 16px; font-size: .88rem; }
       .terms-hero h1 { font-size: clamp(2rem, 8vw, 2.5rem); }
-      .highlight-card { padding: 20px; }
-      .toc { padding: 18px 20px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
+      @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after { animation: none !important; transition: none !important; }
     }
+    .cookie-banner { max-width: 640px; padding: 14px 18px; font-size: .85rem; }
   </style>
 </head>
 <body>
@@ -301,14 +269,13 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="./" aria-label="MyWunderTale home">
-        <img src="assets/brand/logo-lockup-480.webp" alt="MyWunderTale" width="480" height="87">
+        <img src="assets/brand/logo-lockup-480.webp" alt="MyWunderTale" width="480" height="94">
       </a>
       <nav class="nav" aria-label="Primary">
+        <a href="./#listen">Listen</a>
         <a href="./#how">How it works</a>
-        <a href="./#features">Features</a>
+        <a href="./#pricing">Pricing</a>
         <a href="./#faq">FAQ</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html" style="color:var(--gold)">Terms of Service</a>
         <a class="btn" href="./#download">Get the app</a>
       </nav>
     </div>
@@ -319,20 +286,10 @@
       <div class="wrap">
         <div class="article-wrap">
           <span class="kicker">Agreement &amp; Guidelines</span>
-          <h1>MyWunderTale Terms of Service</h1>
+          <h1>MyWunderTale Terms of Use</h1>
           <div class="terms-meta">
             <span><strong>Provided by:</strong> Attain AI Labs LLC (Bellevue, Washington, USA)</span>
-            <span><strong>Last Updated:</strong> October 13, 2026</span>
-          </div>
-
-          <div class="highlight-card" aria-label="Terms Summary">
-            <h2>Key Principles for Families</h2>
-            <ul>
-              <li><strong>Adult Supervised Family Experience:</strong> MyWunderTale is intended for children under parent or guardian supervision. Only adults (18+) may accept these terms.</li>
-              <li><strong>Imagination, Not Instructions:</strong> Stories are fictional bedtime entertainment. Characters sharing your child's name are fictional representations.</li>
-              <li><strong>Safe Listening Practices:</strong> Keep volume at safe levels, supervise bedtime device placement, and never place devices or cables in cribs or bedding.</li>
-              <li><strong>Non-Commercial Family License:</strong> Stories, artwork, and voices are for your personal family listening. Automated extraction or scraping is strictly prohibited.</li>
-            </ul>
+            <span><strong>Last Updated:</strong> <!-- legal:updated:start -->November 6, 2026<!-- legal:updated:end --></span>
           </div>
         </div>
       </div>
@@ -343,110 +300,133 @@
         <article class="article-wrap">
 
           <nav class="toc" aria-label="Table of contents">
-            <h2>Contents</h2>
+            <h2>Contents</h2><!-- legal:toc:start -->
             <ol>
-              <li><a href="#agreement">Agreement and overview</a></li>
-              <li><a href="#eligibility">Who can use this app</a></li>
-              <li><a href="#availability">Changes and availability</a></li>
-              <li><a href="#how-it-works">What the app does</a></li>
-              <li><a href="#supervision">Parent supervision and safety</a></li>
-              <li><a href="#device-safety">Device, hearing, and sleep safety</a></li>
-              <li><a href="#health">Health considerations</a></li>
-              <li><a href="#license">Ownership and limited license</a></li>
+              <li><a href="#agreement-and-overview">Agreement and overview</a></li>
+              <li><a href="#who-can-use-this-app">Who can use this app</a></li>
+              <li><a href="#changes-and-availability">Changes and availability</a></li>
+              <li><a href="#what-the-app-does">What the app does</a></li>
+              <li><a href="#premium-subscription">Premium subscription</a></li>
+              <li><a href="#parent-supervision-and-safety">Parent supervision and safety</a></li>
+              <li><a href="#device-hearing-and-sleep-safety">Device, hearing, and sleep safety</a></li>
+              <li><a href="#health-considerations">Health considerations</a></li>
+              <li><a href="#ownership-and-limited-license">Ownership and limited license</a></li>
               <li><a href="#appropriate-use">Appropriate use</a></li>
-              <li><a href="#website-terms">Website terms of use</a></li>
-              <li><a href="#responsibilities">Your responsibilities</a></li>
-              <li><a href="#personalisation">Story content and personalisation</a></li>
-              <li><a href="#facts-cultures">Facts, cultures, and sensitive topics</a></li>
-              <li><a href="#reporting">Reporting content</a></li>
+              <li><a href="#website-terms">Using our website</a></li>
+              <li><a href="#your-responsibilities">Your responsibilities</a></li>
+              <li><a href="#story-content-and-personalisation">Story content and personalisation</a></li>
+              <li><a href="#facts-cultures-and-sensitive-topics">Facts, cultures, and sensitive topics</a></li>
+              <li><a href="#reporting-content">Reporting content</a></li>
               <li><a href="#no-guarantees">No guarantees</a></li>
-              <li><a href="#risk">Assumption of risk</a></li>
-              <li><a href="#technology">Voice setup and third-party model technology</a></li>
+              <li><a href="#assumption-of-risk">Assumption of risk</a></li>
+              <li><a href="#voice-setup">Voice setup</a></li>
+              <li><a href="#third-party-model-technology">Third-party model technology</a></li>
               <li><a href="#feedback">Feedback</a></li>
-              <li><a href="#disclaimers">Disclaimer of warranties</a></li>
-              <li><a href="#liability">Limitation of liability</a></li>
+              <li><a href="#disclaimer-of-warranties">Disclaimer of warranties</a></li>
+              <li><a href="#limitation-of-liability">Limitation of liability</a></li>
               <li><a href="#indemnification">Indemnification</a></li>
               <li><a href="#termination">Termination</a></li>
-              <li><a href="#disputes">Governing law and disputes</a></li>
-              <li><a href="#app-stores">App store terms</a></li>
-              <li><a href="#general">General provisions</a></li>
+              <li><a href="#governing-law-and-disputes">Governing law and disputes</a></li>
+              <li><a href="#app-store-terms">App store terms</a></li>
+              <li><a href="#general">General</a></li>
+              <li><a href="#changes-to-these-terms">Changes to these terms</a></li>
               <li><a href="#contact">Contact</a></li>
             </ol>
-          </nav>
+            <!-- legal:toc:end --></nav>
 
-          <section id="agreement" aria-labelledby="h-agreement">
-            <h2 id="h-agreement">1. Agreement and overview</h2>
-            <p>Welcome to MyWunderTale. These terms are an agreement between you and <strong>Attain AI Labs LLC</strong>, Bellevue, Washington, USA ("Attain AI Labs", "we", "us"), and govern your use of the MyWunderTale mobile application and our website (<a href="https://mywundertale.com/">mywundertale.com</a>). By downloading, accessing, or using the app or website, you agree to these terms. If you do not agree, do not use the app or website.</p>
+          <!-- legal:body:start -->
+          <section id="agreement-and-overview" aria-labelledby="h-agreement-and-overview">
+            <h2 id="h-agreement-and-overview">1. Agreement and overview</h2>
+            <p>Welcome to MyWunderTale. These terms are an agreement between you and Attain AI Labs LLC, Bellevue, Washington, USA ("Attain AI Labs", "we", "us"), and govern your use of the MyWunderTale app. By using the app you agree to these terms. If you do not agree, do not use the app.</p>
           </section>
 
-          <section id="eligibility" aria-labelledby="h-eligibility">
-            <h2 id="h-eligibility">2. Who can use this app</h2>
+          <section id="who-can-use-this-app" aria-labelledby="h-who-can-use-this-app">
+            <h2 id="h-who-can-use-this-app">2. Who can use this app</h2>
             <p>MyWunderTale is a family app intended for children to enjoy under the supervision of a parent or guardian. Only an adult who is at least 18 years old (or the age of majority where you live) may accept these terms. By continuing, you confirm that you are a parent or guardian who is responsible for setting up the app, managing child profiles, and deciding whether the content is appropriate for your family.</p>
           </section>
 
-          <section id="availability" aria-labelledby="h-availability">
-            <h2 id="h-availability">3. Changes and availability</h2>
-            <p>MyWunderTale is actively developed. Features, story content, voices, and the narration model may be added, changed, or removed in updates without notice. Like any software, the app and website may contain bugs, audio issues, or setup problems, and we do not guarantee that they will always be available or error-free. Updates may require you to review and accept revised terms, and we may retire the app, website, or particular content in the future.</p>
+          <section id="changes-and-availability" aria-labelledby="h-changes-and-availability">
+            <h2 id="h-changes-and-availability">3. Changes and availability</h2>
+            <p>MyWunderTale is actively developed. Features, story content, voices, and the narration model may be added, edited, rotated, changed, or removed in updates. The story library is a changing collection, not a promise that any individual story, voice, or other item will remain available permanently. Like any software, the app may contain bugs, audio issues, or setup problems, and we do not guarantee that it will always be available or error-free. Updates may require you to review and accept revised terms, and we may retire the app or particular content in the future. Where applicable law or an app store requires notice or a remedy for a material change, we will provide it.</p>
           </section>
 
-          <section id="how-it-works" aria-labelledby="h-how-it-works">
-            <h2 id="h-how-it-works">4. What the app does</h2>
+          <section id="what-the-app-does" aria-labelledby="h-what-the-app-does">
+            <h2 id="h-what-the-app-does">4. What the app does</h2>
             <p>MyWunderTale prepares a narration model on your device during first setup and then generates personalized audio stories entirely on your device. After the one-time setup, no internet connection is required to play stories. All child profiles and personalization data are stored locally on your device.</p>
           </section>
 
-          <section id="supervision" aria-labelledby="h-supervision">
-            <h2 id="h-supervision">5. Parent supervision and safety</h2>
+          <section id="premium-subscription" aria-labelledby="h-premium-subscription">
+            <h2 id="h-premium-subscription">5. Premium subscription</h2>
+            <p>MyWunderTale is free to download. Premium is an optional, auto-renewing subscription, offered monthly or annually, that unlocks the additional stories, voices, profiles, and features described in the app at the time of purchase. The price, billing period, and any free trial or promotional discount are shown in the app before you subscribe, and the price and terms confirmed in the App Store or Google Play purchase screen are the ones that apply. Prices may vary by country, and the store adds or includes applicable taxes.</p>
+            <p><strong>Who may buy:</strong> Only an adult may buy or manage a subscription, and purchasing in the app is behind the parental gate. You are responsible for all purchases made with the store account on your device, including purchases made by a child using it. Apple and Google offer parental controls, such as Ask to Buy and purchase approvals, that you can use to control purchases.</p>
+            <p><strong>Billing and renewal:</strong> Subscriptions are sold and billed by Apple through the App Store or by Google through Google Play, using the store account signed in on the device. Payment is charged when you confirm the purchase or, if you start a free trial, when the trial ends. The subscription renews automatically at the end of each billing period unless you cancel. On the App Store, cancel at least 24 hours before the end of the current period to avoid being charged for the next one. If the price changes, the store notifies you as its rules require, and some price changes need your consent before they apply to you.</p>
+            <p><strong>Free trials:</strong> When a free trial is offered, eligibility is decided by the store and the terms of the offer; for example, a trial may not be available if you have had one before. If you do not cancel before the trial ends, the paid subscription starts automatically.</p>
+            <p><strong>Promo codes and promotional offers:</strong> We may offer discounts through promo codes or other promotional offers. Each offer's discount, the plan it applies to, how long the discounted price lasts, and any limits or expiry date are described where the offer is made, and the discounted price is shown before you confirm. When the discounted period ends, the subscription renews automatically at the regular price unless you cancel. On the App Store, offer codes are redeemed through Apple and are also subject to Apple's terms. On Google Play, the app checks a code before applying it; if a code is invalid, expired, fully used, or cannot be checked, the discount is not applied, and you can subscribe at the regular price instead. Using a promo code may replace a free trial that would otherwise be offered. Promo codes have no cash value, cannot be exchanged for money or credit, and apply only to new purchases unless the offer says otherwise. Codes given to you personally may not be sold, published, or shared unless the offer allows it. We may change or end an offer that has not yet been redeemed, and we may decline a code that was obtained or used through error, fraud, or misuse, as far as the store's rules and applicable law allow.</p>
+            <p><strong>Cancelling:</strong> You can cancel at any time in your App Store or Google Play account settings, which you can also open from Settings &gt; Premium in the app. Ordinarily, cancelling stops future renewals, does not refund the current period, and leaves Premium available until the end of the period you have already paid for. In some countries, the store or applicable law may permit immediate cancellation and a prorated refund. Deleting the app does not cancel a subscription.</p>
+            <p><strong>Refunds:</strong> Refunds for App Store purchases are decided by Apple under its policies; we cannot issue them. Refunds for Google Play purchases are handled under Google Play's refund policies; Google may refund some requests itself and directs others to us, and any refund we grant is at our discretion except where the law requires one. Unless the law requires otherwise, payments are non-refundable, including for partly used billing periods, unused features, or changes to what Premium includes.</p>
+            <p><strong>Devices and restoring:</strong> Premium belongs to the store account that bought it, not to a device. To use it on another device signed in to the same store account, install the app and use Restore purchases in Settings. A subscription bought through the App Store does not carry over to Google Play, or the other way around. Child and grown-up profiles are stored only on each device and do not move with the subscription.</p>
+            <p><strong>Changing plans:</strong> If the app offers a change from a monthly plan to an annual plan, the price and timing are shown before you confirm. On the App Store, Apple decides whether the change begins immediately or at the next renewal and applies any credit for unused time. On Google Play, the annual plan begins and is charged immediately under the replacement terms shown by Google Play, and unused time from the monthly plan may be added to the annual subscription. The store's confirmation screen controls if it differs from the app's summary.</p>
+            <p><strong>Confirming your subscription:</strong> The app checks your subscription with the App Store or Google Play and needs an internet connection from time to time to do so. If it cannot confirm the subscription for an extended period, Premium may be unavailable until it can. Purchases, billing, renewals, and confirmation rely on Apple's and Google's systems, which we do not control. We are not responsible for store outages, delays, billing errors, or charges made by a store, and billing disputes must be raised with the store that charged you.</p>
+            <p><strong>When Premium ends:</strong> If your subscription ends, is refunded, or cannot be confirmed, the app returns to the free version: premium stories and voices are locked, and child or grown-up profiles beyond the free limits are hidden. While the app remains installed on that device, hidden profiles are kept and become available again if Premium is restored.</p>
+            <p><strong>Changes to Premium:</strong> Premium gives you access to the then-current Premium collection and features; it does not provide permanent ownership of, or permanent access to, any particular story, voice, or feature. We may add, edit, rotate, replace, or remove individual items as the library evolves. We may also make broader changes to Premium. Where applicable law or an app store requires notice or a remedy for a material change, we will provide it. If we stop offering Premium or the app, we will stop new purchases and renewals where the stores allow; any refund for time already paid for is handled under the store's refund policies and applicable law.</p>
+            <p><strong>Store terms for purchases:</strong> Purchases through the App Store are also subject to Apple's Media Services Terms and Conditions and Apple's Licensed Application End User License Agreement (<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a>). Purchases through Google Play are also subject to the Google Play Terms of Service. Nothing in these terms limits any right you have under applicable consumer protection law, including any statutory right to cancel or withdraw, which you can exercise through the store you purchased from.</p>
+          </section>
+
+          <section id="parent-supervision-and-safety" aria-labelledby="h-parent-supervision-and-safety">
+            <h2 id="h-parent-supervision-and-safety">6. Parent supervision and safety</h2>
             <p>MyWunderTale stories are intended for listening and imagination, not as instructions to act out story events. A parent or guardian should supervise app use and decide whether a story, theme, character action, or activity mentioned in a story is appropriate for each child. Children should not attempt unsafe, risky, unlawful, or unsupervised actions because they heard them in a story.</p>
             <p>The sleep timer and autoplay features let stories continue after a parent leaves the room. These are convenience features, not supervision. You remain responsible for the device, the volume level, the use of headphones, and the child's surroundings.</p>
           </section>
 
-          <section id="device-safety" aria-labelledby="h-device-safety">
-            <h2 id="h-device-safety">6. Device, hearing, and sleep safety</h2>
+          <section id="device-hearing-and-sleep-safety" aria-labelledby="h-device-hearing-and-sleep-safety">
+            <h2 id="h-device-hearing-and-sleep-safety">7. Device, hearing, and sleep safety</h2>
             <ul>
-              <li><strong>Hearing safety:</strong> Keep the volume at a comfortable level, especially when a child uses headphones or earbuds. Prolonged listening at high volume can damage hearing.</li>
-              <li><strong>Device temperature and charging:</strong> Narration is generated on the device while a story plays. This is intensive processing that can warm the device and use battery. Do not cover a playing device with pillows, blankets, or bedding, and do not leave a device charging in a child's bed.</li>
-              <li><strong>Safe sleep environment:</strong> Keep devices, cables, and chargers out of cribs and bassinets and away from infants and toddlers. Follow the safe-sleep guidance of your pediatrician or local health authority.</li>
-              <li><strong>Distracted situations:</strong> Do not interact with the app while driving or doing anything that needs your full attention.</li>
-              <li><strong>Non-medical disclaimer:</strong> MyWunderTale is not a sleep aid, sleep training programme, or medical or therapeutic product, and it is not a baby monitor or an emergency or safety service.</li>
+              <li>Keep the volume at a comfortable level, especially when a child uses headphones or earbuds. Prolonged listening at high volume can damage hearing.</li>
+              <li>Narration is generated on the device while a story plays. This is intensive processing that can warm the device and use battery. Do not cover a playing device with pillows, blankets, or bedding, and do not leave a device charging in a child's bed.</li>
+              <li>Keep devices, cables, and chargers out of cribs and bassinets and away from infants and toddlers. Follow the safe-sleep guidance of your pediatrician or local health authority.</li>
+              <li>Do not interact with the app while driving or doing anything that needs your full attention.</li>
+              <li>MyWunderTale is not a sleep aid, sleep training programme, or medical or therapeutic product, and it is not a baby monitor or an emergency or safety service.</li>
             </ul>
           </section>
 
-          <section id="health" aria-labelledby="h-health">
-            <h2 id="h-health">7. Health considerations</h2>
+          <section id="health-considerations" aria-labelledby="h-health-considerations">
+            <h2 id="h-health-considerations">8. Health considerations</h2>
             <p>If your child has a medical, developmental, sensory, or mental health condition that could be affected by audio content, bedtime routines, screen use, or emotionally engaging stories (for example anxiety, sleep disorders, or sensory sensitivities), consult a qualified professional before using the app and use your own judgment about which stories are suitable.</p>
           </section>
 
-          <section id="license" aria-labelledby="h-license">
-            <h2 id="h-license">8. Ownership and limited license</h2>
-            <p>MyWunderTale, including the app design, website design, story templates, story text, artwork, cover images, branding, software, and other original content, is owned by Attain AI Labs LLC or its licensors and is protected by applicable intellectual property laws. Subject to these terms, Attain AI Labs LLC grants you a limited, personal, non-commercial, non-transferable, revocable license to use the app and website for private family listening and evaluation.</p>
-            <p>You may not copy, scrape, extract, reproduce, publish, distribute, sell, sublicense, modify, create derivative works from, or otherwise use MyWunderTale app content, website content, story text, artwork, audio, branding, or software except as expressly allowed by the app or with prior written approval from Attain AI Labs LLC.</p>
+          <section id="ownership-and-limited-license" aria-labelledby="h-ownership-and-limited-license">
+            <h2 id="h-ownership-and-limited-license">9. Ownership and limited license</h2>
+            <p>MyWunderTale, including the app design, story templates, story text, artwork, cover images, branding, software, and other original content, is owned by Attain AI Labs LLC or its licensors and is protected by applicable intellectual property laws. Subject to these terms, Attain AI Labs LLC grants you a limited, personal, non-commercial, non-transferable, revocable license to use the app for private family listening.</p>
+            <p>You may not copy, scrape, extract, reproduce, publish, distribute, sell, sublicense, modify, create derivative works from, or otherwise use MyWunderTale app content, story text, artwork, audio, branding, or software except as expressly allowed by the app or with prior written approval from Attain AI Labs LLC.</p>
           </section>
 
           <section id="appropriate-use" aria-labelledby="h-appropriate-use">
-            <h2 id="h-appropriate-use">9. Appropriate use</h2>
+            <h2 id="h-appropriate-use">10. Appropriate use</h2>
             <p>MyWunderTale is for personal family use only. Please do not:</p>
             <ul>
               <li>Redistribute the app, model files, or generated story audio without written permission from Attain AI Labs LLC.</li>
-              <li>Use the app or website for commercial purposes.</li>
-              <li>Attempt to reverse-engineer, decompile, disassemble, bypass technical protections, extract source code, extract app assets, misuse the narration model, or access app content in a way not intended by the app.</li>
+              <li>Use the app for commercial purposes.</li>
+              <li>Except where applicable law permits it, attempt to reverse-engineer, decompile, disassemble, bypass technical protections, extract source code, extract app assets, misuse the narration model, or access app content in a way not intended by the app.</li>
               <li>Enter names, terms, or pronunciations intended to make the narration produce offensive, harmful, or inappropriate content.</li>
             </ul>
           </section>
 
           <section id="website-terms" aria-labelledby="h-website-terms">
-            <h2 id="h-website-terms">10. Website terms of use</h2>
-            <p>When you visit or use our website (<a href="https://mywundertale.com/">mywundertale.com</a>), the following additional terms apply:</p>
+            <h2 id="h-website-terms">11. Using our website</h2>
+            <p>These additional terms apply when you visit our website, <a href="https://mywundertale.com/">mywundertale.com</a>.</p>
             <ul>
-              <li><strong>Informational use:</strong> The website is provided solely to furnish general product information, app download links, legal documentation, and family support resources.</li>
-              <li><strong>Website analytics:</strong> We use Google Analytics on our website to collect aggregate, non-personally identifiable traffic metrics to measure site performance and improve usability, as detailed in our <a href="privacy.html">Privacy Policy</a>. Google Analytics is not used for advertising, behavioral targeting, or cross-app tracking, and is not integrated into the MyWunderTale mobile application.</li>
-              <li><strong>No scraping or automated extraction:</strong> You agree not to use automated tools, bots, scrapers, crawlers, or extraction scripts to harvest website images, screenshots, branding assets, code, or documentation without our prior written consent.</li>
-              <li><strong>Third-party links:</strong> The website provides links to external platforms, including the Apple App Store and Google Play Store. Attain AI Labs LLC is not responsible for the availability, content, or practices of third-party platforms.</li>
-              <li><strong>Website availability:</strong> We strive to maintain continuous uptime, but the website is provided "as is" and may be modified, suspended, or interrupted at any time for maintenance, upgrades, or security updates.</li>
+              <li><strong>Information only:</strong> The website gives general information about MyWunderTale, links to download it, our legal documents, and ways to contact us. Features, story counts, and screenshots on the website describe the app at the time they were published and may change in app updates.</li>
+              <li><strong>Prices:</strong> Prices on the website are shown in US dollars for reference. Local prices, taxes, and free-trial eligibility are set by the App Store or Google Play, and the price shown in the store before you confirm a purchase is the one that applies.</li>
+              <li><strong>Story sample:</strong> The audio sample is an excerpt of a MyWunderTale story provided for personal listening. It is covered by the ownership terms above and may not be downloaded for reuse, redistributed, or used in other works.</li>
+              <li><strong>No scraping:</strong> Please do not use bots, scrapers, or other automated tools to copy images, screenshots, audio, branding, code, or text from the website without our written permission. Search engines and AI assistants may index the website as allowed by our robots.txt file.</li>
+              <li><strong>Analytics:</strong> The website uses Google Analytics only if you accept it, as described in our <a href="privacy.html#website">Privacy Policy</a>.</li>
+              <li><strong>Third-party links:</strong> Links to the App Store, Google Play, and other websites take you to services we don't control, and their own terms and privacy policies apply there.</li>
+              <li><strong>Availability:</strong> The website is provided "as is" and may change or be unavailable from time to time.</li>
             </ul>
           </section>
 
-          <section id="responsibilities" aria-labelledby="h-responsibilities">
-            <h2 id="h-responsibilities">11. Your responsibilities</h2>
+          <section id="your-responsibilities" aria-labelledby="h-your-responsibilities">
+            <h2 id="h-your-responsibilities">12. Your responsibilities</h2>
             <p>You are responsible for:</p>
             <ul>
               <li>The accuracy and appropriateness of child and grown-up profiles and pronunciations you enter in the app.</li>
@@ -457,94 +437,100 @@
             </ul>
           </section>
 
-          <section id="personalisation" aria-labelledby="h-personalisation">
-            <h2 id="h-personalisation">12. Story content and personalisation</h2>
-            <p>MyWunderTale creates personalised audio stories by inserting your child's name and pronouns, and optionally how a parent or caregiver is addressed, into fictional story templates. The stories are entertainment only. They are not biographical, educational, psychological, or factual accounts of your child or family.</p>
+          <section id="story-content-and-personalisation" aria-labelledby="h-story-content-and-personalisation">
+            <h2 id="h-story-content-and-personalisation">13. Story content and personalisation</h2>
+            <p>MyWunderTale creates personalised audio stories by inserting your child's name, the gender and pronouns you choose (he/him, she/her, or they/them), matching words such as boy or girl and brother or sister, and optionally how a parent or caregiver is addressed, into fictional story templates. The stories are entertainment only. They are not biographical, educational, psychological, or factual accounts of your child or family.</p>
             <p>Story characters share your child's name but are fictional. Story events, traits, actions, and portrayals are generated from templates and are not intended to represent your child's real personality, abilities, or experiences. Attain AI Labs LLC is not responsible for any dissatisfaction with how a character based on your child's name is depicted in a story.</p>
-            <p>Because stories use your child's name, a child may feel that story events happened to them or reflect on them personally. Some stories include mild suspense, mistakes, disappointment, fear, or sadness that is resolved within the story, as is common in children's literature. Age ranges shown in the app are general guidance only and are not a rating or certification by any board or authority. We recommend that a parent or guardian listens to a story first, or listens alongside a young child the first time a story is played. If a child is upset or frightened by a story, stop playback, talk with your child, and hide the story from the library. Attain AI Labs LLC is not responsible for a child's emotional reaction to story content.</p>
+            <p>Because stories use your child's name, a child may feel that story events happened to them or reflect on them personally. Some stories include mild suspense, mistakes, disappointment, fear, or sadness that is resolved within the story, as is common in children's literature. Age ranges shown in the app are general guidance only and are not a rating or certification by any board or authority. A parent or guardian should listen to stories together with their child, and should preview stories and hide any story they do not want their child to hear, using the hide option in the library. If a child is upset or frightened by a story, stop playback, talk with your child, and hide the story from the library. Attain AI Labs LLC is not responsible for a child's emotional reaction to story content.</p>
             <p>By entering a child's name into the app, you consent to that name being used to personalise story content in this way. If you are not comfortable with a particular story's portrayal, you can hide that story from the library.</p>
             <p>If you do not enter a child profile, some stories may use default placeholder names. These names are fictional template defaults. They are not inferred from your device, account, contacts, location, microphone, photos, online sources, or any other personal data source. Any match to a real person is coincidental.</p>
           </section>
 
-          <section id="facts-cultures" aria-labelledby="h-facts-cultures">
-            <h2 id="h-facts-cultures">13. Facts, cultures, and sensitive topics</h2>
+          <section id="facts-cultures-and-sensitive-topics" aria-labelledby="h-facts-cultures-and-sensitive-topics">
+            <h2 id="h-facts-cultures-and-sensitive-topics">14. Facts, cultures, and sensitive topics</h2>
             <p>Some stories may include references to real places, cultures, traditions, languages, nature, science, history, or everyday facts. We try to make story content respectful and age-appropriate, but story content is for entertainment and may contain simplifications, omissions, mistakes, pronunciation issues, or factual inaccuracies. Do not rely on MyWunderTale as an authoritative source for educational, cultural, historical, scientific, medical, legal, safety, or other factual guidance.</p>
             <p>We do not intend to offend, disrespect, misrepresent, or hurt the sentiments of any person, family, community, culture, religion, nationality, or group, either intentionally or unintentionally. If a listener finds any content inaccurate, uncomfortable, inappropriate, or offensive, the parent or guardian should stop using that story and may hide it from the library or share feedback with us.</p>
           </section>
 
-          <section id="reporting" aria-labelledby="h-reporting">
-            <h2 id="h-reporting">14. Reporting content</h2>
+          <section id="reporting-content" aria-labelledby="h-reporting-content">
+            <h2 id="h-reporting-content">15. Reporting content</h2>
             <p>If you believe a story contains content that is unsafe, harmful, or inappropriate for children, please tell us through the in-app feedback form or by email at <a href="mailto:info@attainAILabs.com">info@attainAILabs.com</a>, including the story title. We review reports and may edit or remove content, but we do not promise to change or remove any particular story.</p>
           </section>
 
           <section id="no-guarantees" aria-labelledby="h-no-guarantees">
-            <h2 id="h-no-guarantees">15. No guarantees</h2>
+            <h2 id="h-no-guarantees">16. No guarantees</h2>
             <p>MyWunderTale is provided for family entertainment. It is not a medical, therapeutic, educational, factual reference, or safety service. We make no guarantees about the accuracy, appropriateness, cultural interpretation, factual completeness, or educational value of generated stories. Story content is reviewed but it may occasionally be imperfect.</p>
           </section>
 
-          <section id="risk" aria-labelledby="h-risk">
-            <h2 id="h-risk">16. Assumption of risk</h2>
+          <section id="assumption-of-risk" aria-labelledby="h-assumption-of-risk">
+            <h2 id="h-assumption-of-risk">17. Assumption of risk</h2>
             <p>You understand that listening to stories, using audio devices, and bedtime routines involve ordinary risks that only a supervising adult can manage. You accept those risks and agree that Attain AI Labs LLC does not supervise your child, your device, or your home, and cannot prevent a child from imitating, misunderstanding, or reacting to story content.</p>
           </section>
 
-          <section id="technology" aria-labelledby="h-technology">
-            <h2 id="h-technology">17. Voice setup and third-party model technology</h2>
+          <section id="voice-setup" aria-labelledby="h-voice-setup">
+            <h2 id="h-voice-setup">18. Voice setup</h2>
             <p>Some features require preparing the narration model on first setup. The model is normally included with the app, but if the included voice files are unavailable or cannot be prepared, the app may fall back to an online download. Setup may fail due to network issues, insufficient device storage, or service availability. We are not responsible for failed or incomplete setup.</p>
+          </section>
+
+          <section id="third-party-model-technology" aria-labelledby="h-third-party-model-technology">
+            <h2 id="h-third-party-model-technology">19. Third-party model technology</h2>
             <p>MyWunderTale uses the Kokoro text-to-speech model for on-device narration. Kokoro is an open-source model licensed under the Apache License 2.0, a copy of which is available from the Licenses screen in Settings. MyWunderTale ships a modified variant of the Kokoro model package prepared by Attain AI Labs LLC. Kokoro's authors are not affiliated with, sponsoring, or endorsing MyWunderTale, and are not responsible for the app or its content.</p>
           </section>
 
           <section id="feedback" aria-labelledby="h-feedback">
-            <h2 id="h-feedback">18. Feedback</h2>
-            <p>MyWunderTale includes optional general and error feedback forms. The parental gate must be passed before a form can be opened, ensuring feedback is submitted by an adult. Error feedback may include optional, sanitized diagnostic information only when the adult leaves diagnostic sharing enabled and submits the form. An error message can always be dismissed without submitting information.</p>
-            <p>When you submit feedback, you grant Attain AI Labs LLC a perpetual, royalty-free right to use that feedback and any included diagnostics to investigate problems and improve the app. We will not compensate you for feedback. You may also contact us by email at <a href="mailto:info@attainAILabs.com">info@attainAILabs.com</a>. Please do not include your child's name or sensitive personal details in any feedback, in-app or by email.</p>
+            <h2 id="h-feedback">20. Feedback</h2>
+            <p>MyWunderTale includes optional general and error feedback forms. A parental gate designed to limit the forms to adults must be passed before a form can be opened; it is not an identity check or a method of verifiable parental consent. Error feedback may include optional, sanitized diagnostic information only when the person submitting the form leaves diagnostic sharing enabled and submits it. An error message can always be dismissed without submitting information. When you submit feedback, you grant Attain AI Labs LLC a perpetual, royalty-free right to use the ideas and suggestions in it to improve the app, without compensation to you. Any diagnostic information and other personal information in a submission is handled under our Privacy Policy, including its retention and deletion terms. You may also contact us by email at <a href="mailto:info@attainAILabs.com">info@attainAILabs.com</a>. Please do not include your child's name or sensitive personal details in any feedback, in-app or by email.</p>
           </section>
 
-          <section id="disclaimers" aria-labelledby="h-disclaimers">
-            <h2 id="h-disclaimers">19. Disclaimer of warranties</h2>
-            <p>To the fullest extent permitted by applicable law, MyWunderTale is provided <strong>"as is"</strong> and <strong>"as available"</strong> without warranties of any kind, whether express, implied, or statutory, including implied warranties of merchantability, fitness for a particular purpose, and non-infringement. We do not warrant that the app or website will be error-free, uninterrupted, or suitable for any particular child.</p>
+          <section id="disclaimer-of-warranties" aria-labelledby="h-disclaimer-of-warranties">
+            <h2 id="h-disclaimer-of-warranties">21. Disclaimer of warranties</h2>
+            <p>To the fullest extent permitted by applicable law, MyWunderTale is provided "as is" and "as available" without warranties of any kind, whether express, implied, or statutory, including implied warranties of merchantability, fitness for a particular purpose, and non-infringement. We do not warrant that the app will be error-free, uninterrupted, or suitable for any particular child.</p>
           </section>
 
-          <section id="liability" aria-labelledby="h-liability">
-            <h2 id="h-liability">20. Limitation of liability</h2>
-            <p>To the fullest extent permitted by applicable law, Attain AI Labs LLC and its members, officers, employees, contractors, and licensors are not responsible for any loss, damage, offense, dissatisfaction, misunderstanding, emotional distress, injury, unsafe action, or harm resulting from your use of the app or website, including data loss, device issues, story content, factual inaccuracies, cultural or personal interpretations, a child's reaction to a story, or a child attempting to imitate story events.</p>
-            <p>To the fullest extent permitted by applicable law, Attain AI Labs LLC will not be liable for any indirect, incidental, special, consequential, exemplary, or punitive damages, or for loss of data, profits, or goodwill, arising from or relating to the app or website, even if advised of the possibility of such damages. Our total liability for all claims relating to the app or website will not exceed the greater of the amount you paid for the app in the twelve months before the claim or fifty US dollars (USD 50).</p>
+          <section id="limitation-of-liability" aria-labelledby="h-limitation-of-liability">
+            <h2 id="h-limitation-of-liability">22. Limitation of liability</h2>
+            <p>To the fullest extent permitted by applicable law, Attain AI Labs LLC and its members, officers, employees, contractors, and licensors are not responsible for any loss, damage, offense, dissatisfaction, misunderstanding, emotional distress, injury, unsafe action, or harm resulting from your use of the app, including data loss, device issues, Premium being unavailable or unconfirmed, store billing or purchase problems, story content, factual inaccuracies, cultural or personal interpretations, a child's reaction to a story, or a child attempting to imitate story events.</p>
+            <p>To the fullest extent permitted by applicable law, Attain AI Labs LLC will not be liable for any indirect, incidental, special, consequential, exemplary, or punitive damages, or for loss of data, profits, or goodwill, arising from or relating to the app, even if advised of the possibility of such damages. Our total liability for all claims relating to the app, including Premium, will not exceed the greater of the amount you paid for the app and Premium in the twelve months before the claim or fifty US dollars (USD 50).</p>
+            <p>Nothing in these terms excludes or limits liability for fraud, gross negligence, or willful misconduct, or any other liability that cannot be excluded or limited under applicable law.</p>
             <p>Some jurisdictions do not allow the exclusion of certain warranties or the limitation of liability for personal injury, death, or negligence. In those jurisdictions, the exclusions and limits above apply only to the extent permitted by law, and nothing in these terms limits any right you have under mandatory consumer protection law.</p>
           </section>
 
           <section id="indemnification" aria-labelledby="h-indemnification">
-            <h2 id="h-indemnification">21. Indemnification</h2>
-            <p>You agree to indemnify, defend, and hold harmless Attain AI Labs LLC and its members, officers, employees, contractors, and licensors from any claims, losses, liabilities, and expenses (including reasonable legal fees) arising from your breach of these terms, your violation of any law or third-party right, or use of the app by a child under your supervision in a way these terms warn against.</p>
+            <h2 id="h-indemnification">23. Indemnification</h2>
+            <p>You agree to indemnify, defend, and hold harmless Attain AI Labs LLC and its members, officers, employees, contractors, and licensors from any claims, losses, liabilities, and expenses (including reasonable legal fees) arising from your breach of these terms or your violation of any law or third-party right, to the extent permitted by applicable law.</p>
           </section>
 
           <section id="termination" aria-labelledby="h-termination">
-            <h2 id="h-termination">22. Termination</h2>
-            <p>You may stop using the app at any time by uninstalling it. We may suspend or end your license at any time if you breach these terms or if we discontinue the app or website. Sections on ownership, feedback, disclaimers, limitation of liability, indemnification, and governing law survive termination.</p>
+            <h2 id="h-termination">24. Termination</h2>
+            <p>You may stop using the app at any time by uninstalling it. Uninstalling does not cancel a Premium subscription; cancel it in your App Store or Google Play account settings. We may suspend or end your license at any time if you breach these terms or if we discontinue the app. Sections on ownership, feedback, disclaimers, limitation of liability, indemnification, and governing law survive termination.</p>
           </section>
 
-          <section id="disputes" aria-labelledby="h-disputes">
-            <h2 id="h-disputes">23. Governing law and disputes</h2>
-            <p>These terms are governed by the laws of the State of Washington, USA, without regard to its conflict-of-law rules. Any dispute arising from these terms or the app will be brought exclusively in the state or federal courts located in King County, Washington, and you consent to the personal jurisdiction of those courts, except where applicable consumer protection law gives you the right to bring a claim where you live. Before filing a claim, you agree to contact us at <a href="mailto:info@attainAILabs.com">info@attainAILabs.com</a> and make a good-faith attempt to resolve the dispute informally for at least 30 days.</p>
+          <section id="governing-law-and-disputes" aria-labelledby="h-governing-law-and-disputes">
+            <h2 id="h-governing-law-and-disputes">25. Governing law and disputes</h2>
+            <p>These terms are governed by the laws of the State of Washington, USA, without regard to its conflict-of-law rules. Any dispute arising from these terms or the app will be brought exclusively in the state or federal courts located in King County, Washington, and you consent to the personal jurisdiction of those courts, except where applicable consumer protection law gives you the right to bring a claim where you live. Before filing a claim, you agree to contact us at <a href="mailto:info@attainAILabs.com">info@attainAILabs.com</a> and make a good-faith attempt to resolve the dispute informally for at least 30 days. To the extent permitted by applicable law, any claim arising from these terms or the app must be brought within one year after it arises, or it is permanently barred.</p>
           </section>
 
-          <section id="app-stores" aria-labelledby="h-app-stores">
-            <h2 id="h-app-stores">24. App store terms</h2>
+          <section id="app-store-terms" aria-labelledby="h-app-store-terms">
+            <h2 id="h-app-store-terms">26. App store terms</h2>
             <p>If you obtained the app through the Apple App Store, Google Play, or another app store, the store's terms also apply. Apple and Google are not parties to these terms and have no obligation to provide maintenance or support for the app. To the extent required by Apple's terms, Apple and its subsidiaries are third-party beneficiaries of these terms and may enforce them against you, and Apple has no responsibility for any warranty, product liability, intellectual property, or legal compliance claim relating to the app.</p>
           </section>
 
           <section id="general" aria-labelledby="h-general">
-            <h2 id="h-general">25. General provisions</h2>
-            <p>These terms are the entire agreement between you and Attain AI Labs LLC regarding MyWunderTale. If any part of these terms is found unenforceable, the rest remains in effect. Our failure to enforce a term is not a waiver of it. You may not assign these terms; we may assign them to a successor of the MyWunderTale business.</p>
-            <p>We may update these terms as the app and website evolve. We will update the date at the top of this document when we do, and the app will ask you to review and accept the updated terms before continuing. If you disagree with updated terms, stop using the app and uninstall it.</p>
+            <h2 id="h-general">27. General</h2>
+            <p>These terms are the entire agreement between you and Attain AI Labs LLC about the app. If any part of these terms is found unenforceable, the rest remains in effect. Our failure to enforce a term is not a waiver of it. You may not assign these terms; we may assign them to a successor of the MyWunderTale business.</p>
+          </section>
+
+          <section id="changes-to-these-terms" aria-labelledby="h-changes-to-these-terms">
+            <h2 id="h-changes-to-these-terms">28. Changes to these terms</h2>
+            <p>We may update these terms as the app evolves. We will update the date at the top of this document when we do, and the app will ask you to review and accept the updated terms before continuing. The review screen provides access to Help before acceptance. If you do not agree to updated terms, do not continue using the app. If you have Premium, remember that stopping use or uninstalling the app does not cancel the subscription; cancel it in your App Store or Google Play account settings to prevent future renewals.</p>
           </section>
 
           <section id="contact" aria-labelledby="h-contact">
-            <h2 id="h-contact">26. Contact</h2>
-            <p>For questions or notices regarding these terms, contact Attain AI Labs LLC:</p>
-            <p><strong>Attain AI Labs LLC</strong><br>
-            Bellevue, Washington, USA<br>
-            Email: <a href="mailto:info@attainAILabs.com">info@attainAILabs.com</a></p>
+            <h2 id="h-contact">29. Contact</h2>
+            <p>For questions about these terms, contact Attain AI Labs LLC at <a href="mailto:info@attainAILabs.com">info@attainAILabs.com</a> or by mail at 1815 154th Ave SE, Bellevue, WA 98007, USA.</p>
           </section>
 
+          <!-- legal:body:end -->
         </article>
       </div>
     </div>
@@ -553,262 +539,29 @@
   <footer class="site-footer">
     <div class="wrap">
       <a href="./" aria-label="MyWunderTale home">
-        <img src="assets/brand/logo-lockup-480.webp" alt="MyWunderTale" width="480" height="87" loading="lazy" decoding="async">
+        <img src="assets/brand/logo-lockup-480.webp" alt="MyWunderTale" width="480" height="94" loading="lazy" decoding="async">
       </a>
       <nav aria-label="Footer">
         <a href="./">Home</a>
-        <a href="./#how">How it works</a>
-        <a href="./#features">Features</a>
+        <a href="./#pricing">Pricing</a>
         <a href="./#faq">FAQ</a>
         <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html" style="color:var(--gold)">Terms of Service</a>
-        <a href="#cookie-settings" data-cookie-settings>Cookie Preferences</a>
-        <a href="mailto:info@attainAILabs.com">Contact</a>
+        <a href="terms.html" aria-current="page">Terms of Use</a>
+        <a href="#cookie-settings" data-cookie-settings>Cookie preferences</a>
+        <a href="mailto:info@attainailabs.com">Contact</a>
       </nav>
       <p class="legal">&copy; 2026 Attain AI Labs LLC, Bellevue, Washington, USA. App Store is a service mark of Apple Inc. Google Play is a trademark of Google LLC.</p>
     </div>
   </footer>
 
   <aside class="cookie-banner" id="cookie-banner" role="region" aria-label="Cookie consent" hidden>
-    <p>We use aggregate analytics cookies solely to understand website traffic and improve our site—never for ads or tracking kids. See our <a href="privacy.html#network-website">Privacy Policy</a>.</p>
+    <p>May we use analytics cookies to see how people use this site? They're never used for ads or to track kids. <span data-signal-note hidden>Your browser's privacy signal is on, so analytics stay off unless you accept. </span><a href="privacy.html#website">Details</a></p>
     <div class="cookie-actions">
       <button type="button" class="cookie-btn cookie-decline" id="cookie-decline">Decline</button>
       <button type="button" class="cookie-btn cookie-accept" id="cookie-accept">Accept</button>
     </div>
   </aside>
 
-  <script>
-    (function () {
-      'use strict';
-
-      function sendEvent(name, params) {
-        if (typeof window.gtag === 'function') {
-          window.gtag('event', name, params || {});
-        }
-      }
-
-      var cookieBanner = document.getElementById('cookie-banner');
-      var acceptBtn = document.getElementById('cookie-accept');
-      var declineBtn = document.getElementById('cookie-decline');
-
-      function clearGaCookies() {
-        var cookies = document.cookie ? document.cookie.split(';') : [];
-        var hostParts = window.location.hostname.split('.');
-        var rootDomain = hostParts.length >= 2 ? '.' + hostParts.slice(-2).join('.') : '';
-        cookies.forEach(function (c) {
-          var eq = c.indexOf('=');
-          var name = (eq > -1 ? c.slice(0, eq) : c).trim();
-          if (name === '_ga' || name.indexOf('_ga_') === 0 || name === '_gid' || name === '_gat') {
-            document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; SameSite=Lax';
-            if (rootDomain) {
-              document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=' + rootDomain + '; SameSite=Lax';
-            }
-          }
-        });
-      }
-
-      function applyConsentChoice(choice) {
-        try { localStorage.setItem('mwt_cookie_consent', choice); } catch (e) { }
-        if (typeof window.gtag === 'function') {
-          window.gtag('consent', 'update', {
-            analytics_storage: choice === 'granted' ? 'granted' : 'denied'
-          });
-        }
-        if (choice === 'denied') {
-          clearGaCookies();
-        } else {
-          sendEvent('cookie_consent_granted', { page_path: window.location.pathname });
-        }
-        if (cookieBanner) {
-          cookieBanner.setAttribute('hidden', '');
-        }
-      }
-
-      if (cookieBanner) {
-        var currentConsent = null;
-        try { currentConsent = localStorage.getItem('mwt_cookie_consent'); } catch (e) { }
-        if (currentConsent !== 'granted' && currentConsent !== 'denied') {
-          cookieBanner.removeAttribute('hidden');
-        }
-        if (acceptBtn) {
-          acceptBtn.addEventListener('click', function () { applyConsentChoice('granted'); });
-        }
-        if (declineBtn) {
-          declineBtn.addEventListener('click', function () { applyConsentChoice('denied'); });
-        }
-      }
-
-      var urlParams = new URLSearchParams(window.location.search);
-      var refHost = 'direct';
-      if (document.referrer) {
-        try {
-          var parsedRef = new URL(document.referrer);
-          refHost = parsedRef.hostname === window.location.hostname ? 'internal' : parsedRef.hostname.replace(/^www\./, '');
-        } catch (e) {
-          refHost = 'external';
-        }
-      }
-
-      var utmSource = urlParams.get('utm_source') || urlParams.get('ref') || '';
-      var utmMedium = urlParams.get('utm_medium') || '';
-      var utmCampaign = urlParams.get('utm_campaign') || '';
-
-      try {
-        if (!sessionStorage.getItem('mwt_source')) {
-          sessionStorage.setItem('mwt_source', utmSource || (refHost !== 'internal' ? refHost : 'direct'));
-          sessionStorage.setItem('mwt_medium', utmMedium || (refHost !== 'direct' && refHost !== 'internal' ? 'referral' : 'none'));
-          sessionStorage.setItem('mwt_campaign', utmCampaign || 'organic_web');
-          sessionStorage.setItem('mwt_landing', window.location.pathname);
-        }
-      } catch (e) { }
-
-      var sessionSource = (function () {
-        try { return sessionStorage.getItem('mwt_source') || utmSource || refHost; } catch (e) { return utmSource || refHost; }
-      })();
-
-      var engagedMs = 0;
-      var lastActiveTs = document.hidden ? null : Date.now();
-      var lastViewedSection = 'terms_intro';
-
-      function getEngagedSec() {
-        var now = Date.now();
-        if (lastActiveTs !== null) {
-          engagedMs += (now - lastActiveTs);
-          lastActiveTs = now;
-        }
-        return Math.round(engagedMs / 1000);
-      }
-
-      var maxScrollPct = 0;
-      var firedScroll = {};
-      var scrollTicking = false;
-
-      window.addEventListener('scroll', function () {
-        if (!scrollTicking) {
-          scrollTicking = true;
-          window.requestAnimationFrame(function () {
-            scrollTicking = false;
-            var docEl = document.documentElement;
-            var scrollTop = window.scrollY || docEl.scrollTop || 0;
-            var scrollable = Math.max(1, docEl.scrollHeight - window.innerHeight);
-            var pct = Math.min(100, Math.max(0, Math.round((scrollTop / scrollable) * 100)));
-            if (pct > maxScrollPct) maxScrollPct = pct;
-            [25, 50, 75, 100].forEach(function (m) {
-              if (pct >= m && !firedScroll[m]) {
-                firedScroll[m] = true;
-                sendEvent('scroll_milestone', {
-                  percent_scrolled: m,
-                  last_section: lastViewedSection,
-                  engaged_time_sec: getEngagedSec()
-                });
-              }
-            });
-          });
-        }
-      }, { passive: true });
-
-      var sections = document.querySelectorAll('.terms-body section[id]');
-      var viewedSections = {};
-      var secTimers = {};
-      if ('IntersectionObserver' in window && sections.length) {
-        var obs = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            var secId = 'terms_' + entry.target.id;
-            if (entry.isIntersecting && entry.intersectionRatio >= 0.35) {
-              if (!viewedSections[secId] && !secTimers[secId]) {
-                secTimers[secId] = setTimeout(function () {
-                  viewedSections[secId] = true;
-                  lastViewedSection = secId;
-                  sendEvent('section_view', {
-                    section_name: secId,
-                    engaged_time_sec: getEngagedSec()
-                  });
-                }, 1500);
-              } else if (viewedSections[secId]) {
-                lastViewedSection = secId;
-              }
-            } else if (secTimers[secId]) {
-              clearTimeout(secTimers[secId]);
-              delete secTimers[secId];
-            }
-          });
-        }, { threshold: [0.35] });
-        sections.forEach(function (el) { obs.observe(el); });
-      }
-
-      var exitDestination = 'tab_close_or_back';
-      var exitEventSent = false;
-
-      document.addEventListener('click', function (e) {
-        var link = e.target.closest ? e.target.closest('a') : null;
-        if (!link) return;
-        if (link.hasAttribute('data-cookie-settings')) {
-          e.preventDefault();
-          if (cookieBanner) {
-            cookieBanner.removeAttribute('hidden');
-            if (acceptBtn) acceptBtn.focus();
-          }
-          return;
-        }
-        var href = link.getAttribute('href') || '';
-        var navZone = link.closest('header') ? 'header' : (link.closest('footer') ? 'footer' : (link.closest('.toc') ? 'toc' : 'body'));
-        var linkText = (link.textContent || link.getAttribute('aria-label') || '').replace(/\s+/g, ' ').trim().slice(0, 60);
-
-        if (href.indexOf('mailto:') === 0) {
-          exitDestination = 'mailto_contact';
-          sendEvent('contact_click', { nav_location: navZone, engaged_time_sec: getEngagedSec(), transport_type: 'beacon' });
-        } else if (/^https?:\/\//i.test(href) && link.hostname !== window.location.hostname) {
-          exitDestination = 'external_' + link.hostname.replace(/^www\./, '');
-          sendEvent('outbound_exit', {
-            destination_url: href,
-            destination_host: link.hostname,
-            link_text: linkText,
-            nav_location: navZone,
-            engaged_time_sec: getEngagedSec(),
-            transport_type: 'beacon'
-          });
-        } else {
-          if (href.charAt(0) !== '#') {
-            exitDestination = href.indexOf('#download') !== -1 ? 'internal_home_download' : 'internal_' + href.replace(/[^a-z0-9_#-]/gi, '');
-          }
-          sendEvent('nav_click', {
-            link_target: href,
-            link_text: linkText,
-            nav_location: navZone,
-            engaged_time_sec: getEngagedSec(),
-            transport_type: 'beacon'
-          });
-        }
-      }, true);
-
-      function sendExitSummary() {
-        if (exitEventSent) return;
-        exitEventSent = true;
-        sendEvent('page_exit', {
-          engaged_time_sec: getEngagedSec(),
-          max_scroll_percent: maxScrollPct,
-          sections_viewed_count: Object.keys(viewedSections).length || 1,
-          last_section: lastViewedSection,
-          exit_destination: exitDestination,
-          traffic_source: sessionSource,
-          transport_type: 'beacon'
-        });
-      }
-
-      document.addEventListener('visibilitychange', function () {
-        if (document.hidden) {
-          getEngagedSec();
-          lastActiveTs = null;
-          sendExitSummary();
-        } else {
-          lastActiveTs = Date.now();
-          exitEventSent = false;
-          exitDestination = 'tab_close_or_back';
-        }
-      });
-
-      window.addEventListener('pagehide', sendExitSummary);
-    })();
-  </script>
+  <script src="assets/site.js?v=20261202a" defer></script>
 </body>
 </html>

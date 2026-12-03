@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /_legal/
 
 Sitemap: https://mywundertale.com/sitemap.xml
 

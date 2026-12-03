@@ -201,6 +201,7 @@
       var store = isAndroid ? 'google_play' : 'app_store';
       link.href = STORE_URLS[store];
       link.setAttribute('data-store', store);
+      link.setAttribute('target', '_blank');
       link.setAttribute('rel', 'noopener');
       tagStoreLink(link);
     } else if (panel && typeof panel.showModal === 'function') {
@@ -497,6 +498,32 @@
         }
       });
     }, { passive: true });
+
+    // Dots under the swipeable steps on phones: show which step is in view, and jump on tap.
+    var dots = document.querySelectorAll('.steps-dots button');
+    var stepItems = steps.querySelectorAll('.step');
+    if (dots.length && dots.length === stepItems.length) {
+      var markDot = function () {
+        var left = steps.getBoundingClientRect().left;
+        var active = 0, best = Infinity;
+        stepItems.forEach(function (step, i) {
+          var d = Math.abs(step.getBoundingClientRect().left - left);
+          if (d < best) { best = d; active = i; }
+        });
+        dots.forEach(function (dot, i) {
+          if (i === active) dot.setAttribute('aria-current', 'step');
+          else dot.removeAttribute('aria-current');
+        });
+      };
+      steps.addEventListener('scroll', markDot, { passive: true });
+      dots.forEach(function (dot, i) {
+        dot.addEventListener('click', function () {
+          var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          steps.scrollTo({ left: stepItems[i].offsetLeft - stepItems[0].offsetLeft, behavior: reduce ? 'auto' : 'smooth' });
+        });
+      });
+      markDot();
+    }
   }
 
   document.querySelectorAll('.faq details').forEach(function (details, i) {

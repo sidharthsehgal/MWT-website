@@ -1,7 +1,7 @@
 {
   "name": "MyWunderTale",
   "short_name": "MyWunderTale",
-  "description": "MyWunderTale : personalized audio stories where your kids are the main characters. Free. Works offline. No data collected.",
+  "description": "Personalized bedtime audio stories where your kids are the heroes. No ads, works offline, details stay on your device.",
   "start_url": "./",
   "display": "browser",
   "background_color": "#101726",
