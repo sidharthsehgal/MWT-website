@@ -49,4 +49,7 @@ No. Children's names and profile details stay on the device; the app has no ads,
 - Terms of Use: https://mywundertale.com/terms
 - Apple App Store: https://apps.apple.com/us/app/mywundertale/id6794829972
 - Google Play: https://play.google.com/store/apps/details?id=com.attainailabs.mywundertale
-- Publisher: Attain AI Labs LLC, Bellevue, Washington, USA (info@attainailabs.com)
+- Instagram: https://www.instagram.com/mywundertale/
+- Facebook: https://www.facebook.com/profile.php?id=61584676375123
+- YouTube: https://www.youtube.com/@MyWunderTale
+- Publisher: Attain AI Labs LLC, Bellevue, Washington, USA (info@attainAILabs.com)

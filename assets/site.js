@@ -274,6 +274,66 @@
     });
   }
 
+  // ---------- Mobile menu (hamburger) ----------
+  var menuBtn = document.querySelector('.menu-btn');
+  var menu = document.getElementById('site-menu');
+  var menuHeader = menuBtn && menuBtn.closest('.site-header');
+  if (menuBtn && menu && menuHeader) {
+    var setMenu = function (open, returnFocus) {
+      menuHeader.classList.toggle('menu-open', open);
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      if (!open && returnFocus) menuBtn.focus();
+    };
+    var menuIsOpen = function () { return menuHeader.classList.contains('menu-open'); };
+    menuBtn.addEventListener('click', function () { setMenu(!menuIsOpen()); });
+    menu.addEventListener('click', function (e) {
+      if (e.target.closest('a')) setMenu(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && menuIsOpen()) setMenu(false, true);
+    });
+    document.addEventListener('click', function (e) {
+      if (menuIsOpen() && !menuHeader.contains(e.target)) setMenu(false);
+    });
+    var wide = window.matchMedia('(min-width: 901px)');
+    var closeIfWide = function () { if (wide.matches) setMenu(false); };
+    if (wide.addEventListener) wide.addEventListener('change', closeIfWide);
+    else if (wide.addListener) wide.addListener(closeIfWide);
+  }
+
+  // ---------- Scroll reveal ----------
+  // Blocks below the first screen fade up as they scroll into view. Anything
+  // already on screen at load is left alone, so nothing flashes.
+  var revealSelector = '.section-head, .steps, .split, .promise, .shelf, .library-points, ' +
+    '.controls-media, .controls-copy, .tier, .fine-print, .faq, .cta-inner';
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    var revealDone = function (e) {
+      if (e.target !== e.currentTarget || e.propertyName !== 'opacity') return;
+      // Hand the element back its own transitions (hover effects and so on).
+      e.target.classList.remove('reveal', 'is-in');
+      e.target.style.removeProperty('--reveal-delay');
+      e.target.removeEventListener('transitionend', revealDone);
+    };
+    var revealer = new IntersectionObserver(function (entries) {
+      var n = 0;
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var el = entry.target;
+        el.style.setProperty('--reveal-delay', (Math.min(n++, 3) * 0.09) + 's');
+        el.addEventListener('transitionend', revealDone);
+        el.classList.add('is-in');
+        revealer.unobserve(el);
+      });
+    }, { rootMargin: '0px 0px -10% 0px' });
+    document.querySelectorAll(revealSelector).forEach(function (el) {
+      if (el.getBoundingClientRect().top < window.innerHeight) return;
+      el.classList.add('reveal');
+      revealer.observe(el);
+    });
+  }
+
   // ---------- 3. Story sample player ----------
   var player = document.querySelector('[data-sample]');
   if (player) {

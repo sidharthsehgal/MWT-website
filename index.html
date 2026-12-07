@@ -4,6 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script>document.documentElement.className += ' js';</script>
   <title>MyWunderTale: Personalized Bedtime Audio Stories for Kids</title>
   <meta name="description"
     content="Personalized bedtime audio stories starring your kids. Free on iPhone, iPad &amp; Android—no ads, no sign-up, works offline, and names stay on device.">
@@ -15,6 +16,7 @@
   <meta name="apple-itunes-app" content="app-id=6794829972">
 
   <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/brand/icon-192.png" sizes="192x192" type="image/png">
   <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="alternate" type="text/markdown" href="https://mywundertale.com/llms.txt" title="LLM context">
@@ -52,7 +54,7 @@
         "@id": "https://attainailabs.com/#org",
         "name": "Attain AI Labs LLC",
         "url": "https://attainailabs.com/",
-        "email": "info@attainailabs.com",
+        "email": "info@attainAILabs.com",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Bellevue",
@@ -61,12 +63,40 @@
         }
       },
       {
+        "@type": "Organization",
+        "@id": "https://mywundertale.com/#brand",
+        "name": "MyWunderTale",
+        "alternateName": ["My Wunder Tale", "My WunderTale", "My Wondertale", "My wonder tale", "Wundertale", "Wunder tale", "Wondertale", "Wonder tale"],
+        "url": "https://mywundertale.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://mywundertale.com/#logo",
+          "url": "https://mywundertale.com/assets/brand/icon-512.png",
+          "contentUrl": "https://mywundertale.com/assets/brand/icon-512.png",
+          "width": 512,
+          "height": 512,
+          "caption": "MyWunderTale"
+        },
+        "image": { "@id": "https://mywundertale.com/#logo" },
+        "description": "MyWunderTale makes a personalized audio story app for children, with original, human-written stories that star your kids.",
+        "email": "info@attainAILabs.com",
+        "parentOrganization": { "@id": "https://attainailabs.com/#org" },
+        "sameAs": [
+          "https://www.instagram.com/mywundertale/",
+          "https://www.facebook.com/profile.php?id=61584676375123",
+          "https://www.youtube.com/@MyWunderTale",
+          "https://apps.apple.com/us/app/mywundertale/id6794829972",
+          "https://play.google.com/store/apps/details?id=com.attainailabs.mywundertale"
+        ]
+      },
+      {
         "@type": "WebSite",
         "@id": "https://mywundertale.com/#website",
         "url": "https://mywundertale.com/",
         "name": "MyWunderTale",
+        "alternateName": ["My Wunder Tale", "My WunderTale", "My Wondertale", "My wonder tale", "Wundertale", "Wunder tale", "Wondertale", "Wonder tale"],
         "description": "Personalized bedtime audio stories where your kids are the heroes.",
-        "publisher": { "@id": "https://attainailabs.com/#org" },
+        "publisher": { "@id": "https://mywundertale.com/#brand" },
         "inLanguage": "en"
       },
       {
@@ -75,7 +105,7 @@
         "url": "https://mywundertale.com/",
         "name": "MyWunderTale: Personalized Bedtime Audio Stories for Kids",
         "inLanguage": "en",
-        "dateModified": "2026-12-02",
+        "dateModified": "2026-12-04",
         "isPartOf": { "@id": "https://mywundertale.com/#website" },
         "about": { "@id": "https://mywundertale.com/#app" },
         "primaryImageOfPage": "https://mywundertale.com/assets/share-preview.jpg"
@@ -84,7 +114,7 @@
         "@type": "MobileApplication",
         "@id": "https://mywundertale.com/#app",
         "name": "MyWunderTale",
-        "alternateName": ["MyWunderTale: Personalized Stories", "MyWunderTale Bedtime Stories"],
+        "alternateName": ["MyWunderTale: Personalized Stories", "MyWunderTale Bedtime Stories", "My Wunder Tale", "My WunderTale", "My Wondertale", "My wonder tale", "Wundertale", "Wunder tale", "Wondertale", "Wonder tale"],
         "description": "MyWunderTale is a personalized audio story app for children aged about 3 to 10. It reads original, human-written bedtime and adventure stories aloud with your children's names (and optionally a grown-up such as Mom or Dad) woven in. Narration is generated on the device, so stories play offline, with no ads, no account, and no family data leaving the device. The app is free to download; an optional Premium subscription adds every past Story of the Day, more narrators, and a second grown-up.",
         "operatingSystem": "iOS, iPadOS, Android",
         "applicationCategory": "EntertainmentApplication",
@@ -166,6 +196,7 @@
           "https://apps.apple.com/us/app/mywundertale/id6794829972",
           "https://play.google.com/store/apps/details?id=com.attainailabs.mywundertale"
         ],
+        "brand": { "@id": "https://mywundertale.com/#brand" },
         "author": { "@id": "https://attainailabs.com/#org" },
         "publisher": { "@id": "https://attainailabs.com/#org" }
       },
@@ -520,7 +551,10 @@
     .hero {
       position: relative;
       isolation: isolate;
+      /* clip, not hidden: hidden makes the hero a scroll box, and jumping to
+         #listen (inside it) would scroll the hero itself and cut off the headline. */
       overflow: hidden;
+      overflow: clip;
       padding: clamp(28px, 5vw, 64px) 0 clamp(56px, 7vw, 96px);
       background:
         radial-gradient(1100px 560px at 78% 18%, rgba(232, 199, 122, .14), transparent 60%),
@@ -597,8 +631,9 @@
       display: grid;
       gap: 12px;
       max-width: 34em;
-      color: var(--text-2);
+      color: var(--text);
       font-size: .95rem;
+      font-weight: 600;
       line-height: 1.5;
     }
 
@@ -622,29 +657,6 @@
 
     .hero .stores {
       margin-top: 32px;
-    }
-
-    .hero-meta {
-      margin-top: 26px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px 22px;
-      color: var(--text-2);
-      font-size: .93rem;
-      font-weight: 700;
-    }
-
-    .hero-meta li {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .hero-meta svg {
-      width: 18px;
-      height: 18px;
-      color: var(--teal);
-      flex: none;
     }
 
     .hero-visual {
@@ -686,7 +698,7 @@
       filter: saturate(.8);
     }
 
-    
+
 
     /* ---------- Sections ---------- */
     section {
@@ -1040,6 +1052,10 @@
       margin-top: 4px;
     }
 
+    .social { display: flex; gap: 10px; margin: 0; padding: 0; list-style: none; }
+    .site-footer .social a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 50%; color: var(--text-2); transition: color .2s, border-color .2s; }
+    .site-footer .social a:hover, .site-footer .social a:focus-visible { color: var(--gold); border-color: var(--gold); text-decoration: none; }
+    .social svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
     /* Cookie Consent Banner */
     .cookie-banner {
       position: fixed;
@@ -1145,7 +1161,7 @@
       }
 
       .hero-grid,
-    .split {
+      .split {
         grid-template-columns: minmax(0, 1fr);
       }
 
@@ -1163,8 +1179,7 @@
         text-align: left;
       }
 
-      .hero .stores,
-      .hero-meta {
+      .hero .stores {
         justify-content: center;
       }
 
@@ -1319,12 +1334,6 @@
         height: 44px;
       }
 
-      .hero-meta {
-        margin-top: 16px;
-        font-size: .84rem;
-        gap: 6px 14px;
-      }
-
       .phone {
         width: 240px;
         border-radius: 40px;
@@ -1395,8 +1404,8 @@
     @media print {
 
       .site-header,
-    .stars,
-    .cookie-banner {
+      .stars,
+      .cookie-banner {
         display: none;
       }
     }
@@ -1425,24 +1434,6 @@
       color: var(--gold);
       font-weight: 800;
       text-underline-offset: 4px;
-    }
-
-    .hero-listen {
-      margin-top: 18px;
-    }
-
-    .hero-listen a {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: var(--gold-light);
-      font-weight: 800;
-      text-underline-offset: 4px;
-    }
-
-    .hero-listen svg {
-      width: 20px;
-      height: 20px;
     }
 
     .sp-icon-pause,
@@ -1632,6 +1623,35 @@
 
     /* Jump links under the header (phones and small tablets) */
     .jump {
+      display: none;
+    }
+
+    /* Scroll reveal: site.js adds .reveal to blocks below the first screen and
+       .is-in when they scroll into view. Without JS, or with reduced motion,
+       nothing is hidden. */
+    @media (prefers-reduced-motion: no-preference) {
+      .js .reveal {
+        opacity: 0;
+        transform: translateY(28px);
+        transition: opacity .7s cubic-bezier(.2, .65, .3, 1), transform .7s cubic-bezier(.2, .65, .3, 1);
+        transition-delay: var(--reveal-delay, 0s);
+      }
+
+      .js .reveal.is-in {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    @media print {
+      .js .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+
+    /* Hamburger menu button (phones and small tablets, JS only) */
+    .menu-btn {
       display: none;
     }
 
@@ -2029,6 +2049,111 @@
         color: var(--gold);
       }
 
+      /* With JS, the jump links become a hamburger dropdown instead of a row.
+         Without JS the row above stays as the fallback. */
+      html.js {
+        scroll-padding-top: 76px;
+      }
+
+      .js .nav {
+        gap: 6px;
+      }
+
+      .nav .btn {
+        white-space: nowrap;
+      }
+
+      @media (max-width: 360px) {
+        .site-header .wrap {
+          gap: 10px;
+        }
+
+        .brand img {
+          width: 128px;
+        }
+
+        .nav .btn {
+          padding: 0 12px;
+        }
+      }
+
+      .js .menu-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex: none;
+        width: 44px;
+        height: 44px;
+        margin-right: -8px;
+        padding: 0;
+        border: 0;
+        border-radius: 10px;
+        background: transparent;
+        color: var(--text);
+        cursor: pointer;
+      }
+
+      .js .menu-btn:focus-visible {
+        outline: 2px solid var(--gold);
+        outline-offset: 2px;
+      }
+
+      .menu-btn svg {
+        width: 24px;
+        height: 24px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+      }
+
+      .menu-btn .menu-close-icon,
+      .menu-btn[aria-expanded="true"] .menu-open-icon {
+        display: none;
+      }
+
+      .menu-btn[aria-expanded="true"] .menu-close-icon {
+        display: block;
+      }
+
+      .js .jump {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        gap: 0;
+        padding: 6px var(--gutter) 14px;
+        background: var(--bg);
+        border-bottom: 1px solid var(--line);
+        box-shadow: 0 28px 40px -24px rgba(0, 0, 0, .7);
+        overflow: visible;
+      }
+
+      .js .jump::before,
+      .js .jump::after {
+        content: none;
+      }
+
+      .js .site-header.menu-open .jump {
+        display: flex;
+      }
+
+      .js .jump a,
+      .js .jump .jump-wide {
+        display: flex;
+        min-height: 50px;
+        padding: 0 4px;
+        font-size: 1rem;
+        font-weight: 700;
+        border-bottom: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+      }
+
+      .js .jump a:last-child {
+        border-bottom: 0;
+      }
+
       /* Heading and text before the picture */
       .split .split-copy {
         order: -1;
@@ -2042,10 +2167,6 @@
     @media (max-width: 600px) {
       .site-header .wrap {
         height: 56px;
-      }
-
-      .hero-meta {
-        font-size: .84rem;
       }
 
       .phone-back {
@@ -2304,12 +2425,6 @@
     .hero .player-col {
       grid-area: auto;
       position: relative;
-    }
-
-    @media (min-width: 901px) {
-      .hero-listen {
-        display: none;
-      }
     }
 
     /* Bedtime controls: the player beside the list */
@@ -3253,9 +3368,17 @@
         <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
         <a class="btn" href="#download" data-get-app data-placement="header">Get the app</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+          <svg class="menu-open-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg class="menu-close-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
       </nav>
     </div>
-    <nav class="jump" aria-label="Sections">
+    <nav class="jump" id="site-menu" aria-label="Sections">
       <a class="jump-wide" href="#listen">Listen</a>
       <a href="#how">How it works</a>
       <a href="#features">Features</a>
@@ -3271,41 +3394,21 @@
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <h1 id="hero-title">Bedtime stories where <em>your kids</em> are the heroes.</h1>
-          <p class="lead">Personalized audio stories that weave your children's names into every adventure.</p>
-          <ul class="hero-trust" aria-label="Why parents trust MyWunderTale">
-            <li><svg aria-hidden="true">
-                <use href="#i-shield" />
-              </svg><span><strong>Safe.</strong> Original, kid-friendly stories, carefully curated.</span></li>
-            <li><svg aria-hidden="true">
-                <use href="#i-lock" />
-              </svg><span><strong>Private.</strong> Names stay on your device. No account, no tracking in the
-                app.</span></li>
+          <p class="lead">Curated stories, personalized and narrated right on your device.</p>
+          <ul class="hero-trust" aria-label="Why parents choose MyWunderTale">
+            <li><svg aria-hidden="true"><use href="#i-check" /></svg><span>No ads, no sign-up, works offline.</span></li>
+            <li><svg aria-hidden="true"><use href="#i-lock" /></svg><span>Kids' details never leave your device.</span></li>
           </ul>
 
           <div class="stores" id="download">
-            <a class="store" href="https://apps.apple.com/us/app/mywundertale/id6794829972" target="_blank" rel="noopener"
-              data-store="app_store" data-placement="hero"><img src="assets/badges/app-store.svg" alt="Download on the App Store" width="120" height="40"></a>
+            <a class="store" href="https://apps.apple.com/us/app/mywundertale/id6794829972" target="_blank"
+              rel="noopener" data-store="app_store" data-placement="hero"><img src="assets/badges/app-store.svg"
+                alt="Download on the App Store" width="120" height="40"></a>
             <a class="store" href="https://play.google.com/store/apps/details?id=com.attainailabs.mywundertale"
-              target="_blank" rel="noopener" data-store="google_play" data-placement="hero"><img src="assets/badges/google-play.png" alt="Get it on Google Play" width="564" height="168"></a>
+              target="_blank" rel="noopener" data-store="google_play" data-placement="hero"><img
+                src="assets/badges/google-play.png" alt="Get it on Google Play" width="564" height="168"></a>
           </div>
 
-          <ul class="hero-meta" aria-label="Highlights">
-            <li><svg aria-hidden="true">
-                <use href="#i-check" />
-              </svg>Free to download</li>
-            <li><svg aria-hidden="true">
-                <use href="#i-check" />
-              </svg>No ads</li>
-            <li><svg aria-hidden="true">
-                <use href="#i-check" />
-              </svg>Works offline</li>
-            <li><svg aria-hidden="true">
-                <use href="#i-check" />
-              </svg>New story every day</li>
-          </ul>
-          <p class="hero-listen"><a class="tap" href="#listen" data-play-sample><svg aria-hidden="true">
-                <use href="#i-headphones" />
-              </svg>Hear a sample</a></p>
         </div>
 
         <div class="hero-visual" id="listen">
@@ -3433,10 +3536,12 @@
                 <p class="sp-end-q">Why does the pin stick, but not the spoon?</p>
                 <p class="sp-end-a">Hear Maya and Leo find out in the app, with your kids' names. It's a free story.</p>
                 <div class="stores stores-sm">
-                  <a class="store" href="https://apps.apple.com/us/app/mywundertale/id6794829972" target="_blank" rel="noopener"
-                    data-store="app_store" data-placement="sample_end"><img src="assets/badges/app-store.svg" alt="Download on the App Store" width="120" height="40"></a>
+                  <a class="store" href="https://apps.apple.com/us/app/mywundertale/id6794829972" target="_blank"
+                    rel="noopener" data-store="app_store" data-placement="sample_end"><img
+                      src="assets/badges/app-store.svg" alt="Download on the App Store" width="120" height="40"></a>
                   <a class="store" href="https://play.google.com/store/apps/details?id=com.attainailabs.mywundertale"
-                    target="_blank" rel="noopener" data-store="google_play" data-placement="sample_end"><img src="assets/badges/google-play.png" alt="Get it on Google Play" width="564" height="168"></a>
+                    target="_blank" rel="noopener" data-store="google_play" data-placement="sample_end"><img
+                      src="assets/badges/google-play.png" alt="Get it on Google Play" width="564" height="168"></a>
                 </div>
                 <button type="button" class="sp-replay">Play again</button>
               </div>
@@ -3979,7 +4084,8 @@
             <summary>How much does MyWunderTale cost?</summary>
             <div class="a">
               <p>MyWunderTale is free to download and free to keep using, with no ads. The free version includes
-                personalized stories for up to two children, a collection of free stories, two narrator voice options, one
+                personalized stories for up to two children, a collection of free stories, two narrator voice options,
+                one
                 grown-up in stories, offline play and bedtime player controls. Premium is optional and costs $3.99 a
                 month
                 or $39.99 a year in the US (local prices vary), with a 7-day free trial for eligible new subscribers.
@@ -4072,10 +4178,12 @@
           <h2 id="cta-title">Tonight's story is waiting for them.</h2>
           <p>It's free to download. Add your kids, press play, and watch their faces when they hear their names.</p>
           <div class="stores">
-            <a class="store" href="https://apps.apple.com/us/app/mywundertale/id6794829972" target="_blank" rel="noopener"
-              data-store="app_store" data-placement="final_cta"><img src="assets/badges/app-store.svg" alt="Download on the App Store" width="120" height="40"></a>
+            <a class="store" href="https://apps.apple.com/us/app/mywundertale/id6794829972" target="_blank"
+              rel="noopener" data-store="app_store" data-placement="final_cta"><img src="assets/badges/app-store.svg"
+                alt="Download on the App Store" width="120" height="40"></a>
             <a class="store" href="https://play.google.com/store/apps/details?id=com.attainailabs.mywundertale"
-              target="_blank" rel="noopener" data-store="google_play" data-placement="final_cta"><img src="assets/badges/google-play.png" alt="Get it on Google Play" width="564" height="168"></a>
+              target="_blank" rel="noopener" data-store="google_play" data-placement="final_cta"><img
+                src="assets/badges/google-play.png" alt="Get it on Google Play" width="564" height="168"></a>
           </div>
         </div>
       </div>
@@ -4095,8 +4203,13 @@
         <a href="privacy.html">Privacy Policy</a>
         <a href="terms.html">Terms of Use</a>
         <a href="#cookie-settings" data-cookie-settings>Cookie preferences</a>
-        <a href="mailto:info@attainailabs.com">Contact</a>
+        <a href="mailto:info@attainAILabs.com">Contact</a>
       </nav>
+      <ul class="social" aria-label="Follow MyWunderTale">
+        <li><a href="https://www.instagram.com/mywundertale/" target="_blank" rel="noopener me" aria-label="MyWunderTale on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><path d="M17.5 6.5h.01" /></svg></a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61584676375123" target="_blank" rel="noopener me" aria-label="MyWunderTale on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></svg></a></li>
+        <li><a href="https://www.youtube.com/@MyWunderTale" target="_blank" rel="noopener me" aria-label="MyWunderTale on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17a24.1 24.1 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.6 49.6 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.1 24.1 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.6 49.6 0 0 1-16.2 0A2 2 0 0 1 2.5 17" /><path d="m10 15 5-3-5-3z" /></svg></a></li>
+      </ul>
       <p class="legal">&copy; 2026 Attain AI Labs LLC, Bellevue, Washington, USA. App Store is a
         service mark of Apple Inc. Google Play is a trademark of Google LLC.</p>
     </div>
@@ -4126,9 +4239,11 @@
       </figure>
       <div class="stores stores-sm">
         <a class="store" href="https://apps.apple.com/us/app/mywundertale/id6794829972" target="_blank" rel="noopener"
-          data-store="app_store" data-placement="get_panel"><img src="assets/badges/app-store.svg" alt="Download on the App Store" width="120" height="40"></a>
+          data-store="app_store" data-placement="get_panel"><img src="assets/badges/app-store.svg"
+            alt="Download on the App Store" width="120" height="40"></a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.attainailabs.mywundertale"
-          target="_blank" rel="noopener" data-store="google_play" data-placement="get_panel"><img src="assets/badges/google-play.png" alt="Get it on Google Play" width="564" height="168"></a>
+          target="_blank" rel="noopener" data-store="google_play" data-placement="get_panel"><img
+            src="assets/badges/google-play.png" alt="Get it on Google Play" width="564" height="168"></a>
       </div>
     </div>
   </dialog>
@@ -4136,7 +4251,8 @@
   <aside class="cookie-banner" id="cookie-banner" role="region" aria-label="Cookie consent" hidden>
     <p>May we use analytics cookies to see how people use this site? They're never used for ads or to track kids. <span
         data-signal-note hidden>Your browser's privacy
-        signal is on, so analytics stay off unless you accept. </span><a href="privacy.html#website" target="_blank" rel="noopener">Details</a>
+        signal is on, so analytics stay off unless you accept. </span><a href="privacy.html#website" target="_blank"
+        rel="noopener">Details</a>
     </p>
     <div class="cookie-actions">
       <button type="button" class="cookie-btn cookie-decline" id="cookie-decline">Decline</button>
@@ -4144,7 +4260,7 @@
     </div>
   </aside>
 
-  <script src="assets/site.js?v=20261202a" defer></script>
+  <script src="assets/site.js?v=20261207a" defer></script>
 </body>
 
 </html>

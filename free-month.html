@@ -14,6 +14,7 @@
   <meta name="color-scheme" content="dark">
   <meta name="apple-itunes-app" content="app-id=6794829972">
   <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/brand/icon-192.png" sizes="192x192" type="image/png">
   <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/fraunces-bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/nunito-sans-extrabold.woff2" as="font" type="font/woff2" crossorigin>
@@ -570,6 +571,10 @@
         transition: none;
       }
     }
+    .social { display: flex; justify-content: center; gap: 10px; margin: 14px 0 0; padding: 0; list-style: none; }
+    .site-footer .social a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 50%; color: var(--text-2); transition: color .2s, border-color .2s; }
+    .site-footer .social a:hover, .site-footer .social a:focus-visible { color: var(--gold); border-color: var(--gold); text-decoration: none; }
+    .social svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
   </style>
 </head>
 
@@ -691,8 +696,13 @@
         <a href="privacy.html">Privacy Policy</a>
         <a href="terms.html">Terms of Use</a>
         <a href="#cookie-settings" data-cookie-settings>Cookie preferences</a>
-        <a href="mailto:info@attainailabs.com">Contact</a>
+        <a href="mailto:info@attainAILabs.com">Contact</a>
       </nav>
+      <ul class="social" aria-label="Follow MyWunderTale">
+        <li><a href="https://www.instagram.com/mywundertale/" target="_blank" rel="noopener me" aria-label="MyWunderTale on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><path d="M17.5 6.5h.01" /></svg></a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61584676375123" target="_blank" rel="noopener me" aria-label="MyWunderTale on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></svg></a></li>
+        <li><a href="https://www.youtube.com/@MyWunderTale" target="_blank" rel="noopener me" aria-label="MyWunderTale on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17a24.1 24.1 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.6 49.6 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.1 24.1 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.6 49.6 0 0 1-16.2 0A2 2 0 0 1 2.5 17" /><path d="m10 15 5-3-5-3z" /></svg></a></li>
+      </ul>
       <p>&copy; 2026 Attain AI Labs LLC. App Store is a service mark of Apple Inc. Google Play is a trademark of
         Google LLC.</p>
     </div>
@@ -715,7 +725,7 @@
       if (!isNaN(ends) && Date.now() > ends.getTime()) document.documentElement.classList.add('offer-ended');
     })();
   </script>
-  <script src="assets/site.js?v=20261202a" defer></script>
+  <script src="assets/site.js?v=20261207a" defer></script>
 </body>
 
 </html>

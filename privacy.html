@@ -12,6 +12,7 @@
   <meta name="author" content="Attain AI Labs LLC">
 
   <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/brand/icon-192.png" sizes="192x192" type="image/png">
   <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="alternate" type="text/markdown" href="https://mywundertale.com/llms.txt" title="LLM context">
@@ -38,7 +39,7 @@
         "@id": "https://attainailabs.com/#org",
         "name": "Attain AI Labs LLC",
         "url": "https://attainailabs.com/",
-        "email": "info@attainailabs.com",
+        "email": "info@attainAILabs.com",
         "address": { "@type": "PostalAddress", "addressLocality": "Bellevue", "addressRegion": "WA", "addressCountry": "US" }
       },
       {
@@ -217,6 +218,10 @@
     .site-footer a:hover { color: var(--gold); text-decoration: underline; }
     .site-footer .legal { width: 100%; margin-top: 4px; }
 
+    .social { display: flex; gap: 10px; margin: 0; padding: 0; list-style: none; }
+    .site-footer .social a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 50%; color: var(--text-2); transition: color .2s, border-color .2s; }
+    .site-footer .social a:hover, .site-footer .social a:focus-visible { color: var(--gold); border-color: var(--gold); text-decoration: none; }
+    .social svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
     /* Cookie Consent Banner */
     .cookie-banner {
       position: fixed; bottom: 16px; left: 16px; right: 16px; z-index: 90;
@@ -372,7 +377,7 @@
               <li><strong>Promo codes:</strong> Promo codes are optional. On iOS, a code is entered in Apple's own redemption screen and redeemed by Apple under its terms; the app does not send the code to us, and Apple reports to us how many times each of our codes was redeemed. On Android, when a user enters a promo code on the Premium screen, the app sends the code to our promo-code service to check whether it can be used; we do not keep a record of codes that are only checked. If a subscription is then bought with the code, the app sends the code, the promotional offer and plan it was used for, and the device platform, and the service records the time it is received, so that we can count how often each code is used. No name, account, device identifier, or child information is sent. The promo-code service is a Google Apps Script web service and Google Sheet held in the same way as the feedback described above. If we gave a code to you individually, for example a single-use code, we may be able to tell that the code we gave you was used.</li>
               <li><strong>Sharing the app link:</strong> If you use the share option in Settings, MyWunderTale opens your device's native share sheet with a public MyWunderTale webpage link and a short message. The app does not include child names, profiles, play history, preferences, story content, or any personal information in that shared message. The app you choose to share through may process the message according to that app's own terms and privacy policy.</li>
               <li><strong>App store rating requests:</strong> Occasionally, the app may ask the App Store or Google Play to show its standard rating prompt. The store decides whether the prompt appears, and any rating or review you leave is handled by Apple or Google under their own terms and privacy policies. The conditions the app uses to decide when to ask are stored only on your device. The app sends nothing to the store with the request and does not send play history, story content, or profile information to us or to the store.</li>
-              <li><strong>Links that leave the app:</strong> Some options open outside MyWunderTale. The Terms and Privacy Policy links on the Premium screen open our website in your browser, Manage subscription opens the App Store or Google Play, and the email option in Help opens your email app. Those apps and websites handle the request under their own terms and privacy policies. The app does not add child names, profiles, or other personal information to these links.</li>
+              <li><strong>Links that leave the app:</strong> Some options open outside MyWunderTale. The Terms and Privacy Policy links on the Premium screen open our website in your browser, Manage subscription opens the App Store or Google Play, the email option in Help opens your email app, and the Follow MyWunderTale links at the bottom of Settings open our website, Instagram, Facebook, or YouTube page in your browser or in that company's app. Those apps and websites handle the request under their own terms and privacy policies. The app does not add child names, profiles, or other personal information to these links.</li>
             </ul>
             <p>Technical error records may be kept temporarily on the device to support app recovery and troubleshooting. They are not automatically uploaded. Only the sanitized information shown in the error feedback form is transmitted when an adult actively submits it with diagnostic sharing enabled.</p>
           </section>
@@ -485,8 +490,13 @@
         <a href="privacy.html" aria-current="page">Privacy Policy</a>
         <a href="terms.html">Terms of Use</a>
         <a href="#cookie-settings" data-cookie-settings>Cookie preferences</a>
-        <a href="mailto:info@attainailabs.com">Contact</a>
+        <a href="mailto:info@attainAILabs.com">Contact</a>
       </nav>
+      <ul class="social" aria-label="Follow MyWunderTale">
+        <li><a href="https://www.instagram.com/mywundertale/" target="_blank" rel="noopener me" aria-label="MyWunderTale on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><path d="M17.5 6.5h.01" /></svg></a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61584676375123" target="_blank" rel="noopener me" aria-label="MyWunderTale on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></svg></a></li>
+        <li><a href="https://www.youtube.com/@MyWunderTale" target="_blank" rel="noopener me" aria-label="MyWunderTale on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17a24.1 24.1 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.6 49.6 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.1 24.1 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.6 49.6 0 0 1-16.2 0A2 2 0 0 1 2.5 17" /><path d="m10 15 5-3-5-3z" /></svg></a></li>
+      </ul>
       <p class="legal">&copy; 2026 Attain AI Labs LLC, Bellevue, Washington, USA. App Store is a service mark of Apple Inc. Google Play is a trademark of Google LLC.</p>
     </div>
   </footer>
@@ -499,6 +509,6 @@
     </div>
   </aside>
 
-  <script src="assets/site.js?v=20261202a" defer></script>
+  <script src="assets/site.js?v=20261207a" defer></script>
 </body>
 </html>
