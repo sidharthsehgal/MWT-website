@@ -47,6 +47,7 @@ No. Children's names and profile details stay on the device; the app has no ads,
 - Pricing: https://mywundertale.com/#pricing
 - Privacy Policy: https://mywundertale.com/privacy
 - Terms of Use: https://mywundertale.com/terms
+- Press kit (fact sheet, founder bio, logos, screenshots; media contact press@mywundertale.com): https://mywundertale.com/press
 - Apple App Store: https://apps.apple.com/us/app/mywundertale/id6794829972
 - Google Play: https://play.google.com/store/apps/details?id=com.attainailabs.mywundertale
 - Instagram: https://www.instagram.com/mywundertale/
