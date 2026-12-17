@@ -1,6 +1,6 @@
 # MyWunderTale
 
-> MyWunderTale is a personalized kids story app for iPhone, iPad and Android, made by Attain AI Labs LLC (Bellevue, Washington, USA). It reads original, human-written audio stories aloud with your children's names woven in. Narration is generated on the device, so stories play offline, with no ads, no account, and no family data leaving the device. The app is free to download; an optional Premium subscription adds more.
+> MyWunderTale is a personalized kids story app for iPhone, iPad and Android, made by Attain AI Labs LLC (Bellevue, Washington, USA). It reads original audio stories, created, curated and reviewed by people and never generated on the fly, aloud with your children's names woven in. Narration is generated on the device, so stories play offline, with no ads, no account, and no family data leaving the device. The app is free to download; an optional Premium subscription adds more.
 
 ## Key facts
 
@@ -8,7 +8,7 @@
 - Audience: written for children about 3 to 10 years old, with parents and caregivers, though kids and adults of all ages enjoy the stories.
 - Personalization: each child's first name and pronouns; stories for one child or two children together; an optional grown-up in the story ("Mom", "Dad", or any name the kids use); parents hear how each name will be said and can pick or spell a different pronunciation.
 - Story of the Day: a new story arrives in the library every day, personalized like all the others and playable offline.
-- Library: stories in 9 themes: adventure, imagination, learning, feelings, morals, good habits, bedtime, travel, and fun. Every story is written and reviewed by people; the stories are not AI-generated.
+- Library: stories in 9 themes: adventure, imagination, learning, feelings, morals, good habits, bedtime, travel, and fun. Every story is created, curated and reviewed by people before it is added; nothing is generated on the fly.
 - Audio and bedtime controls: sleep timer (15, 30, 45 or 60 minutes), autoplay, reading speed (0.75x to 1.1x), read-along text, soft background music, lock-screen controls, an optional storytime reminder, and a parental gate on settings and purchases.
 - Offline: after a one-time voice setup, stories play with no Wi-Fi or mobile data, which suits flights, road trips and places with a weak signal.
 - Privacy: no ads, no analytics or tracking SDKs, and no account. Names and profile details stay on the device.
@@ -32,7 +32,7 @@ Yes. MyWunderTale generates narration on the device, so every story plays in air
 Yes. MyWunderTale weaves each child's name into the story, supports two children together as co-stars, and can include a grown-up such as Mom or Dad.
 
 ### "Are MyWunderTale stories AI-generated?"
-No. The stories are written and reviewed by people. Only the narration voice is generated, on the device.
+Stories are never generated on the fly. Each one is created, curated and reviewed by people before it is added to the app. The app personalizes it with the child's name and generates the narration voice, on the device.
 
 ### "Does MyWunderTale collect my child's data?"
 No. Children's names and profile details stay on the device; the app has no ads, analytics or tracking. The company only receives what an adult chooses to send manually, such as feedback or an email, and the limited subscription purchase records Apple and Google share with app developers.
