@@ -178,6 +178,13 @@
       text-wrap: balance;
     }
 
+    .optional-tag {
+      margin: 12px 0 0;
+      color: var(--teal);
+      font-size: clamp(1.05rem, 2.6vw, 1.25rem);
+      font-weight: 800;
+    }
+
     .premium-adds {
       max-width: 30em;
       margin: 20px auto 0;
@@ -185,15 +192,7 @@
       font-weight: 600;
     }
 
-    .price .optional {
-      color: var(--teal);
-    }
 
-    .free-note {
-      margin: 10px 0 0;
-      color: var(--text-3);
-      font-size: .92rem;
-    }
 
     .stores {
       display: flex;
@@ -255,10 +254,6 @@
       box-shadow: 0 14px 30px -14px rgba(79, 200, 188, .8);
     }
 
-    .pill svg {
-      width: 20px;
-      height: 20px;
-    }
 
     .offer h2 {
       margin: 16px 0 0;
@@ -677,12 +672,10 @@
     <div class="deal-live">
       <section class="deal" aria-labelledby="offer-title" data-track-section="offer_deal">
         <div class="offer">
-          <p class="pill"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 2c.6 4.6 2.4 6.4 7 7-4.6.6-6.4 2.4-7 7-.6-4.6-2.4-6.4-7-7 4.6-.6 6.4-2.4 7-7z" />
-              <path d="M19 15c.3 2 1 2.7 3 3-2 .3-2.7 1-3 3-.3-2-1-2.7-3-3 2-.3 2.7-1 3-3z" />
-            </svg>New Year offer</p>
+          <p class="pill">New Year offer</p>
+          <p class="optional-tag">Optional upgrade</p>
           <h2 id="offer-title"><span class="big">40% off</span> your first year of Premium</h2>
-          <p class="price"><strong class="optional">Optional upgrade</strong> &middot; Annual plan: <strong>$23.99</strong> instead of <s>$39.99</s></p>
+          <p class="price">Annual plan: <strong>$23.99</strong> instead of <s>$39.99</s></p>
           <div class="code">
             <span class="code-label">Use code</span>
             <span class="code-value">NEWYEAR</span>
@@ -690,7 +683,6 @@
             <span class="visually-hidden" role="status" aria-live="polite" data-copy-status></span>
           </div>
           <p class="premium-adds">Premium adds the entire story library, every Story of the Day to keep, and six narrator voices.</p>
-          <p class="free-note">No code needed to start: the app and its free stories are free.</p>
         </div>
         <div class="phone">
           <img src="assets/promo/library-free-720.webp"
